@@ -22,12 +22,19 @@ const books: Book[] = textbooks.map(textbook => ({
 
 export function LessonsPage() {
   const { slug } = useParams();
+  // 교안 글은 EntryPage가 제목을 정한다. 부모가 제목 훅을 같이 부르면 부모 효과가 나중에 실행되어 덮어쓴다.
+  if (slug && slug !== lessonPlanForm.slug && !textbooks.some(book => book.id === slug)) {
+    return <EntryPage collectionIdOverride="lessons" />;
+  }
+  return <TextbookShelf slug={slug} />;
+}
+
+function TextbookShelf({ slug }: { slug?: string }) {
   const textbook = textbooks.find(book => book.id === slug);
   const book = books.find(book => book.slug === slug);
   const isForm = slug === lessonPlanForm.slug;
   usePageTitle(`${isForm ? lessonPlanForm.title : textbook?.title ?? "교안"} · ${siteTitle}`);
   if (isForm) return <LessonPlanFormPage />;
-  if (slug && !textbook) return <EntryPage collectionIdOverride="lessons" />;
   if (textbook && book) {
     const lessons = entriesFor("lessons").filter(entry => entry.meta.textbook === textbook.id);
     return <article className="book-page">

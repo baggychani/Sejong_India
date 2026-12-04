@@ -78,7 +78,7 @@ const jsonContracts = {
       languages: [{ name: publicValue(), sharePct: publicValue(value => `${value}%`) }] }],
   } },
   textbooks: { targets: row => [[`lessons/${row.id}`]], schema: {
-    id: identity, title: publicValue(), level: publicValue(), source: publicValue(),
+    id: identity, title: publicValue(), source: publicValue(),
     cover: technical("표지 이미지 경로다. 이미지 속 정보에 본문을 의존하지 않는다."),
   } },
 };

@@ -33,6 +33,22 @@ function stylesFor(manifest, pathname, base) {
   if (page) visit(page);
   return [...css];
 }
+/** meta description은 본문에서 시작한다. 메뉴(nav)·경로 표시(eyebrow)·이미지 대체 글은 빼고 읽는다. */
+export function descriptionSource(html) {
+  return html.replace(/<nav\b[\s\S]*?<\/nav>/g, "")
+    .replace(/<p class="eyebrow">[\s\S]*?<\/p>/g, "")
+    .replace(/<img\b[^>]*>/g, "");
+}
+function describe(rendered, canonical) {
+  let text = "";
+  try {
+    text = readablePage(descriptionSource(rendered.html), canonical);
+  } catch {
+    // 메뉴만 있는 빈 자리 페이지는 본문이 없으므로 제목으로 설명한다.
+  }
+  text = text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/[#\n]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 160);
+  return text || rendered.title;
+}
 function pageOf(template, rendered, page, styles, siteUrl) {
   // Eager server pages have resolved Suspense boundaries. Preserve React's
   // markers so the browser can hydrate the same tree without rebuilding it.
@@ -44,7 +60,7 @@ function pageOf(template, rendered, page, styles, siteUrl) {
   const textUrl = new URL("index.md", canonical).href;
   const description = page.renderPath === "/bharat/map"
     ? "인도 세종학당의 주소·운영기관과 도시·강·지형, 지역별 모어 분포를 살펴보는 지도입니다."
-    : readablePage(rendered.html, canonical).replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/[#\n]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 160);
+    : describe(rendered, canonical);
   const tags = styles.filter(href => !html.includes(`href="${href}"`))
     .map(href => `<link rel="stylesheet" crossorigin href="${escapeHtml(href)}">`);
   tags.push(`<meta name="description" content="${escapeHtml(description)}">`);

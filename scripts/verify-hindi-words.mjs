@@ -58,6 +58,18 @@ export function verifyHindiWords(outDir) {
     if (end && group.length > 1) assert(end.verdict, `${word.id}: word-final /a/ is kept without a rule`);
     if (end?.verdict) judged.push(`${group.at(-1).text}: ${end.verdict}`);
   }
+  // 반대 방향: 모음-자음-a-자음-모음 자리의 a는 빠져야 한다(कृपया = kṛpyā, संतरा = saṃtrā).
+  const spokenVowel = akshara => akshara.parts.some(part => ["vowel", "sign"].includes(part.kind) || (part.kind === "inherent" && !part.silent));
+  const single = akshara => akshara.parts.filter(part => ["half", "consonant"].includes(part.kind)).length === 1 && akshara.parts[0].kind === "consonant";
+  for (const word of words) for (const group of readWord(word.word, word.roman)) {
+    for (let index = 1; index < group.length - 1; index++) {
+      const [before, akshara, after] = group.slice(index - 1, index + 2);
+      const medial = akshara.parts.find(part => part.kind === "inherent");
+      if (medial && !medial.silent && single(akshara) && akshara.parts.length === 2 && spokenVowel(before) && single(after) && spokenVowel(after)) {
+        assert.fail(`${word.id}: ${akshara.text} keeps a medial /a/ that the vowel-consonant-a-consonant-vowel rule drops`);
+      }
+    }
+  }
   const page = readablePage(readFileSync(join(outDir, "learn/hindi/words/index.html"), "utf8"), "https://example.org/");
   for (const word of words) for (const value of [word.word, word.roman, word.meaning]) assert(page.includes(value.normalize("NFC")) || page.includes(value), `${word.id}: ${value} missing from the reading path`);
   for (const rule of [...Object.values(SILENT_RULES), KEPT_FINAL_A, ...Object.values(MARK_NOTES)]) assert(page.includes(rule), `letter note missing from the reading path: ${rule}`);

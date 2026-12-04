@@ -47,11 +47,11 @@
 
 | 학당 | 점의 의미 |
 | --- | --- |
-| 델리 문화원 | 주소는 25A Ring Road, Lajpat Nagar IV. 건물 좌표는 확인하지 못해 라지파트 나가르 4구역으로만 표시. 빈 마름모. |
+| 델리 문화원 | 주소는 25A Ring Road, Lajpat Nagar IV. 건물 좌표는 확인하지 못해 라지파트 나가르 4구역으로만 표시. |
 | 첸나이 인코 | Adyar Club Gate Road. 18번지 출입구가 아니라 그 도로. |
 | 첸나이 VIT | 재단 주소의 Admin block에 해당하는 건물. 603호는 아님. 2026년 신규 지정. |
 | 바라사트 | 웨스트벵골주립대학교 캠퍼스. 위키백과 좌표. 강의동 4층은 학당 사이트에 적혀 있다. |
-| 임팔 | 주소는 DM College of Arts. 지도 자료에는 같은 캠퍼스의 Science 대학만 있어 그 점을 썼다. |
+| 임팔 | 주소는 DM College of Arts의 P.G. Block. 점은 Google 지도에 등록된 King Sejong Institute, Imphal(Khoyathong, Thangmeiband) 위치를 썼다. |
 | 푸네 | 재단 주소의 Mitcon International School, 우편번호 411045. MIMA 2층 강의실 자체는 아님. |
 | 벵갈루루 | 치카 바나스와디 도로, 우편번호 560043. 5번지는 확인하지 못했다. 레이크사이드 캠퍼스와 다르다. |
 | 파트나 | 재단 주소칸은 델리 문화원이다. 운영기관인 A.N. College 캠퍼스를 점으로 했다. |

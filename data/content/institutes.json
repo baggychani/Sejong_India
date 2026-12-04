@@ -91,7 +91,7 @@
     "mapsQuery": "King Sejong Institute, Imphal",
     "names": { "ko": "임팔 세종학당", "en": "King Sejong Institute Imphal" },
     "shortLabel": "DM",
-    "operator": { "ko": "다만만주리 대학교–주인도한국문화원", "en": "Dhanamanjuri University and Korean Cultural Centre India" },
+    "operator": { "ko": "다나만주리 대학교–주인도한국문화원", "en": "Dhanamanjuri University and Korean Cultural Centre India" },
     "city": { "ko": "임팔", "en": "Imphal", "hi": "इम्फाल" },
     "address": "P.G. Block, DM College of Arts, Dhanamanjuri University, Imphal, Manipur 795001",
     "lat": 24.81815,

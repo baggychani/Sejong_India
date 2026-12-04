@@ -48,6 +48,12 @@ for (const file of files) {
   const markdown = readFileSync(join(dirname(file), "index.md"), "utf8");
   assert(markdown.includes(readablePage(html, canonical)), `${file}: text differs from main`);
   const head = html.split("</head>")[0];
+  // meta description은 메뉴나 경로 표시가 아니라 본문으로 시작해야 한다.
+  const description = head.match(/name="description" content="([^"]*)"/)?.[1] ?? "";
+  for (const [, nav] of html.matchAll(/<nav\b[^>]*>([\s\S]*?)<\/nav>/g)) {
+    const navText = nav.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    assert(!navText || !description.startsWith(navText.slice(0, 12)), `${file}: meta description starts with menu text`);
+  }
   for (const match of head.matchAll(/<link[^>]*rel="stylesheet"[^>]*href="([^"]+)"/g)) {
     if (!match[1].startsWith("/")) continue;
     assert(existsSync(join(outDir, match[1].replace(/^\/Sejong_India\//, "").replace(/^\//, ""))), `${file}: missing CSS`);

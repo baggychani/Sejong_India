@@ -21,6 +21,13 @@ const scripts = {
 export function verifyLanguageContent(outDir) {
   const languages = source("languages");
   const goals = source("language-goals");
+  // BCP 47: ISO 639-1 두 글자 코드가 있는 언어는 반드시 두 글자를 쓴다(hin이 아니라 hi).
+  const twoLetter = { hin: "hi", ben: "bn", mar: "mr", tel: "te", tam: "ta", guj: "gu", urd: "ur", kan: "kn", ory: "or", ori: "or",
+    mal: "ml", pan: "pa", asm: "as", kas: "ks", nep: "ne", npi: "ne", snd: "sd", san: "sa", pli: "pi", eng: "en", kor: "ko" };
+  for (const language of languages) {
+    assert.match(language.tag, /^[a-z]{2,3}$/, `${language.id}: lang tag must be a bare language subtag`);
+    assert(!twoLetter[language.tag], `${language.id}: lang tag ${language.tag} must be ${twoLetter[language.tag]}`);
+  }
   assert.equal(new Set(goals.map(goal => goal.id)).size, goals.length, "duplicate goal language");
   assert.deepEqual(goals.map(goal => goal.id).sort(), languages.map(language => language.id).sort(), "every language needs one goal sentence");
   for (const goal of goals) {
