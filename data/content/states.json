@@ -192,11 +192,187 @@
   {
     "id": "IN-SK",
     "capital": "강토크 / Gangtok",
+    "description": [
+      {
+        "text": "시킴은 히말라야 동부에서 네팔·중국·부탄과 국경을 맞댄다. 인도의 다른 주와 경계를 나누는 곳은 남쪽의 서벵골주뿐이다. 주도 강토크는 해발 약 1,700m의 산등성이에 자리한다.",
+        "keywords": [
+          "강토크"
+        ]
+      },
+      {
+        "text": "시킴 왕국의 첫 수도 육솜(Yuksom)에는 1642년 초대 국왕이 즉위할 때 쓴 돌 왕좌가 남아 있다. 시킴에서는 왕을 초걀(Chogyal)이라고 불렀다.",
+        "keywords": [
+          "육솜",
+          "초걀"
+        ]
+      },
+      {
+        "text": "1950년 시킴 왕국은 인도의 보호국이 됐다. 시킴이 내정을 맡고 인도가 국방과 외교 등을 담당했다. 1975년 왕정이 끝나고 시킴은 인도의 스물두 번째 주가 됐다.",
+        "keywords": [
+          "1975년"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 시킴 주민의 62.6%가 네팔어를 모어로 답했다. 네팔어는 모어가 서로 다른 주민들 사이에서도 널리 쓰인다. 시킴 주의회에서는 의원이 다른 지역 언어로 발언하면 네팔어로 동시통역한다.",
+        "keywords": [
+          "네팔어",
+          "동시통역"
+        ]
+      },
+      {
+        "text": "강토크의 남걀 티베트학 연구소에는 티베트어와 산스크리트어, 렙차어 등으로 쓴 희귀 필사본이 있다. 박물관에는 불상과 함께 불교 의례에 쓰는 두루마리 그림인 탕카(Thangka)도 전시돼 있다.",
+        "keywords": [
+          "남걀 티베트학 연구소"
+        ]
+      },
+      {
+        "text": "세계에서 세 번째로 높은 칸첸중가는 시킴 사람들이 수호신으로 섬기는 산이다. 칸첸중가 국립공원은 빙하와 호수, 오래된 숲과 그곳에 깃든 신앙 전통을 함께 인정받아 2016년 유네스코 세계복합유산에 올랐다.",
+        "keywords": [
+          "칸첸중가",
+          "세계복합유산"
+        ]
+      },
+      {
+        "text": "팡 랍솔(Pang Lhabsol) 축제에서는 칸첸중가산에 경의를 표하고 부티아족과 렙차족의 우애를 기린다. 2026년 라방라에서 열린 축제 마지막 날에는 불교 의식과 함께 전사 가면춤이 펼쳐졌다.",
+        "keywords": [
+          "팡 랍솔"
+        ]
+      },
+      {
+        "text": "시킴 동쪽 나툴라 고개는 히말라야를 넘어 티베트로 이어지는 옛 비단길의 일부였다. 2006년 인도와 중국이 이곳의 국경 무역을 재개했다. 인도 쪽 교역 목록에는 수출품으로 차와 쌀이, 수입품으로 양모와 소금이 올랐다.",
+        "keywords": [
+          "나툴라 고개"
+        ]
+      },
+      {
+        "text": "시킴 최초의 차밭인 테미 차밭은 1969년에 문을 열었다. 2008년에는 이곳에서 생산한 차가, 2015년에는 주 전체 농경지가 유기농 인증을 받았다. 이듬해 시킴은 인도 최초의 유기농 주로 선포됐다.",
+        "keywords": [
+          "테미 차밭"
+        ]
+      },
+      {
+        "text": "시킴 북부의 호수에서 발원한 티스타강은 산지를 지나 서벵골주로 흘러간다. 2023년 10월 북부의 사우스 로낙 빙하호에 흙과 돌이 무너져 내리면서 호숫물이 한꺼번에 넘쳤다. 하류로 밀려든 급류에 댐과 다리가 무너졌다.",
+        "keywords": [
+          "티스타강"
+        ]
+      },
+      {
+        "text": "2016년 7월 강토크에서 인도 케이팝 경연의 동북부 지역 예선이 열렸다. 예선 우승자는 마니푸르에서 온 학생이었다. 이 학생이 무대에 오르기까지 이동에만 사흘 가까이 걸렸다. 한국 그룹 임팩트(IMFACT)도 현지 팬들을 만났다.",
+        "keywords": [
+          "케이팝 경연"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "시킴주 관광국 · 국경과 인접 지역, 주요 공동체와 네팔어의 역할",
+        "url": "https://www.sikkimtourism.gov.in/about/sikkim",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴주 관광부 · 산등성이에 자리한 강토크의 해발 고도",
+        "url": "https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fwhere-to-go",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴주 관광부 · 육솜에 남은 돌 왕좌와 대관식",
+        "url": "https://www.sikkim.gov.in/departments/tourism-civil-aviation-department/where-to-go",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴 주지사실 · 첫 수도 육솜과 1642년 초대 초걀의 즉위",
+        "url": "https://www.sikkim.gov.in/media/press-release/press-info?id=165006&name=Press+release+from+Lokbhavan",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴 주의회 · 보호국 시기의 내정과 외교, 1975년 헌법 개정",
+        "url": "https://www.sikkim.gov.in/departments/sikkim-legislative-assembly",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴주 공보국 · 인도의 스물두 번째 주가 된 시킴",
+        "url": "https://ipr.sikkim.gov.in/Home/AboutSikkim",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 시킴주 모어별 인구(C-16)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10221",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴 주의회 · 의정 활동에 쓰이는 언어와 네팔어 동시통역",
+        "url": "https://www.sikkim.gov.in/departments/sikkim-legislative-assembly/language-used-in-assembly",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정보방송부 India Cine Hub · 강토크 남걀 티베트학 연구소의 박물관과 필사본",
+        "url": "https://indiacinehub.gov.in/location/namgyal-institute-tibetology-nit",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 칸첸중가 국립공원의 자연환경과 종교 전통",
+        "url": "https://culture.gov.in/khangchendzonga-national-park2016",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴 주정부 · 2016년 유네스코 복합유산 등재와 국립공원 보전",
+        "url": "https://www.sikkim.gov.in/media/news-announcement/news-info?name=KNP+Celebrates+10th+UNESCO+World+heritage+Inscription+day+at+Yuksam",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴 주정부 · 2026년 라방라 팡 랍솔의 의미와 가면춤",
+        "url": "https://www.sikkim.gov.in/media/news-announcement/news-info?name=Pang+Lhabsol+Celebration+2026+Concludes+at+Ravangla",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "시킴주 상공부 · 나툴라 국경 무역 재개와 수출입 허용 품목",
+        "url": "https://www.sikkim.gov.in/departments/commerce-and-industries-department/border-trade-at-nathula",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 외교부 · 2006년 7월 나툴라를 통한 인도·중국 국경 무역 재개",
+        "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=18732",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 차위원회 · 테미 차밭의 설립과 유기농 차 인증",
+        "url": "https://www.teaboard.gov.in/TEABOARDCSM/MjIwOQ%3D%3D",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 시킴 농경지의 유기농 인증과 2016년 선포",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc2023517199601.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 농업부 · 최초의 유기농 주 시킴과 국립유기농연구소",
+        "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=136282",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 기상청 · 시킴의 티스타강과 랑기트강 수계",
+        "url": "https://www.imdpune.gov.in/library/public/CLIMATE%20OF%20SIKKIM.pdf#page=38",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "국제산악개발센터(ICIMOD) · 2023년 사우스 로낙 빙하호 홍수의 조사 결과",
+        "url": "https://www.icimod.org/latest/news/new-scientific-study-confirms-climate-change-played-key-role-in-deadly-2023-lake-outburst-in-sikkim/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 전력부 · 2023년 10월 티스타강 유역의 수력발전소와 교량 피해",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1964825&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 2016년 강토크 케이팝 경연 현장과 동북부 참가자 인터뷰",
+        "url": "https://indianexpress.com/article/lifestyle/art-and-culture/k-pop-goes-india-2917799/",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -232,12 +408,269 @@
   },
   {
     "id": "IN-AS",
+    "names": {
+      "as": "অসম"
+    },
     "capital": "디스푸르 / Dispur",
+    "description": [
+      {
+        "text": "아삼에서 가장 큰 도시 구와하티와 차밭으로 유명한 디브루가르는 브라마푸트라강을 따라 발달했다. 주도 디스푸르는 구와하티 시내에 있다. 중부 산지 너머 남쪽 바라크강 유역에서는 실차르가 중심 도시다.",
+        "keywords": [
+          "브라마푸트라강",
+          "바라크강"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 모어가 ‘아삼어’로 집계된 주민의 비율은 46.8%였다. 인구조사국이 아삼어 아래 ‘기타’로 묶은 응답까지 합치면 48.4%가 된다. 이 지도는 개별 모어 응답을 기준으로 한다.",
+        "keywords": [
+          "개별 모어 응답"
+        ]
+      },
+      {
+        "text": "아삼어와 벵골어는 많은 글자를 공유한다. 그중 아삼어를 알아보는 단서가 되는 글자는 ৰ(ra)와 ৱ(wa)다. 인도 정부는 2024년 10월 두 언어를 나란히 고전어로 지정했다.",
+        "keywords": [
+          "ৰ",
+          "ৱ"
+        ]
+      },
+      {
+        "text": "1961년 5월 19일 실차르역에서 벵골어의 공용어 지위를 요구하던 시위대에 경찰이 발포해 11명이 숨졌다. 이후 바라크 계곡에서는 벵골어로도 행정 업무를 볼 수 있게 됐다.",
+        "keywords": [
+          "실차르역"
+        ]
+      },
+      {
+        "text": "아삼 주정부가 2025년 4월에 낸 지침에 따르면 정부 공고와 명령은 영어와 아삼어로 함께 작성한다. 영어와 함께 쓰는 언어는 지역에 따라 달라져 바라크 계곡에서는 벵골어를, 보도랜드 자치지역에서는 보도어를 쓴다.",
+        "keywords": [
+          "바라크 계곡",
+          "보도랜드"
+        ]
+      },
+      {
+        "text": "아홈 왕조는 13세기 아삼에 자리 잡고 첫 수도 차라이데오에 왕실 묘역을 조성했다. 묘실 위에 흙을 덮어 언덕처럼 만든 무덤을 모이담(Moidam)이라 한다. 이 묘역은 2024년 유네스코 세계유산에 올랐다.",
+        "keywords": [
+          "아홈 왕조",
+          "모이담"
+        ]
+      },
+      {
+        "text": "1671년 사라이가트 전투의 무대는 브라마푸트라강이었다. 라치트 보르푸칸이 이끈 아홈군은 무굴군의 대형 선박에 맞서 작은 배들을 띄웠다. 배를 이어 임시 다리를 놓고 앞뒤에서 협공해 무굴군을 물리쳤다.",
+        "keywords": [
+          "사라이가트 전투"
+        ]
+      },
+      {
+        "text": "싱포족은 영국이 아삼에 차 농장을 세우기 전부터 팔랍(Phalap)이라는 차를 만들어 마셨다. 찻잎을 솥에 덖어 며칠 동안 햇볕에 말린 뒤 대나무 통에 꼭꼭 눌러 담아 불 위에서 훈연한다.",
+        "keywords": [
+          "싱포족",
+          "팔랍"
+        ]
+      },
+      {
+        "text": "1839년 런던에서 인도산 차 여덟 상자가 팔렸다. 같은 해 아삼 회사(Assam Company)가 설립됐다. 19세기 영국은 아삼의 차 농장에서 일할 계약 노동자로 초타나그푸르 고원 등지의 원주민인 아디바시를 데려왔다.",
+        "keywords": [
+          "아디바시"
+        ]
+      },
+      {
+        "text": "브라마푸트라강 유역에서 난 아삼 홍차는 진한 맛과 부드러운 맥아 향이 특징이다. 인도 차위원회의 2025년 확정 통계에 따르면 아삼주의 차 생산량은 69만 9,580톤으로 인도 전체의 약 50.1%였다.",
+        "keywords": [
+          "아삼 홍차",
+          "50.1%"
+        ]
+      },
+      {
+        "text": "아삼에서는 벼농사의 주요 시기마다 비후(Bihu)를 쇤다. 4월 보하그 비후에는 파종철과 새해를 맞고, 10월 카티 비후에는 논에 긴 대나무 장대를 세워 등불을 밝힌다. 1월 마그 비후에는 수확을 마치고 음식을 나눠 먹는다.",
+        "keywords": [
+          "비후"
+        ]
+      },
+      {
+        "text": "브라마푸트라강 한가운데 있는 마줄리섬에는 힌두교 비슈누파 수도원인 사트라(Satra)가 여럿 있다. 사마구리 사트라는 가면으로 유명하다. 배우들은 대나무 틀에 종이 반죽을 입힌 가면을 쓰고 《라마야나》의 인물을 연기한다.",
+        "keywords": [
+          "마줄리섬"
+        ]
+      },
+      {
+        "text": "인도코뿔소가 사는 카지랑가 국립공원에서는 우기마다 브라마푸트라강이 넘친다. 범람한 물은 습지를 채우고 초원을 유지해 준다. 수위가 높아지면 동물들은 공원과 이웃한 카르비앙롱 구릉으로 피한다.",
+        "keywords": [
+          "카지랑가 국립공원"
+        ]
+      },
+      {
+        "text": "2025년 8월 디브루가르 대학교에서 한국어를 배우는 학생들이 대학 국제교류 부서와 함께 한국어 벽신문을 선보였다. 수강생들이 자신의 글과 그림을 학우들에게 소개하는 공간이다.",
+        "keywords": [
+          "디브루가르 대학교",
+          "한국어 벽신문"
+        ]
+      },
+      {
+        "text": "디브루가르 대학교가 2026년 5월에 모집한 한국어 온라인 수업의 정원은 25명이었다. 첫 6개월은 수료증 과정이었다. 이 과정을 마친 학생은 한 학기를 더 공부해 1년제 디플로마를 취득할 수 있었다.",
+        "keywords": [
+          "디플로마"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "아삼주 생물다양성위원회 · 아삼어 주명 표기와 지역 개관",
+        "url": "https://www.asbb.gov.in/assam_at_a_glance.php",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 재난관리청 · 브라마푸트라강과 바라크강 유역, 중부 산지",
+        "url": "https://onlineasdma.assam.gov.in/pdf/asdmp.pdf#page=17",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼 주정부 · 주도 디스푸르와 최대 도시 구와하티",
+        "url": "https://www.assam.gov.in/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 구와하티 시내의 디스푸르와 브라마푸트라강",
+        "url": "https://www.incredibleindia.gov.in/en/assam/guwahati",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 관광국 · 브라마푸트라강변의 차 도시 디브루가르",
+        "url": "https://assamtourism.gov.in/Dibrugarh.php",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 관광국 · 바라크 계곡의 중심 도시 실차르",
+        "url": "https://assamtourism.gov.in/Silchar.php",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 아삼주 모어별 인구(C-16)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10195/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유니코드 컨소시엄 · 벵골 문자표의 아삼어 글자 ৰ와 ৱ",
+        "url": "https://www.unicode.org/iso10646/edition7/charts/blocks/U0980.pdf#page=4",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 2024년 10월 아삼어와 벵골어 등 다섯 언어의 고전어 지정",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081129&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 1961년 실차르역 발포와 바라크 계곡의 벵골어 운동",
+        "url": "https://indianexpress.com/article/north-east-india/assam/not-assamese-not-bengali-there-are-bigger-issues-that-plague-assams-barak-valley-5197350/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Sentinel · 2025년 4월 아삼주 공문 작성 언어와 지역별 지침",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assamese-made-compulsory-official-language-for-all-govt-notifications-in-assam",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 차라이데오의 아홈 왕실 묘역과 2024년 세계유산 등재",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2037495&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 아홈 왕조의 첫 수도와 모이담의 구조",
+        "url": "https://whc.unesco.org/en/list/1711",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 캄루프 지구청 · 사라이가트 전투의 선박과 전술",
+        "url": "https://kamrup.assam.gov.in/about-us/battle-alaboi-and-saraighat",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 관광국 · 싱포족의 팔랍 제조법",
+        "url": "https://publications.assamtourism.gov.in/publications/files/Aporup_Assam.pdf#page=37",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 관광국 · 영국의 차 산업과 싱포족의 차 재배 역사",
+        "url": "https://assamtourism.gov.in/tea-and-golf.php",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 차위원회 · 1839년 런던에서의 차 판매와 아삼 회사 설립",
+        "url": "https://www.teaboard.gov.in/pdf/Circular_reg_FAO_BATIC_2024_pdf569.pdf#page=8",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 아삼 차 농장 노동자들의 이주 배경과 자녀 교육",
+        "url": "https://indianexpress.com/article/north-east-india/assam/this-is-the-way-we-go-to-school-7905968/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 차위원회 · 아삼 차의 재배 환경과 맛",
+        "url": "https://teaboard.gov.in/TEABOARDCSM/Ng%3D%3D",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 차위원회 · 2025년 1~12월 주별 차 생산량 확정치(아삼주 합계와 인도 전체)",
+        "url": "https://www.teaboard.gov.in/pdf/State_Region_wise_tea_production_2025_and_2025-26_and_Apr_2026.pdf#page=5",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 관광국 · 비후를 쇠는 세 시기",
+        "url": "https://assamtourism.gov.in/bihu-festival.php",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼 주정부 · 비후와 벼농사, 논에 밝히는 등불과 명절 음식",
+        "url": "https://assam.gov.in/node/399",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 관광국 · 마줄리섬과 비슈누파 수도원",
+        "url": "https://assamtourism.gov.in/Majuli-Island.php",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마줄리 지구청 · 사마구리 사트라의 가면 제작 전통",
+        "url": "https://majuli.assam.gov.in/tourist-place-detail/274",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립인류박물관 · 마줄리의 대나무 가면과 서사시 공연",
+        "url": "https://igrms.gov.in/pages/masks",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 카지랑가 국립공원의 인도코뿔소와 범람원",
+        "url": "https://culture.gov.in/kaziranga-national-park",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 카지랑가의 습지와 초원을 유지하는 홍수의 역할",
+        "url": "https://indianexpress.com/article/explained/kaziranga-national-park-assam-floods-6510034/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국가호랑이보전청 · 카지랑가와 카르비앙롱 구릉 사이의 야생동물 이동로",
+        "url": "https://ntca.gov.in/assets/uploads/stripes/Vol11_Issue1_2021.pdf#page=27",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Sentinel · 디브루가르 대학교 국제교류 부서와 한국어 수강생들의 벽신문",
+        "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/korean-language-wall-magazine-inaugurated-at-dibrugarh-university",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "디브루가르 대학교 · 2025~26학년도 한국어 1년제 디플로마 과정 모집 요강",
+        "url": "https://www.dibru.ac.in/posts/admission-notification-for-one-year-diploma-programme-in-korean-language-for-the-academic-session-2025-2026",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "디브루가르 대학교 · 2026년 5월 온라인 한국어 수업 정원과 단계별 지원 자격",
+        "url": "https://www.dibru.ac.in/posts/apply-for-diploma-programme-in-korean-languageonline-class",
+        "accessed": "2026-12-24"
       }
     ],
     "capitalNote": "구와하티 안에 있는 구역이다.",
