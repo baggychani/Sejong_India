@@ -385,12 +385,228 @@
   },
   {
     "id": "IN-WB",
+    "names": {
+      "bn": "পশ্চিমবঙ্গ"
+    },
     "capital": "콜카타 / Kolkata",
+    "description": [
+      {
+        "text": "서벵골은 북쪽 히말라야 산기슭의 다르질링에서 남쪽 벵골만의 갠지스강 삼각주까지 길게 뻗어 있다. 주도 콜카타는 갠지스강에서 갈라져 나온 후글리강 동쪽 강변에 자리 잡았다.",
+        "keywords": [
+          "다르질링",
+          "후글리강"
+        ]
+      },
+      {
+        "text": "콜카타 실다(Sealdah)역에서 교외 열차를 타면 약 40분 만에 바라사트역에 닿는다. 이 역에서 봉가온 방면과 하스나바드 방면 선로가 갈라진다.",
+        "keywords": [
+          "실다",
+          "바라사트역"
+        ]
+      },
+      {
+        "text": "바라사트는 노스24파르가나스 지구의 행정 중심지다. 바라사트 세종학당이 자리한 웨스트벵골주립대학교 캠퍼스는 바라사트 I 블록의 베루난푸쿠리아(Berunanpukuria) 마을에 있다.",
+        "keywords": [
+          "바라사트 세종학당"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 벵골어를 모어로 신고한 주민은 서벵골 전체의 85.6%였다. 바라사트 시역에서는 97.6%, 세종학당이 있는 바라사트 I 블록에서는 98.6%였다. 두 지역은 인구조사에서 따로 집계한다.",
+        "keywords": [
+          "벵골어",
+          "바라사트 I 블록"
+        ]
+      },
+      {
+        "text": "영국령 인도의 수도였던 콜카타는 당시 캘커타(Calcutta)로 불렸다. 1911년 영국은 수도를 델리로 옮기기로 하고, 1905년에 단행한 벵골 분할도 철회했다.",
+        "keywords": [
+          "캘커타",
+          "벵골 분할"
+        ]
+      },
+      {
+        "text": "1947년 영국령 인도가 분할 독립하면서 서벵골은 인도에, 동벵골은 파키스탄에 속하게 됐다. 이후 동파키스탄으로 불리던 지역이 1971년 방글라데시로 독립했다.",
+        "keywords": [
+          "동벵골",
+          "방글라데시"
+        ]
+      },
+      {
+        "text": "시인 라빈드라나트 타고르는 1901년 산티니케탄에 학교를 열었다. 처음에는 학생 다섯 명이 나무 그늘에서 수업을 받았다. 1921년 이곳에 비스바바라티 대학교가 들어섰고, 2023년 산티니케탄은 유네스코 세계유산에 올랐다.",
+        "keywords": [
+          "타고르",
+          "산티니케탄"
+        ]
+      },
+      {
+        "text": "1929년 일본에 머물던 타고르는 동아일보 도쿄지국장에게 한국 방문을 요청받았다. 방한이 어려웠던 그는 한국을 아시아의 등불에 비유한 시를 보냈다. 〈동방의 등불〉로 알려진 이 시는 그해 4월 2일 자 동아일보에 주요한의 번역으로 실렸다.",
+        "keywords": [
+          "동방의 등불",
+          "주요한"
+        ]
+      },
+      {
+        "text": "콜카타의 두르가 푸자(Durga Puja)는 해마다 9월이나 10월에 열린다. 장인들은 강에서 퍼 올린 진흙으로 두르가 여신과 그 가족의 상을 빚고 눈을 그려 넣는다. 축제 마지막 날에는 그 상을 다시 강물에 담근다.",
+        "keywords": [
+          "두르가 푸자"
+        ]
+      },
+      {
+        "text": "콜카타 동쪽 습지에서는 하수를 정화하면서 물고기도 기른다. 양어장으로 끌어온 하수가 햇빛과 자연적인 산화 작용으로 정화되면 조류와 플랑크톤이 자라 물고기의 먹이가 된다. 대표적인 양식 어종은 백련어와 틸라피아다.",
+        "keywords": [
+          "양어장"
+        ]
+      },
+      {
+        "text": "1881년 실리구리에서 산을 오르는 다르질링 히말라야 철도가 다르질링까지 이어졌다. 굼(Ghum)역과 다르질링역 사이의 바타시아 루프에서는 열차가 산비탈을 한 바퀴 돌아 급한 경사를 오르내린다.",
+        "keywords": [
+          "바타시아 루프"
+        ]
+      },
+      {
+        "text": "다르질링 차는 인도에서 지리적 표시로 보호받는다. 인도 차위원회가 이 이름을 쓸 수 있는 산지로 인정한 다원은 87곳이다. 이곳의 찻잎으로는 홍차와 녹차, 백차, 우롱차를 만든다.",
+        "keywords": [
+          "다르질링 차"
+        ]
+      },
+      {
+        "text": "벵골만과 맞닿은 순다르반스에서는 밀물과 썰물이 갯벌과 섬의 모양을 바꾼다. 인도와 방글라데시에 걸친 이 맹그로브 숲은 호랑이의 서식지다. 그물처럼 얽힌 물길 가운데 일부는 두 나라의 국경을 이룬다.",
+        "keywords": [
+          "순다르반스",
+          "맹그로브"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "콜카타 행정청 · 서벵골의 벵골어 표기와 주도",
+        "url": "https://kolkatacollectorate.wb.gov.in/bn/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "콜카타 행정청 · 후글리강과 영국령 인도 시기의 콜카타",
+        "url": "https://kolkatacollectorate.wb.gov.in/our-kolkata/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "델리 기록보관소 · 1911년 수도 이전 발표",
+        "url": "https://delhiarchives.delhi.gov.in/archives/history",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "사우스24파르가나스 지구청 · 2024년 환경계획의 후글리강 수계 설명",
+        "url": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2024/09/2024091125.pdf#page=11",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "노스24파르가나스 지구청 · 지구 본부와 행정구역",
+        "url": "https://north24parganas.gov.in/about-district/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "노스24파르가나스 지구청 · 실다역에서 바라사트까지의 교외 철도",
+        "url": "https://north24parganas.gov.in/how-to-reach/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "웨스트벵골주립대학교 · 바라사트 캠퍼스 주소",
+        "url": "https://wbsu.ac.in/web/contact-us/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "웨스트벵골주립대학교 · 자체평가서 70쪽 캠퍼스가 있는 마을과 행정구역",
+        "url": "https://wbsu.ac.in/web/wp-content/uploads/2020/07/WBSU-SSR-2020.pdf#page=70",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 서벵골주·하위 행정구역별 모어 통계 C-16",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10226/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 서벵골 도시별 모어 통계 C-16 City",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10245",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "방글라데시 아시아학회 《방글라피디아》 · 1905년과 1947년의 벵골 분할",
+        "url": "https://en.banglapedia.org/index.php?title=Partition_Politics",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "방글라데시 대학보조금위원회 · 동파키스탄과 1971년 방글라데시 독립",
+        "url": "https://ict.ugc.gov.bd/studyinbd/cultures",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비스바바라티 대학교 · 타고르가 세운 학교와 야외 수업",
+        "url": "https://www.visvabharati.ac.in/index.php?url_key=history",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 산티니케탄의 대학 설립과 세계유산 등재",
+        "url": "https://indembkwt.gov.in/pdf/MOT%20_%20UNESCO%20India%20heritage%20sites%20brochure%20%281%29%20%282%29-compressed.pdf#page=12",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "동아일보 · 타고르의 〈동방의 등불〉과 주요한의 번역",
+        "url": "https://www.donga.com/news/Opinion/article/all/20020224/7790988/1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 총리실 · 1929년 한국에 보낸 타고르의 시",
+        "url": "https://www.pmindia.gov.in/en/news_updates/pms-gift-to-president-park-geun-hye/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 무형문화유산 · 콜카타의 두르가 푸자와 흙으로 빚은 신상",
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "동콜카타 습지관리청 · 하수의 정화 과정과 양어장의 먹이사슬",
+        "url": "https://ekwma.wb.gov.in/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "사우스24파르가나스 지구청 · 2023년 환경계획의 동콜카타 습지와 양식 어종",
+        "url": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2024/09/2024091126.pdf#page=12",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 철도청 · 실리구리와 다르질링을 잇는 산악 철도",
+        "url": "https://indianrail.gov.in/enquiry/StaticPages/StaticEnquiry.jsp?StaticPage=darjeeling.html&locale=en",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "다르질링 지구청 · 바타시아 루프의 선로 구조",
+        "url": "https://darjeeling.gov.in/tourist-place/batasia-loop-gorkha-war-memorial/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 차위원회 · 지리적 표시를 인정받은 다르질링 다원",
+        "url": "https://darjeelingtea.teaboard.gov.in/DarjeelingTea/Index.html?id=30999777",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 포털 · 다르질링 차의 산지와 가공 방식",
+        "url": "https://www.india.gov.in/explore-india/odop/details/darjeeling-tea",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국가호랑이보전청 · 순다르반스의 맹그로브 숲과 국경 하천",
+        "url": "https://backend.ntca.gov.in/assets/uploads/briefnote/sunderbans.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 순다르반스 국립공원의 조수와 지형 변화",
+        "url": "https://whc.unesco.org/en/list/452",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -1671,6 +1887,100 @@
   {
     "id": "IN-BR",
     "capital": "파트나 / Patna",
+    "description": [
+      {
+        "text": "비하르는 북쪽으로 네팔과 맞닿아 있다. 갠지스강이 서쪽에서 동쪽으로 주를 가로지르며 평야를 남북으로 나눈다. 주도 파트나는 강 남쪽에 자리 잡았다.",
+        "keywords": [
+          "갠지스강",
+          "파트나"
+        ]
+      },
+      {
+        "text": "히말라야에서 내려오는 코시강은 오랜 세월 비하르 북부 평야에서 물길을 바꿔 왔다. 2008년 8월에는 네팔 쿠사하에서 제방이 무너지면서 강물이 동쪽으로 흘러 비하르의 여러 지구가 물에 잠겼다.",
+        "keywords": [
+          "코시강"
+        ]
+      },
+      {
+        "text": "오늘날 파트나 자리에는 고대 도시 파탈리푸트라가 있었다. 기원전 4세기 찬드라굽타 마우리아가 이곳을 수도로 삼았다. 파트나의 쿰라하르 유적에서는 아소카왕 시대에 기둥 80개를 세웠던 회당 터가 발굴됐다.",
+        "keywords": [
+          "파탈리푸트라",
+          "쿰라하르"
+        ]
+      },
+      {
+        "text": "영국 통치기인 1912년 비하르와 오디샤는 벵골에서 떨어져 나와 하나의 행정구역을 이뤘다. 1936년에는 두 지역이 갈라졌고, 2000년에는 비하르 남부가 자르칸드주로 분리됐다.",
+        "keywords": [
+          "오디샤",
+          "자르칸드주"
+        ]
+      },
+      {
+        "text": "2011년 비하르 주민의 모어 응답은 힌디어 25.5%, 보지푸리어 24.9%, 마이틸리어 12.4%, 마가히어 10.9% 순이었다. 이 지도는 인구조사에서 주민들이 신고한 개별 모어를 기준으로 비율을 표시한다.",
+        "keywords": [
+          "보지푸리어",
+          "마이틸리어"
+        ]
+      },
+      {
+        "text": "인구조사국의 언어 대분류로 보면 비하르의 힌디어 비율은 77.5%로 높아진다. 힌디어 아래 보지푸리어와 마가히어 등 여러 모어를 묶어 집계하기 때문이다. 마이틸리어는 별도 항목이다.",
+        "keywords": [
+          "77.5%",
+          "마가히어"
+        ]
+      },
+      {
+        "text": "보드가야는 석가모니가 보리수 아래에서 깨달음을 얻었다고 전해지는 곳이다. 기원전 3세기 아소카왕이 이곳에 처음 사원을 세웠고, 오늘날 마하보디 사원의 벽돌 건물은 5~6세기에 지어졌다.",
+        "keywords": [
+          "보드가야",
+          "마하보디 사원"
+        ]
+      },
+      {
+        "text": "2023년 2월 22일 한국의 상월결사 인도순례단이 보드가야에서 인도 불자들과 함께 세계 평화를 기원하는 법회를 열었다. 도보 순례 14일째로, 참가자들은 마하보디 사원 보리수 앞에서 참선하고 108배를 올렸다.",
+        "keywords": [
+          "상월결사"
+        ]
+      },
+      {
+        "text": "날란다는 5세기부터 불교 승려들이 함께 생활하며 공부한 곳이다. 유적에는 마당을 둘러싸고 작은 방들이 늘어선 승원이 남아 있다. 당나라 승려 현장(玄奘)은 이곳에서 공부한 뒤 직접 학생들을 가르치기도 했다.",
+        "keywords": [
+          "날란다",
+          "현장"
+        ]
+      },
+      {
+        "text": "1666년 파트나에서 시크교의 열 번째 스승 구루 고빈드 싱이 태어났다. 그가 어린 시절을 보낸 이 도시에는 탄생지를 기리는 시크교 사원 타크트 스리 파트나 사히브가 있다.",
+        "keywords": [
+          "구루 고빈드 싱"
+        ]
+      },
+      {
+        "text": "비하르의 차트 푸자(Chhath Puja)에서는 지는 해와 뜨는 해에 모두 공물을 바친다. 나흘간의 축제 중 셋째 날에는 해 질 무렵 강가에 모이고, 이튿날에는 동트기 전부터 강가에 나와 일출을 맞는다.",
+        "keywords": [
+          "차트 푸자"
+        ]
+      },
+      {
+        "text": "미틸라 지방의 여성들은 집의 흙벽에 신화와 혼례 장면을 그려 왔다. 이 그림을 마두바니 또는 미틸라 그림이라고 한다. 인물의 윤곽을 선으로 그리고 빈 곳에는 꽃과 새, 기하학무늬를 촘촘히 채운다.",
+        "keywords": [
+          "미틸라",
+          "마두바니"
+        ]
+      },
+      {
+        "text": "비하르의 연못과 습지에서 재배하는 가시연꽃의 씨앗을 볶아 튀밥처럼 부풀린 간식이 마카나(Makhana)다. 미틸라 지방에서 생산한 ‘미틸라 마카나’는 인도에서 지리적 표시로 등록됐다.",
+        "keywords": [
+          "마카나"
+        ]
+      },
+      {
+        "text": "주도 파트나의 A.N. 칼리지에는 파트나 세종학당이 있다. 2024년 현지 언론이 만난 수강생 가운데는 한국에서 법학을 공부하고 싶어 한국어를 배우는 학생도 있었다.",
+        "keywords": [
+          "파트나 세종학당"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
@@ -1681,6 +1991,96 @@
         "title": "파트나 행정청: 지역 소개",
         "url": "https://patna.nic.in/about-district/",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "비하르주 기획개발부 · 갠지스강을 기준으로 본 비하르의 지형",
+        "url": "https://betastate.bihar.gov.in/planning/stateprofile",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국가원격탐사센터 · 비하르 홍수 위험 지도와 코시강의 물길 변화",
+        "url": "https://bhuvan.nrsc.gov.in/pdf/Flood-Hazard-Atlas-Bihar.pdf#page=46",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 수자원부 · 2008년 네팔 쿠사하 제방 붕괴와 비하르 침수 지역",
+        "url": "https://www.fmiscwrdbihar.gov.in/bulletin/FloodReport2011.pdf#page=19",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "파트나 지구청 · 고대 파탈리푸트라와 찬드라굽타 마우리아",
+        "url": "https://patna.nic.in/history/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 관광국 · 쿰라하르 유적에서 발굴한 기둥 80개의 회당",
+        "url": "https://tourism.bihar.gov.in/en/destinations/patna/kumrahar-puratav-park",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 · 1912년 이후 경계 변화와 날란다의 교육 전통",
+        "url": "https://stc.bihar.gov.in/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 비하르의 언어 대분류와 개별 모어 통계 C-16",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10196",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 관광국 · 보드가야의 보리수와 마하보디 사원",
+        "url": "https://tourism.bihar.gov.in/en/destinations/gaya/mahabodhi-temple",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 아소카왕의 사원과 5~6세기 벽돌 건물",
+        "url": "https://culture.gov.in/mahabodhi-temple-complex-bodh-gaya",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "대한불교조계종 · 2023년 2월 22일 보드가야에서 열린 상월결사 법회",
+        "url": "https://www.buddhism.or.kr/m/board/view.php?board_contents_idx=206727&board_idx=8&scale=10&skey=&sval=",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 관광개발공사 · 날란다의 승원과 마당을 둘러싼 방들",
+        "url": "https://bstdc.bihar.gov.in/nalanda.htm",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 관광국 · 현장 기념관과 날란다에서의 수학·강의",
+        "url": "https://tourism.bihar.gov.in/en/destinations/nalanda/hiuen-tsang-memorial-hall",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 관광개발공사 · 구루 고빈드 싱의 탄생지와 파트나 사히브",
+        "url": "https://www.bstdc.bihar.gov.in/sikh_circuit.htm",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르주 관광국 · 나흘간 이어지는 차트 푸자와 일몰·일출 의례",
+        "url": "https://tourism.bihar.gov.in/en/experiences/festivals-and-fairs/festivals/chhath-puja",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "비하르 바완 · 미틸라 지방 마두바니 그림의 재료와 표현 기법",
+        "url": "https://biharbhawan.gov.in/Docs/ArtArtist/GITags.pdf#page=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 마카나의 재배·가공과 미틸라 마카나의 지리적 표시",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301052&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "농림축산식품부 생명자원정보서비스 · 가시연꽃의 국명과 학명",
+        "url": "https://www.bris.go.kr/portal/book/childIlustbkDetailPopup.do?ilustbkNo=65&menuId=114",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "Outlook India · 파트나의 한국어 수업과 수강생 인터뷰",
+        "url": "https://www.outlookindia.com/culture-society/finding-a-slice-of-korea-in-patna",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
