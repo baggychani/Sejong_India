@@ -25,11 +25,157 @@
   {
     "id": "IN-AR",
     "capital": "이타나가르 / Itanagar",
+    "description": [
+      {
+        "text": "히말라야 동부에 자리한 아루나찰프라데시는 인도 동북부에서 면적이 가장 넓은 주다. 한때 북동변경지대(NEFA)로 불리다가 1972년 지금의 이름으로 연방직할지가 됐고 1987년 주로 승격됐다.",
+        "keywords": [
+          "북동변경지대"
+        ]
+      },
+      {
+        "text": "주도 이타나가르의 이름은 ‘벽돌 요새’라는 뜻의 이타 요새(Ita Fort)에서 왔다. 성문마다 쓴 재료가 조금씩 다르다. 동문은 돌을 쌓아 만들었고 남문에는 벽돌과 돌판을 함께 썼다.",
+        "keywords": [
+          "이타 요새"
+        ]
+      },
+      {
+        "text": "티베트에서 얄룽창포강이라 부르는 강은 히말라야를 돌아 아루나찰프라데시로 들어오면 시앙강 또는 디항강이라 불린다. 아삼 평야에 이르면 디방강과 로히트강이 합류해 브라마푸트라강을 이룬다.",
+        "keywords": [
+          "시앙강",
+          "브라마푸트라강"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 모어로 가장 많이 꼽힌 니시어도 주 인구의 20.7%에 그쳤다. 니시어와 아디어 등 서로 다른 언어를 쓰는 사람들이 만날 때는 학교 교육을 통해 널리 퍼진 힌디어가 공통어 구실을 한다.",
+        "keywords": [
+          "니시어",
+          "힌디어"
+        ]
+      },
+      {
+        "text": "지로 계곡의 아파타니족은 계단식 논에서 벼와 물고기를 함께 기른다. 대나무나 나무로 만든 관으로 논에 물을 대고, 벼가 익을 무렵 논물을 빼더라도 물고기가 살 수 있도록 논 한쪽에 깊은 웅덩이를 파 둔다.",
+        "keywords": [
+          "지로 계곡",
+          "아파타니족"
+        ]
+      },
+      {
+        "text": "아삼주의 테즈푸르에서 산길을 따라 타왕으로 가려면 셀라 고개를 넘어야 했다. 2024년 3월, 해발 약 4,000m에 셀라 터널이 개통되면서 날씨가 궂을 때도 고갯길을 우회할 수 있게 됐다.",
+        "keywords": [
+          "타왕",
+          "셀라 터널"
+        ]
+      },
+      {
+        "text": "타왕 사원에서 사흘간 열리는 토르갸(Torgya) 축제에서는 승려들이 참(Cham)이라는 가면춤으로 불교 설화와 타왕의 역사를 들려준다. 무지와 미움을 떨쳐 낸다는 뜻으로 제물을 불에 태우는 의식도 치른다.",
+        "keywords": [
+          "토르갸"
+        ]
+      },
+      {
+        "text": "파케 일대의 니시족은 전통 모자에 코뿔새의 부리를 달았다. 지금은 모조 부리를 쓰기도 한다. 새의 번식기가 오면 마을 주민들이 숲에서 나무 구멍에 깃든 코뿔새의 둥지를 찾아 지키고 번식 과정을 기록한다.",
+        "keywords": [
+          "코뿔새"
+        ]
+      },
+      {
+        "text": "남다파 국립공원에서 가장 낮은 곳의 해발 고도는 200m이고 높은 곳은 4,500m를 넘는다. 이처럼 고도 차가 커서 한 공원 안에 상록수림과 온대림, 고산 식생이 함께 나타난다.",
+        "keywords": [
+          "남다파 국립공원"
+        ]
+      },
+      {
+        "text": "2024년 이타나가르에서 열린 인도 전국 케이팝 경연 지역 예선에서는 에일리의 〈첫눈처럼 너에게 가겠다〉를 부른 참가자가 노래 부문에서 우승했다. 춤 부문 우승팀은 스트레이 키즈의 〈神메뉴〉를 골랐다.",
+        "keywords": [
+          "케이팝 경연"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "아루나찰프라데시주 산림국 · 주의 지리와 이타나가르라는 이름의 유래",
+        "url": "https://arunachalforests.gov.in/general-features.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 아루나찰프라데시 명칭 변경과 주 승격",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/feb/doc2023217160401.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 이타 요새의 이름과 동문·남문의 건축 재료",
+        "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/itanagar/ita-fort",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아삼주 캄루프 지구 · 얄룽창포강부터 디항강과 브라마푸트라강까지의 물길",
+        "url": "https://kamrup.assam.gov.in/departments/water-resources",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 주별 개별 모어 응답(C-16)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 아루나찰프라데시에서 힌디어가 공통어가 된 과정",
+        "url": "https://indianexpress.com/article/research/how-hindi-language-became-arunachal-pradeshs-lingua-franca-narendra-modi-5079079/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국가정책위원회(NITI Aayog) · 지로 계곡 아파타니족의 벼농사와 양식",
+        "url": "https://www.nitiforstates.gov.in/public-assets/Best_Practices/Compendiums/A%20Compendium%20of%20OECMs%20in%20India.pdf#page=56",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 2024년 3월 셀라 터널 개통과 타왕 연결 도로",
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2012962&lang=1&reg=20",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Arunachal Times · 타왕 사원의 토르갸 의례와 춤이 들려주는 이야기",
+        "url": "https://archive.arunachaltimes.in/index.php/2020/01/24/three-days-torgya-festival-begins/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Arunachal Times · 토르갸의 사흘간의 가면춤과 의례",
+        "url": "https://archive.arunachaltimes.in/index.php/2024/01/10/torgya-festival-gets-underway/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 산림교육국 · 니시족의 전통 모자와 코뿔새 모조 부리",
+        "url": "https://dfe.gov.in/Fieldforester/july-dec-2018.pdf#page=118",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 야생동물연구소 · 니시족의 코뿔새 둥지 보호 활동",
+        "url": "https://wii.gov.in/uploads/media/pdf/pm_mann_ki_baat_2023.pdf#page=47",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "자연보전재단(NCF) · 파케 주변의 코뿔새 둥지 관찰과 보호",
+        "url": "https://www.ncf-india.org/eastern-himalaya/hornbill-nest-adoption-program",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아루나찰프라데시주 산림국 · 남다파 국립공원의 고도와 식생",
+        "url": "https://arunachalforests.gov.in/wildlife_namdapha_nptr.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 남다파 국립공원의 하천과 고산지대",
+        "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/changlang/namdapha-national-park-tiger-reserve",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2024년 이타나가르 지역 예선의 두 부문 우승곡",
+        "url": "https://india.korean-culture.org/en/1271/board/127/read/131692",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -134,11 +280,154 @@
   {
     "id": "IN-NL",
     "capital": "코히마 / Kohima",
+    "description": [
+      {
+        "text": "나갈랜드는 1963년 12월 1일 인도의 열여섯 번째 주가 됐다. 주도는 코히마이고, 단시리강 평야의 디마푸르는 공항과 기차역이 있어 다른 주에서 나갈랜드로 들어오는 관문이다.",
+        "keywords": [
+          "코히마",
+          "디마푸르"
+        ]
+      },
+      {
+        "text": "디마푸르의 카차리 왕궁 터에는 사암을 깎아 세운 돌기둥이 줄지어 서 있다. 옛사람을 기리는 기념물이었다는 설과 힌두교 신에게 바쳤다는 설이 있지만 정확한 용도는 밝혀지지 않았다.",
+        "keywords": [
+          "카차리 왕궁 터"
+        ]
+      },
+      {
+        "text": "1944년 일본군은 임팔을 공격하면서 디마푸르에서 임팔로 이어지는 보급로를 코히마에서 끊으려 했다. 코히마 전투 때는 일본군과 영국·인도군이 테니스 코트 하나를 사이에 두고 맞서기도 했다.",
+        "keywords": [
+          "코히마 전투",
+          "테니스 코트"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 모어 응답 1위인 코냑어의 비율은 12.3%였다. 주의 공용어는 영어다. 시장에서 모어가 다른 사람들끼리는 아삼어에 벵골어와 여러 지역 말이 섞인 나가미즈어(Nagamese)로 소통한다.",
+        "keywords": [
+          "코냑어",
+          "나가미즈어"
+        ]
+      },
+      {
+        "text": "12월이면 코히마 근교 키사마에서 혼빌 축제(Hornbill Festival)가 열린다. 여러 나가 공동체의 춤과 음악을 보고, 마을 젊은이들이 함께 지내던 숙소인 모룽(Morung)을 공동체별로 비교해 볼 수 있다.",
+        "keywords": [
+          "혼빌 축제",
+          "모룽"
+        ]
+      },
+      {
+        "text": "아오족의 전사 숄에는 가운데 흰 띠를 따라 코끼리와 호랑이, 창 같은 무늬가 검게 그려져 있다. 전통적으로 전공을 세우거나 공동체를 위해 큰 잔치를 베푼 남성이 이 숄을 두를 수 있었다.",
+        "keywords": [
+          "전사 숄"
+        ]
+      },
+      {
+        "text": "코히마 근처 코노마 마을에서는 한 번의 사냥 대회에서 꿩과의 희귀한 새인 회색트라고판이 300마리나 잡혔다. 1998년 마을 의회는 이 새를 지키기 위해 숲에 보호구역을 만들기로 했다. 보호구역 안에서는 사냥을 금지했다.",
+        "keywords": [
+          "코노마",
+          "회색트라고판"
+        ]
+      },
+      {
+        "text": "10월이면 아프리카 남부에서 겨울을 날 비둘기조롱이(Amur Falcon)가 도양 저수지에 모여든다. 한때 이 새를 대량으로 잡던 팡티 마을 주민들은 이제 먼 길을 떠나기 전 새들이 쉬어 가는 잠자리를 지킨다.",
+        "keywords": [
+          "비둘기조롱이",
+          "팡티"
+        ]
+      },
+      {
+        "text": "나갈랜드 주정부와 나갈랜드 대학교가 2023년에 체결한 외국어교육센터 설립 협약에는 한국어 교육 계획도 담겼다. 이듬해 코히마에서는 인도 전국 케이팝 경연의 노래·춤 부문 지역 예선이 열렸다.",
+        "keywords": [
+          "한국어 교육",
+          "케이팝 경연"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "나갈랜드 주지사실 · 1963년 12월 1일 주 승격",
+        "url": "https://lokbhavan.nagaland.gov.in/governors-address-63rd-nagaland-statehood-day-1st-december-2026/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 단시리강 평야와 디마푸르의 교통",
+        "url": "https://www.incredibleindia.gov.in/en/nagaland/dimapur",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 카차리 왕궁 유적의 돌기둥과 여러 해석",
+        "url": "https://www.incredibleindia.gov.in/en/nagaland/dimapur/the-kachari-rajbari-ruins",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "영국 국립육군박물관 · 임팔과 코히마 전투, 디마푸르 보급로",
+        "url": "https://www.nam.ac.uk/explore/battle-imphal",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 주별 개별 모어 응답(C-16)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 동북지역개발부 · 나갈랜드의 공용어와 시장의 나가미즈어",
+        "url": "https://www.mdoner.gov.in/ministry/ner-states/details/nagaland-czMxMTMtQWa",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "나갈랜드주 관광국 · 키사마의 전통 가옥과 모룽",
+        "url": "https://tourism.nagaland.gov.in/hornbill2022/about.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 혼빌 축제에 모이는 나가 공동체의 춤과 음악",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344539&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공영방송 · 12월 1일 키사마에서 개막한 혼빌 축제",
+        "url": "https://newsonair.gov.in/nagaland-27th-hornbill-festival-begins-at-naga-heritage-village-kohima/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 나갈랜드의 직물과 아오족 전사 숄의 무늬",
+        "url": "https://ignca.gov.in/divisionss/janapada-sampada/northeastern-regional-centre/textiles-of-nagaland/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 코노마의 사냥 관행과 야생동물 보호",
+        "url": "https://www.incredibleindia.gov.in/en/nagaland/kohima/khonoma-village",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "국가법령정보센터 · 국제적 멸종위기종 목록에 실린 회색트라고판(Tragopan blythii)의 국명",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=200201&flNm=%5B%EB%B3%84%ED%91%9C%5D+%EA%B5%AD%EC%A0%9C%EC%A0%81+%EB%A9%B8%EC%A2%85%EC%9C%84%EA%B8%B0%EC%A2%85+%EB%AA%A9%EB%A1%9D&flSeq=162188279#page=21",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "Mongabay India · 도양 저수지와 팡티 마을의 철새 보호",
+        "url": "https://india.mongabay.com/2018/05/a-naga-villages-journey-from-hunting-ground-to-safe-haven-for-the-amur-falcon/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 위성 추적으로 확인한 비둘기조롱이의 이동 경로",
+        "url": "https://indianexpress.com/article/india/india-news-india/two-birds-back-in-nagaland-from-siberia/lite/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "나갈랜드주 공보국 · 2023년 외국어교육센터 설립 협약과 한국어 교육 계획",
+        "url": "https://ipr.nagaland.gov.in/mou-signed-launched-centre-excellence-foreign-languages",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2024년 코히마 케이팝 경연 지역 예선",
+        "url": "https://india.korean-culture.org/en/1271/board/127/read/131415",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -154,12 +443,184 @@
   },
   {
     "id": "IN-MN",
+    "names": {
+      "mni": "ꯃꯅꯤꯄꯨꯔ"
+    },
     "capital": "임팔 / Imphal",
+    "description": [
+      {
+        "text": "마니푸르의 한가운데에는 산으로 둘러싸인 임팔 분지가 있다. 주 전체 면적의 약 10%를 차지하는 이 분지에 주도 임팔과 록탁호가 자리한다.",
+        "keywords": [
+          "임팔 분지",
+          "록탁호"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 마니푸리어(메이테이어)를 모어로 답한 비율은 주 전체에서 53.3%, 임팔 시역과 외곽 확장지에서 82.8%였다. 주 전체에서 두 번째와 세 번째로 많은 응답은 타도어와 탕쿨어였다.",
+        "keywords": [
+          "마니푸리어",
+          "82.8%"
+        ]
+      },
+      {
+        "text": "마니푸리어 고유 문자를 메이테이 마예크(Meitei Mayek)라고 한다. 한동안 학교에서는 마니푸리어를 벵골 문자로 가르쳤다. 2006학년도 초등학교 1·2학년부터 고유 문자를 다시 교육과정에 도입했다.",
+        "keywords": [
+          "메이테이 마예크"
+        ]
+      },
+      {
+        "text": "마니푸르에서는 《겨울연가》와 《대장금》 같은 한국 드라마를 DVD와 TV 방송으로 접할 수 있었다. 임팔의 다나만주리 대학교는 2020년 1월에 10주 과정의 한국어 강좌를 열었다.",
+        "keywords": [
+          "겨울연가",
+          "다나만주리 대학교"
+        ]
+      },
+      {
+        "text": "2020년 6월 세종학당재단은 임팔을 새 학당 소재지로 선정했다. 그해 8월 4일 다나만주리 대학교에서 임팔 세종학당이 화상으로 개원식을 열었다.",
+        "keywords": [
+          "임팔 세종학당"
+        ]
+      },
+      {
+        "text": "임팔에는 한국어 학위를 받을 수 있는 마니푸르 대학교도 있다. 이 대학 외국어학과는 세종학당과 별도로 한국어 학사과정과 5년제 통합 석사과정을 운영한다.",
+        "keywords": [
+          "마니푸르 대학교",
+          "통합 석사과정"
+        ]
+      },
+      {
+        "text": "임팔 도심의 캉글라 요새는 마니푸르 왕들이 살던 왕궁 터다. 1891년 영국과의 전쟁에서 패한 뒤 마니푸르는 영국의 지배를 받았다. 1949년 인도 연방에 편입됐고 1972년에 주가 됐다.",
+        "keywords": [
+          "캉글라 요새"
+        ]
+      },
+      {
+        "text": "임팔의 이마 케이텔(Ima Keithel)은 ‘어머니들의 시장’이라는 뜻이다. 여성 상인들이 길 한쪽에서는 채소와 과일, 생선을 팔고, 맞은편에서는 손으로 짠 옷감과 생활용품을 판다.",
+        "keywords": [
+          "이마 케이텔"
+        ]
+      },
+      {
+        "text": "록탁호에는 수초와 흙, 썩어 가는 식물 잔해가 뒤엉켜 만든 섬이 떠다닌다. 현지에서는 이를 품디(Phumdi)라고 한다. 호수 남쪽 케이불 람자오 국립공원은 상가이사슴이 야생에 남아 있는 유일한 곳이다.",
+        "keywords": [
+          "품디",
+          "상가이사슴"
+        ]
+      },
+      {
+        "text": "마니푸르의 힌두교 비슈누파 신자들은 산키르타나(Sankirtana)라는 의례에서 크리슈나의 일생을 노래와 춤으로 들려준다. 집 안뜰에서 공연할 때는 구경하는 사람들이 북을 치고 노래하며 춤추는 이들을 둥글게 둘러싼다.",
+        "keywords": [
+          "산키르타나"
+        ]
+      },
+      {
+        "text": "2023년 5월 메이테이족과 쿠키조(Kuki-Zo) 공동체 사이에 폭력 사태가 일어나 많은 가족이 집을 떠나야 했다. 주정부는 임시 대피소에 머무는 학생들이 인근 공립학교로 옮길 수 있도록 전학 절차를 간소화하고 교재와 학용품을 지원했다.",
+        "keywords": [
+          "2023년 5월",
+          "전학 절차"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인도 경찰연구개발국(BPR&D) · 임팔 분지와 주변 산지의 면적",
+        "url": "https://bprd.mha.gov.in/uploads/pdf/201609180123336398494Report.pdf#page=11",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 마니푸르주 모어별 인구(C-16)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10213",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 임팔 등 도시별 모어 인구(C-16 City)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10240",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르주 교육부 · 초등학교 4학년 교재의 메이테이 문자 주명 표기",
+        "url": "https://manipureducation.gov.in/wp-content/uploads/2020/04/Comic-Textbook-for-Class-4-Part-1.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "북텍사스 대학교 디지털 도서관 · 마니푸리어의 두 문자와 학교 교육",
+        "url": "https://digital.library.unt.edu/ark%3A/67531/metadc1213733/m2/1/high_res_d/MOBILE_MANIPURI_Brief.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "현지 보도 · 2006학년도 초등학교 메이테이 문자 도입 경위",
+        "url": "https://e-pao.net/GP.asp?src=9..190516.may16",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "Journal of North East India Studies · 마니푸르의 한국 드라마 시청과 대중문화",
+        "url": "https://www.jneis.com/wp-content/uploads/2020/12/4.2.2.pdf#page=11",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "세종학당재단 · 2020년 6월 인도 신규 학당 지정",
+        "url": "https://www.ksif.or.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000011&menuNo=30101200&nttId=9220000002020&pageIndex=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Sangai Express · 다나만주리 대학교의 한국어 강좌와 2020년 8월 4일 개원식",
+        "url": "https://e-pao.net/GP.asp?src=7..050820.aug20",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르 대학교 외국어학과 · 한국어 전공 학위과정",
+        "url": "https://www.manipuruniv.ac.in/department/foreign-language-2/courses-offered-2-2-2-2-2-2-2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르주 관광국 · 캉글라 왕궁과 1891년 전쟁",
+        "url": "https://manipurtourism.gov.in/historical-site/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르 주정부 · 인도 연방 편입과 주 승격",
+        "url": "https://manipur.gov.in/manipur-at-a-glance/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르주 관광국 · 임팔 여성 시장의 상점과 품목",
+        "url": "https://manipurtourism.gov.in/places-to-see/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 이마 케이텔의 이름과 여성 상인들",
+        "url": "https://www.incredibleindia.gov.in/en/manipur/imphal/imphal-travel-and-food-guide",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르주 도시계획국 · 록탁호의 품디와 케이불 람자오 국립공원",
+        "url": "https://www.tpmanipur.mn.gov.in/media/filer_public/d0/a7/d0a7bbcd-5152-4ca5-a4d8-850d5dd504d5/rimp_moirang.pdf#page=118",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르주 관광국 · 록탁호와 상가이사슴 서식지",
+        "url": "https://manipurtourism.gov.in/in-around-loktak-lake/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 무형문화유산 · 마니푸르 산키르타나의 노래·북·춤",
+        "url": "https://ich.unesco.org/en/RL/sankirtana-ritual-singing-drumming-and-dancing-of-manipur-00843",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 2023년 5월 시작된 마니푸르의 폭력 사태와 피란",
+        "url": "https://indianexpress.com/article/explained/manipur-violence-explained-causes-trigger-2026-10629319/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마니푸르주 경제조사 2024~25 · 피란 학생의 취학과 교육 지원",
+        "url": "https://assembly.mn.gov.in/user/pages/files/business/papers-laid/Economic%20Survey%20Manipur%2C%202024-25%20Directorate%20of%20Economics%20%26%20Statistics.pdf#page=171",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -510,11 +971,140 @@
   {
     "id": "IN-ML",
     "capital": "실롱 / Shillong",
+    "description": [
+      {
+        "text": "메갈라야는 산스크리트어로 ‘구름의 집’이라는 뜻이다. 1970년 아삼주 안에 메갈라야 자치주가 생기면서 실롱은 두 지역의 행정 중심지를 겸했다. 1972년 1월 21일 메갈라야가 정식 주로 분리된 뒤에도 실롱은 메갈라야의 주도로 남았다.",
+        "keywords": [
+          "구름의 집",
+          "실롱"
+        ]
+      },
+      {
+        "text": "체라푼지라는 이름으로도 알려진 소라(Sohra)와 그 서쪽 마우신람은 비가 많이 내리기로 유명하다. 벵골만에서 수증기를 머금고 온 계절풍이 카시 구릉의 가파른 남쪽 비탈을 타고 올라가면서 많은 비를 뿌린다.",
+        "keywords": [
+          "소라",
+          "마우신람"
+        ]
+      },
+      {
+        "text": "카시족과 자인티아족은 인도고무나무 가지에서 아래로 뻗는 공중뿌리를 개울 건너편으로 유도해 다리를 만든다. 뿌리가 자라면서 서로 붙어 다리가 튼튼해진다. 농리아트 마을에는 이런 뿌리다리가 위아래 두 층으로 놓여 있다.",
+        "keywords": [
+          "공중뿌리",
+          "농리아트"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 모어 응답은 카시어 33.6%, 가로어 31.4%, 프나르어 10.7% 순이었다. 웨스트 자인티아 힐스 지구에서 널리 쓰는 프나르어는 조사표의 카시어 분류 아래 별도의 모어 항목으로 실렸다.",
+        "keywords": [
+          "프나르어"
+        ]
+      },
+      {
+        "text": "카시족·자인티아족·가로족 사회에는 어머니 쪽으로 혈통을 잇는 모계 전통이 있다. 카시족의 막내딸 카트두(Khatduh)는 대대로 물려온 집안 재산을 맡아 관리하며 나이 든 부모와 도움이 필요한 형제자매를 돌본다.",
+        "keywords": [
+          "모계"
+        ]
+      },
+      {
+        "text": "카시 구릉의 콩통(Kongthong) 마을에서는 아이가 태어나면 어머니가 그 아이만의 가락을 지어 준다. 주민들은 서로를 부를 때 그 가락을 짧게 줄여 별명처럼 쓰기도 한다.",
+        "keywords": [
+          "콩통"
+        ]
+      },
+      {
+        "text": "가로족의 추수 축제 왕갈라(Wangala)는 풍요를 가져다준 태양신 살종에게 감사하는 자리다. 깃털로 장식한 머리쓰개를 쓴 사람들이 길쭉한 북의 장단에 맞춰 춤을 춘다. ‘백 개의 북 축제’라는 이름으로도 알려져 있다.",
+        "keywords": [
+          "왕갈라"
+        ]
+      },
+      {
+        "text": "실롱에서는 가을에 히말라야벚나무가 꽃을 피운다. 2019년 11월 실롱에서 열린 인도 국제 벚꽃축제의 협력국은 한국이었다. 주인도한국문화원이 마련한 영화 상영작에는 《공조》와 《아이 캔 스피크》, 《조작된 도시》가 있었다.",
+        "keywords": [
+          "히말라야벚나무",
+          "국제 벚꽃축제"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 메갈라야의 이름과 자치주 시기",
+        "url": "https://ignca.gov.in/divisionss/janapada-sampada/northeastern-regional-centre/introduction-meghalaya/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "메갈라야주 공보국 · 주 승격일과 콩통 마을의 노래 이름",
+        "url": "https://megipr.gov.in/about-meghalaya.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "메갈라야 고등법원 · 아삼주와 메갈라야 자치주의 행정 중심지를 겸한 실롱",
+        "url": "https://meghalayahighcourt.nic.in/history",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "이스트 카시 힐스 지구청 · 소라와 체라푼지라는 지명",
+        "url": "https://eastkhasihills.gov.in/sub-division/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 기상청 · 카시 구릉의 지형과 체라푼지·마우신람의 강수",
+        "url": "https://imdpune.gov.in/Reports/Forecasting_Mannuals/IMD_III-3.6.pdf#page=9",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "Scientific Reports · 카시족과 자인티아족의 인도고무나무 공중뿌리 이용과 결합 원리",
+        "url": "https://www.nature.com/articles/s41598-019-48652-w",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "메갈라야주 관광국 · 농리아트의 두 층짜리 뿌리다리",
+        "url": "https://www.meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/nongriat/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 개별 모어 응답과 언어별 집계(C-16)",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "웨스트 자인티아 힐스 지구청 · 주민들이 쓰는 프나르어",
+        "url": "https://westjaintiahills.gov.in/about-district/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "The Indian Express · 메갈라야의 모계 전통과 카시족 막내딸의 역할",
+        "url": "https://indianexpress.com/article/explained/explained-a-proposed-bill-and-its-possible-ramifications-in-matrilineal-meghalaya-7603014/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 콩통 마을 어머니가 지어 주는 가락",
+        "url": "https://www.incredibleindia.gov.in/en/meghalaya/cherrapunjee/khat-ar-shnong-kongthong",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "메갈라야주 관광국 · 가로족의 추수 축제 왕갈라와 춤",
+        "url": "https://www.meghalayatourism.in/explore/about-meghalaya/dance-music/wangala-dance/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공영방송 · 웨스트 가로 힐스에서 열린 백 개의 북 축제",
+        "url": "https://newsonair.gov.in/meghalayas-100-drums-wangala-festival-begins-in-west-garo-hills-with-traditional-music-and-cultural-performances/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 실롱에서 가을에 꽃피는 히말라야벚나무",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336240&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2019년 실롱 국제 벚꽃축제 한국 협력과 영화 상영 프로그램",
+        "url": "https://india.korean-culture.org/en/271/board/124/read/100798",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [

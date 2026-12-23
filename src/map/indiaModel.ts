@@ -276,6 +276,7 @@ const instituteDetails: DetailRecord[] = institutes.map((institute) => ({
   title: institute.names.ko,
   subtitle: institute.names.en,
   allowances: institute.allowances,
+  description: institute.description,
   facts: [
     { label: "운영기관", value: `${institute.operator.ko} / ${institute.operator.en}` },
     {

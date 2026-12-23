@@ -92,13 +92,6 @@ export function DetailCard({ detail }: { detail: DetailRecord }) {
           {showReligions && <ReligionRow placeId={detail.id} />}
         </dl>
       )}
-      {detail.description?.length ? (
-        <div className="detail-description">
-          <ul>
-            {detail.description.map((item, index) => <li key={index}>{descriptionText(item.text, item.keywords)}</li>)}
-          </ul>
-        </div>
-      ) : null}
       {detail.links && (
         <div className="detail-links">
           {detail.links.map(({ label, href }) => (
@@ -108,6 +101,13 @@ export function DetailCard({ detail }: { detail: DetailRecord }) {
           ))}
         </div>
       )}
+      {detail.description?.length ? (
+        <div className="detail-description">
+          <ul>
+            {detail.description.map((item, index) => <li key={index}>{descriptionText(item.text, item.keywords)}</li>)}
+          </ul>
+        </div>
+      ) : null}
     </article>
   );
 }

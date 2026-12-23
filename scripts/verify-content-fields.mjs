@@ -49,6 +49,46 @@ export function verifyContentFields(outDir) {
   const allNodes = node => [node, ...(node.childNodes ?? []).flatMap(allNodes)];
   const attr = (node, key) => node.attrs?.find(attribute => attribute.name === key)?.value;
   const nodes = allNodes(staticHtml);
+  function checkDescription(node, itemData, record, hasLinks = false) {
+    const description = allNodes(node).find(child => attr(child, "class") === "detail-description");
+    assert.equal(Boolean(description), Boolean(itemData.description?.length), `${itemData.id}: description box must follow source data`);
+    if (description) {
+      assert.equal(description.tagName, "div", `${itemData.id}: description must be always visible`);
+      assert(!allNodes(description).some(child => ["details", "summary", "button"].includes(child.tagName)), `${itemData.id}: description must not have disclosure controls`);
+      const list = description.childNodes.find(child => child.tagName === "ul");
+      assert(list, `${itemData.id}: description must be a bullet list`);
+      const items = list.childNodes.filter(child => child.tagName === "li");
+      assert.equal(items.length, itemData.description.length, `${itemData.id}: each source paragraph needs one bullet`);
+      itemData.description.forEach((item, index) => {
+        record.expect(item.text);
+        const itemText = allNodes(items[index]).filter(child => child.nodeName === "#text").map(child => child.value).join("");
+        assert.equal(itemText, item.text, `${itemData.id}: bullet text must preserve the complete source paragraph`);
+        const keywords = item.keywords ?? [];
+        assert(keywords.length >= 1 && keywords.length <= 2, `${itemData.id}: use one or two keywords per paragraph`);
+        assert.equal(new Set(keywords).size, keywords.length, `${itemData.id}: duplicate keyword`);
+        const marks = allNodes(items[index]).filter(child => child.tagName === "strong" && attr(child, "class") === "description-keyword");
+        assert.equal(marks.length, keywords.length, `${itemData.id}: emphasize each keyword only once`);
+        for (const keyword of keywords) {
+          assert(keyword && item.text.includes(keyword), `${itemData.id}: keyword must occur in its paragraph`);
+          const mark = marks.find(child => child.childNodes.map(text => text.value ?? "").join("") === keyword);
+          assert(mark, `${itemData.id}: missing keyword emphasis: ${keyword}`);
+          const before = items[index].childNodes.slice(0, items[index].childNodes.indexOf(mark));
+          const prefix = before.flatMap(allNodes).filter(child => child.nodeName === "#text").map(child => child.value).join("");
+          assert.equal(prefix.length, item.text.indexOf(keyword), `${itemData.id}: emphasize the first occurrence of ${keyword}`);
+        }
+      });
+      const siblings = description.parentNode.childNodes.filter(child => child.tagName);
+      const previous = siblings[siblings.indexOf(description) - 1];
+      if (hasLinks) {
+        assert.equal(attr(previous, "class"), "detail-links", `${itemData.id}: keep institute links above its description`);
+        assert.equal(siblings[siblings.indexOf(previous) - 1]?.tagName, "dl", `${itemData.id}: links must follow the facts`);
+      } else {
+        assert.equal(previous?.tagName, "dl", `${itemData.id}: description must follow the facts, outside the table`);
+      }
+      assert(!allNodes(description).some(child => /^h[1-6]$/.test(child.tagName)), `${itemData.id}: description must not have an added heading`);
+    }
+  }
+
   for (const state of states) {
     const record = map(`state-${state.id}`);
     record.expect(state.capital);
@@ -84,37 +124,7 @@ export function verifyContentFields(outDir) {
       }
       for (const value of [state.emblem.caption, state.emblem.source, state.emblem.credit, state.emblem.license]) record.expect(value);
     }
-    const description = allNodes(node).find(child => attr(child, "class") === "detail-description");
-    assert.equal(Boolean(description), Boolean(state.description?.length), `${state.id}: description box must follow source data`);
-    if (description) {
-      assert.equal(description.tagName, "div", `${state.id}: description must be always visible`);
-      assert(!allNodes(description).some(child => ["details", "summary", "button"].includes(child.tagName)), `${state.id}: description must not have disclosure controls`);
-      const list = description.childNodes.find(child => child.tagName === "ul");
-      assert(list, `${state.id}: description must be a bullet list`);
-      const items = list.childNodes.filter(child => child.tagName === "li");
-      assert.equal(items.length, state.description.length, `${state.id}: each source paragraph needs one bullet`);
-      state.description.forEach((item, index) => {
-        record.expect(item.text);
-        const itemText = allNodes(items[index]).filter(child => child.nodeName === "#text").map(child => child.value).join("");
-        assert.equal(itemText, item.text, `${state.id}: bullet text must preserve the complete source paragraph`);
-        const keywords = item.keywords ?? [];
-        assert(keywords.length >= 1 && keywords.length <= 2, `${state.id}: use one or two keywords per paragraph`);
-        assert.equal(new Set(keywords).size, keywords.length, `${state.id}: duplicate keyword`);
-        const marks = allNodes(items[index]).filter(child => child.tagName === "strong" && attr(child, "class") === "description-keyword");
-        assert.equal(marks.length, keywords.length, `${state.id}: emphasize each keyword only once`);
-        for (const keyword of keywords) {
-          assert(keyword && item.text.includes(keyword), `${state.id}: keyword must occur in its paragraph`);
-          const mark = marks.find(child => child.childNodes.map(text => text.value ?? "").join("") === keyword);
-          assert(mark, `${state.id}: missing keyword emphasis: ${keyword}`);
-          const before = items[index].childNodes.slice(0, items[index].childNodes.indexOf(mark));
-          const prefix = before.flatMap(allNodes).filter(child => child.nodeName === "#text").map(child => child.value).join("");
-          assert.equal(prefix.length, item.text.indexOf(keyword), `${state.id}: emphasize the first occurrence of ${keyword}`);
-        }
-      });
-      const siblings = description.parentNode.childNodes.filter(child => child.tagName);
-      assert.equal(siblings[siblings.indexOf(description) - 1]?.tagName, "dl", `${state.id}: description must follow the facts, outside the table`);
-      assert(!allNodes(description).some(child => /^h[1-6]$/.test(child.tagName)), `${state.id}: description must not have an added heading`);
-    }
+    checkDescription(node, state, record);
   }
   const instituteList = nodes.find(node => attr(node, "class") === "institute-list");
   assert(instituteList, "missing institute list in the initial map HTML");
@@ -122,6 +132,8 @@ export function verifyContentFields(outDir) {
   assert.deepEqual(instituteRows.map(row => attr(row, "data-id")), institutes.map(institute => institute.id));
   for (const [index, institute] of institutes.entries()) {
     const record = map(`institute-${institute.id}`);
+    const node = nodes.find(node => attr(node, "id") === `institute-${institute.id}`);
+    checkDescription(node, institute, record, true);
     const marks = allNodes(instituteRows[index]).filter(node => attr(node, "class") === "recruitment-mark");
     assert.equal(marks.length, institute.inRecruitmentNotice ? 1 : 0, `${institute.id}: wrong recruitment mark in list`);
     assert.equal(record.text.includes("★ 이번 공고에 포함된 학당"), Boolean(institute.inRecruitmentNotice), `${institute.id}: wrong recruitment mark in reference`);

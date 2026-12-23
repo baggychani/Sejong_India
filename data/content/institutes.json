@@ -101,8 +101,44 @@
     "locationNote": "재단 주소는 DM College of Arts의 P.G. Block이다. 점은 Google 지도에 등록된 King Sejong Institute, Imphal(Khoyathong, Thangmeiband)의 위치다. 건물 출입구를 따로 측량하지는 않았다.",
     "homepage": "https://imphal.sejonghakdang.org",
     "label": { "dx": 12, "dy": 16, "anchor": "start", "leader": true },
+    "description": [
+      {
+        "text": "임팔 세종학당은 주인도한국문화원이 다나만주리 대학교와 협력해 직접 운영한다. 2020년 8월 개원식에서 학당은 첫 학기 수강생이 초급 23명, 중급 20명으로 모두 43명이라고 밝혔다.",
+        "keywords": [
+          "첫 학기",
+          "43명"
+        ]
+      },
+      {
+        "text": "2023년 봄 초급 1반은 대면 수업으로 정원 20명을 모집했다. 당시 공고에 따르면 교재는 《세종한국어 1》이었고, 월·화·목요일에 두 시간씩 12주 동안 총 72시간을 배우는 일정이었다.",
+        "keywords": [
+          "초급 1반",
+          "72시간"
+        ]
+      },
+      {
+        "text": "2026년 2월 다나만주리 대학교가 주최한 한국 유학 설명회에 임팔 세종학당 담당자가 참여했다. 한국 대학 진학을 희망하는 학생들에게 정부 초청 외국인 장학금(GKS)을 비롯한 여러 장학 제도를 소개했다.",
+        "keywords": [
+          "한국 유학 설명회",
+          "GKS"
+        ]
+      },
+      {
+        "text": "2026년 10월 8일, 임팔 세종학당은 한글날을 기념해 마니푸르 대학교 강당에서 케이팝 노래·춤 경연을 열었다. 마니푸르주 전역을 대상으로 한 이 행사에는 한국 음식과 문화를 소개하는 부스도 마련됐다.",
+        "keywords": [
+          "한글날",
+          "케이팝"
+        ]
+      }
+    ],
     "sources": [
-      { "title": "세종학당재단 학당 목록", "url": "https://www.ksif.or.kr/ste/ksf/hkd/ajaxLocalHakdangList_v2.do", "accessed": "2026-11-13" }
+      { "title": "세종학당재단 학당 목록", "url": "https://www.ksif.or.kr/ste/ksf/hkd/ajaxLocalHakdangList_v2.do", "accessed": "2026-11-13" },
+      { "title": "Imphal Times · 주인도한국문화원과 다나만주리 대학교의 학당 개원", "url": "https://www.imphaltimes.com/guest-column/korean-language-study-center-king-sejong-institute-opened-at-dmu-imphal/", "accessed": "2026-12-24" },
+      { "title": "The Sangai Express · 개원식에서 발표한 첫 학기 수강 인원", "url": "https://e-pao.net/GP.asp?src=7..050820.aug20", "accessed": "2026-12-24" },
+      { "title": "다나만주리 대학교 · 임팔 세종학당 2023년 봄 초급 1반 대면 수업 모집 공고", "url": "https://demo.dmu.ac.in/dmu/assets/pages/img/notice/whatsnew/1676122123.pdf#page=1", "accessed": "2026-12-24" },
+      { "title": "The Sangai Express · 2026년 2월 21일 한국 유학 장학 제도 설명회", "url": "https://e-pao.net/GP.asp?src=23.36.220226.feb26", "accessed": "2026-12-24" },
+      { "title": "The Sangai Express · 2026년 한글날 기념 경연과 한국문화 체험 부스", "url": "https://e-pao.net/GP.asp?src=Snipp10..121026.oct26", "accessed": "2026-12-24" },
+      { "title": "Impact TV · 임팔 세종학당의 2026년 10월 8일 행사 보도", "url": "https://www.impacttv.in/latest-news/item/1625-news-in-brief-8-october-2026", "accessed": "2026-12-24" }
     ]
   },
   {

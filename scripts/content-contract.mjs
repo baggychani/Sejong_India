@@ -12,6 +12,7 @@ import { readablePage } from "./readable-html.mjs";
 const publicValue = (format = value => value == null ? "" : String(value)) => ({ kind: "public", format });
 const technical = reason => ({ kind: "technical", reason });
 const name = { ko: publicValue(), en: publicValue(), hi: publicValue(), ta: publicValue(), ml: publicValue(), kn: publicValue() };
+const description = [{ text: publicValue(), keywords: [publicValue()] }];
 const identity = technical("레코드와 URL을 연결하는 내부 식별자다.");
 const layout = technical("지도 라벨의 위치·정렬·연결선 배치 설정이다.");
 const coordinates = technical("지도 도형과 점을 그리기 위한 좌표다.");
@@ -52,7 +53,7 @@ const jsonContracts = {
       name: publicValue(), source: publicValue(), credit: publicValue(), license: publicValue() },
     censusGroup: technical("종교 페이지를 인구조사 분류에 연결하는 키다. 전국 인원수·비율과 상위 지역은 레코드별 검사로 대조한다.") } },
   states: { targets: row => [["bharat/map", `state-${row.id}`]], schema: {
-    id: identity, names: { ...name, te: publicValue(), mr: publicValue(), or: publicValue(), gu: publicValue(), bn: publicValue() }, capital: publicValue(), capitalNote: publicValue(), majorCities: [publicValue()], description: [{ text: publicValue(), keywords: [publicValue()] }],
+    id: identity, names: { ...name, te: publicValue(), mr: publicValue(), or: publicValue(), gu: publicValue(), bn: publicValue(), mni: publicValue() }, capital: publicValue(), capitalNote: publicValue(), majorCities: [publicValue()], description,
     parts: [{ name: publicValue(), at: coordinates, label: layout }],
     sources: [{ title: publicValue(), url: publicValue(), accessed: publicValue() }],
     emblem: { file: technical("주정부 문장 PNG 파일명이다. 의미와 출처는 caption 및 source로 검사한다."), caption: publicValue(), source: publicValue(), credit: publicValue(), license: publicValue() },
@@ -68,6 +69,7 @@ const jsonContracts = {
   institutes: {
     targets: row => [["bharat/map", `institute-${row.id}`]],
     schema: { id: identity, stateId: technical("학당을 states 및 지도 행정구역에 연결하는 키다. 소속 주 이름은 레코드별 검사로 대조한다."), names: name, operator: name, city: name, address: publicValue(),
+      description,
       // 공고에 포함된 학당만 표시한다. 필드가 없으면 공고 여부를 단정하지 않는다.
       inRecruitmentNotice: publicValue(value => {
         assert.equal(value, true, "inRecruitmentNotice must be true or omitted");
