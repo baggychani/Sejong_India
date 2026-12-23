@@ -2,6 +2,79 @@
   {
     "id": "IN-LA",
     "capital": "레 / Leh · 카르길 / Kargil",
+    "description": [
+      {
+        "text": "라다크는 2019년 10월 31일 잠무 카슈미르주에서 분리돼 연방직할지가 됐다. 이 지도에 표시된 종교 비율은 2011년 인구조사 당시 라다크가 속해 있던 잠무 카슈미르주 전체의 수치다.",
+        "keywords": [
+          "잠무 카슈미르주"
+        ]
+      },
+      {
+        "text": "라다크는 히말라야 너머에 펼쳐진 고산 한랭 사막이다. 눈과 비를 합쳐도 연간 강수량이 100mm 정도에 그친다. 농사를 짓는 주민들에게는 빙하가 녹은 물이 중요한 수원이다.",
+        "keywords": [
+          "한랭 사막"
+        ]
+      },
+      {
+        "text": "레에서 카르길로 가는 길에 님무(Nimmu) 계곡이 있다. 이곳에서 인더스강과 잔스카르강이 만난다. 두 강의 물빛이 달라 합류점에서 한동안 물줄기의 경계가 보인다.",
+        "keywords": [
+          "인더스강",
+          "잔스카르강"
+        ]
+      },
+      {
+        "text": "물길을 끌어와 겨울 공기 속에 물을 뿌리면 물방울이 떨어지면서 얼어붙는다. 이렇게 얼음을 원뿔 모양으로 쌓아 만든 인공 빙하가 아이스 스투파(Ice Stupa)다. 봄이 되면 녹은 물을 탱크에 모아 밭으로 보낸다.",
+        "keywords": [
+          "아이스 스투파"
+        ]
+      },
+      {
+        "text": "2025년 라다크 공용어 규정에는 영어·힌디어·우르두어와 함께 보티어(Bhoti)와 푸르기어(Purgi)가 공용어로 명시돼 있다. 발티어와 라다크어 등 다른 지역 언어의 발전을 지원하는 조항도 있다.",
+        "keywords": [
+          "보티어",
+          "푸르기어"
+        ]
+      },
+      {
+        "text": "2026년 1월 라다크 교육 당국은 유아와 초등학교 1·2학년을 위해 새로 만든 보티어 교과서를 공개했다. 교사들이 이 교과서를 수업에서 활용하는 방법을 배울 수 있도록 연수도 마련했다.",
+        "keywords": [
+          "보티어 교과서"
+        ]
+      },
+      {
+        "text": "누브라 계곡은 실크로드와 이어진 히말라야 교역로의 일부였다. 이곳 훈다르 모래언덕에는 등에 혹이 두 개 달린 쌍봉낙타가 산다. 창탕 고원에서는 유목민 창파족이 파시미나 섬유를 얻기 위해 창탕기 염소를 기른다.",
+        "keywords": [
+          "누브라 계곡",
+          "파시미나"
+        ]
+      },
+      {
+        "text": "카르길에서는 할만(Halman)을 비롯한 여러 품종의 살구를 재배한다. 현지에서는 할만 살구를 말린 것을 파팅(Phating)이라고 한다. 생살구와 말린 살구 모두 인도의 다른 주로 출하한다.",
+        "keywords": [
+          "카르길",
+          "파팅"
+        ]
+      },
+      {
+        "text": "인더스강가의 평지에 자리한 알치 사원은 천 년 가까운 역사를 간직하고 있다. 내부에는 인도와 카슈미르의 미술 전통이 어우러진 벽화와 나무 조각이 남아 있다.",
+        "keywords": [
+          "알치 사원"
+        ]
+      },
+      {
+        "text": "헤미스 사원에서는 티베트 불교의 스승 파드마삼바바의 탄생을 기념해 이틀 동안 축제를 연다. 가면을 쓰고 추는 춤인 참(Cham)에는 여러 신과 파드마삼바바의 여덟 가지 모습이 등장한다.",
+        "keywords": [
+          "헤미스 사원",
+          "참(Cham)"
+        ]
+      },
+      {
+        "text": "한레의 밤하늘 보호구역에서는 마을 주민이 별 관측을 안내한다. 2023년 첫 아마추어 천문 관측 행사를 소개한 라다크 행정부는 주민들에게 소형 망원경 24대를 보급하고 천문 안내 교육을 했다고 밝혔다.",
+        "keywords": [
+          "한레"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
@@ -12,6 +85,86 @@
         "title": "라다크 행정부: 공동 주도",
         "url": "https://heliservice.ladakh.gov.in/kargil",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인도 부족부 · 라다크의 강수량과 얼음 저장 방식",
+        "url": "https://tribal.gov.in/page/ice-stupa",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라다크 재난관리청 · 빙하와 농업용수",
+        "url": "https://ldma.ladakh.gov.in/docs/crisis.pdf#page=8",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국가수자원사업단 · 얼음탑의 원리와 봄철 관개",
+        "url": "https://nwm.gov.in/sites/default/files/Proceedings_7th_Watertalk.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 내무부 · 2019년 라다크 연방직할지 출범",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1590112&lang=2&reg=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관보 · 2025년 라다크 공용어 규정",
+        "url": "https://egazette.gov.in/WriteReadData/2025/263538.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라다크 행정부 · 2026년 1월 보티어 교과서 공개와 교사 연수",
+        "url": "https://ladakh.gov.in/orientation-training-on-newly-developed-bhoti-textbooks-concludes-at-diet-leh/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "레 지구청 · 누브라 계곡의 훈다르 모래언덕과 쌍봉낙타",
+        "url": "https://leh.nic.in/tourist-place/nubra-valley/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라다크 행정부 · 창탕의 유목민과 파시미나 생산",
+        "url": "https://ladakh.gov.in/l-g-vk-saxena-calls-on-union-minister-of-textiles-shri-giriraj-singh-seeks-%E2%82%B975-crore-central-assistance-for-integrated-development-of-ladakhs-pashmina-value-chain/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "카르길 지구청 · 현지 살구 품종과 건조 살구",
+        "url": "https://kargil.nic.in/28428-2/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라다크 관광국 · 인더스강변의 알치 사원과 벽화",
+        "url": "https://www.tourism.ladakh.gov.in/places/alchi-monastery",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "레 지구청 · 헤미스 축제와 가면무",
+        "url": "https://leh.nic.in/swadesh-darshan-leh/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라다크 행정부 · 한레의 천문 관측 행사와 주민 안내자 교육",
+        "url": "https://ladakh.gov.in/hanle-dark-sky-reserve-celebrates-its-first-star-party/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 고고학조사국 · 알치 사원군의 건축과 불교 미술",
+        "url": "https://ignca.gov.in/Asi_data/83540.pdf#page=43",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 레와 카르길 사이 님무 계곡의 두 강",
+        "url": "https://sd2.tourism.gov.in/DocumentRepoFiles/MasterPlan/MPa9850c6f-babb-45b0-838a-d65996ecd802.pdf#page=102",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 누브라 계곡과 히말라야 교역로",
+        "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/the-orchard-of-charm-in-nubra",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 레와 카르길을 포함한 잠무 카슈미르주의 종교별 인구",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/11376",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -906,11 +1059,153 @@
   {
     "id": "IN-UT",
     "capital": "데라둔 / Dehradun · 가이르사인 / Gairsain ☀️",
+    "description": [
+      {
+        "text": "우타라칸드는 2000년 11월 9일 우타르프라데시에서 분리돼 주가 됐다. 주정부는 데라둔을 임시 주도로, 가이르사인을 여름 주도로 안내한다. 북쪽으로는 중국, 동쪽으로는 네팔과 국경을 맞댄다.",
+        "keywords": [
+          "데라둔",
+          "가이르사인"
+        ]
+      },
+      {
+        "text": "가르왈과 쿠마온은 우타라칸드를 이루는 두 역사적 지역이다. 2011년 주 전체에서 힌디어를 모어로 신고한 주민은 43.4%, 가르왈리어는 23.0%, 쿠마우니어는 19.9%였다.",
+        "keywords": [
+          "가르왈",
+          "쿠마온"
+        ]
+      },
+      {
+        "text": "갠지스강의 상류를 따라 올라가면 강의 이름이 바뀐다. 가우무크에서 발원한 바기라티강이 데브프라야그에서 알라크난다강을 만난다. 두 강이 합쳐진 곳부터 현지에서 강가(Ganga)라고 부른다.",
+        "keywords": [
+          "바기라티강",
+          "데브프라야그"
+        ]
+      },
+      {
+        "text": "우타라칸드의 차르 담(Char Dham)은 히말라야의 네 성지를 잇는 순례길이다. 전통적으로 야무노트리에서 시작해 강고트리와 케다르나트를 거쳐 바드리나트에서 마치는 시계 방향의 여정이다.",
+        "keywords": [
+          "차르 담"
+        ]
+      },
+      {
+        "text": "하리드와르의 하르 키 파우리(Har Ki Pauri)는 갠지스강으로 내려가는 계단식 강변이다. 이곳에서 저녁에 열리는 강가 아르티는 강을 향해 등불을 바치는 의식이다. 불빛이 강물 위에 일렁이는 모습을 볼 수 있다.",
+        "keywords": [
+          "강가 아르티"
+        ]
+      },
+      {
+        "text": "리시케시의 한 아슈람은 ‘비틀스 아슈람’이라는 별명으로 알려져 있다. 비틀스가 1968년 이곳에 머물며 명상을 배우고 곡을 썼기 때문이다. 이때 쓴 곡 가운데 일부는 흔히 《화이트 앨범》이라 부르는 음반에 실렸다.",
+        "keywords": [
+          "비틀스 아슈람"
+        ]
+      },
+      {
+        "text": "1974년 3월 차몰리 지구 레니 마을에서 가우라 데비가 이끄는 여성들이 나무를 베려는 벌목꾼을 막아섰다. 히말라야 산림을 지키기 위해 주민들이 벌인 비폭력 저항인 칩코 운동을 대표하는 사건이다.",
+        "keywords": [
+          "가우라 데비",
+          "칩코 운동"
+        ]
+      },
+      {
+        "text": "차몰리 지구의 꽃의 계곡 국립공원은 고산 지대에 야생화가 군락을 이룬 곳이다. 꽃이 가장 풍성한 시기는 7~9월이다. 이곳은 난다데비 국립공원과 함께 유네스코 세계자연유산으로 지정됐다.",
+        "keywords": [
+          "꽃의 계곡"
+        ]
+      },
+      {
+        "text": "쿠마온 지역에서는 집안 의례를 치를 때 바닥에 아이판(Aipan)이라는 문양을 그린다. 벽돌처럼 붉은 바탕 위에 쌀가루로 쑨 흰 풀을 써서 기하학무늬와 종교적 상징을 그려 넣는다.",
+        "keywords": [
+          "아이판"
+        ]
+      },
+      {
+        "text": "2022년 주인도한국문화원이 발표한 케이팝 경연대회 일정에는 데라둔 지역 예선이 6월 10일로 잡혀 있었다. 문화원은 이 지역의 한국문화 팬클럽인 ‘Korean Culture Dehradun Fanclub’을 현지 주관 단체로 소개했다.",
+        "keywords": [
+          "데라둔",
+          "한국문화 팬클럽"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "우타라칸드 주정부 · 우타르프라데시에서의 분리와 가르왈·쿠마온",
+        "url": "https://cm.uk.gov.in/at-a-glance/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드 주총리실 · 주 출범일과 임시·여름 주도",
+        "url": "https://cm.uk.gov.in/geography/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드 관광청 · 바기라티강의 발원지와 알라크난다강 합류점",
+        "url": "https://uttarakhandtourism.gov.in/destination/gangotri",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드 관광청 · 차르 담의 네 성지와 순례 순서",
+        "url": "https://www.uttarakhandtourism.gov.in/experiences/char-dham",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "하리드와르 지구청 · 하르 키 파우리의 위치",
+        "url": "https://haridwar.nic.in/tourist-place/har-ki-pauri/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드 관광청 · 하리드와르의 강가 아르티 의식",
+        "url": "https://www.uttarakhandtourism.gov.in/public/destination/haridwar",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 리시케시의 비틀스 아슈람과 음악",
+        "url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh/beatles-ashram",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드주 생물다양성위원회 · 가르왈 히말라야의 칩코 운동",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3fcdb3b4550e745d29a64a696047067b7/uploads/2025/02/20250228734549136.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드 산림운동 자료 · 1974년 레니 마을과 가우라 데비",
+        "url": "https://uaoa.gov.in/sites/default/files/2025-08/Forest%20Movement%20of%20Uttarakhand.pdf#page=16",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드 관광청 · 꽃의 계곡의 개화기와 생태",
+        "url": "https://www.uttarakhandtourism.gov.in/explore/valley-of-flowers",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드주 · 아이판의 바탕색과 쌀가루 풀",
+        "url": "https://cdn.s3waas.gov.in/s36faa8040da20ef399b63a72d0e4ab575/uploads/2024/06/2024061243.pdf#page=13",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 쿠마온의 아이판 문양과 의례",
+        "url": "https://www.incredibleindia.gov.in/en/uttarakhand/aipan-the-vibrant-folk-art-of-uttarakhand",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 난다데비와 꽃의 계곡 국립공원",
+        "url": "https://whc.unesco.org/en/list/335",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2022년 전인도 케이팝 경연대회 데라둔 예선 주관 단체와 일정",
+        "url": "https://india.korean-culture.org/en/271/board/124/read/115477",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -1773,6 +2068,73 @@
       "pa": "ਪੰਜਾਬ"
     },
     "capital": "찬디가르 / Chandigarh",
+    "description": [
+      {
+        "text": "펀자브는 페르시아어로 ‘다섯’을 뜻하는 판즈(Panj)와 ‘물’을 뜻하는 아브(Āb)가 합쳐진 지명이다. 이름에 담긴 다섯 강은 옛 펀자브 지방을 가로지르는 젤룸강·체나브강·라비강·베아스강·수틀레지강이다.",
+        "keywords": [
+          "다섯 강"
+        ]
+      },
+      {
+        "text": "1947년 영국령 인도가 분할 독립하면서 펀자브도 인도와 파키스탄으로 나뉘었다. 1966년 인도 쪽 펀자브에서 하리아나가 분리되고 산악 지역 일부가 히마찰프라데시로 넘어갔다.",
+        "keywords": [
+          "하리아나",
+          "히마찰프라데시"
+        ]
+      },
+      {
+        "text": "인도 펀자브주에서는 구르무키 문자로 펀자브어를 쓴다. 2011년 인구조사에서 펀자브어를 모어로 신고한 주민은 주 전체의 89.8%였다. 하리아나와 공유하는 주도 찬디가르에서는 같은 응답이 22.0%였다.",
+        "keywords": [
+          "구르무키 문자",
+          "펀자브어"
+        ]
+      },
+      {
+        "text": "암리차르의 시크교 성지 하르만디르 사히브는 황금사원이라는 이름으로도 알려져 있다. 사방에 출입구가 있고, 공동 식당인 랑가르(Langar)에서는 종교나 카스트, 성별에 관계없이 누구나 무료로 식사할 수 있다.",
+        "keywords": [
+          "황금사원",
+          "랑가르"
+        ]
+      },
+      {
+        "text": "1919년 4월 13일 암리차르의 잘리안왈라 바그에서 영국 식민지 군대가 집회에 모인 사람들에게 총을 쐈다. 인도 독립운동의 중요한 전환점이 된 이 학살을 기리는 추모 시설이 현장에 남아 있다.",
+        "keywords": [
+          "잘리안왈라 바그"
+        ]
+      },
+      {
+        "text": "암리차르에서 파키스탄 쪽으로 가면 인도의 아타리와 파키스탄의 와가가 국경을 사이에 두고 마주 본다. 저녁이면 양국 국경수비대가 행진을 선보이고 양쪽 국기를 동시에 내린다.",
+        "keywords": [
+          "아타리",
+          "와가"
+        ]
+      },
+      {
+        "text": "펀자브의 녹색혁명 시기에는 관개 시설과 새로운 재배 기술이 함께 보급됐다. 인도 중앙지하수위원회 자료에 따르면 밀의 헥타르당 수확량은 1965~1966년 1,104kg에서 1970~1971년 2,238kg으로 두 배가량 늘었다.",
+        "keywords": [
+          "녹색혁명"
+        ]
+      },
+      {
+        "text": "바이사키는 펀자브 농민들이 밀 수확을 시작하는 시기의 축제이자 시크교의 기념일이다. 1699년 이날 시크교의 열 번째 스승 구루 고빈드 싱이 아난드푸르 사히브에서 신앙 공동체 칼사(Khalsa)를 세웠다.",
+        "keywords": [
+          "바이사키",
+          "칼사"
+        ]
+      },
+      {
+        "text": "펀자브와 하리아나의 전통 자수 풀카리(Phulkari)는 ‘꽃 작업’이라는 뜻이다. 손으로 짠 무명천의 뒷면에서 올을 세며 길고 짧은 땀으로 수놓으면 앞면에 색실로 만든 기하학무늬가 드러난다.",
+        "keywords": [
+          "풀카리"
+        ]
+      },
+      {
+        "text": "잔디알라 구루의 타테라 장인들은 구리와 황동 판을 두드려 접시와 물 항아리를 만든다. 달군 금속에 작은 망치 자국을 이어 무늬를 내고 모래와 타마린드 즙으로 표면을 문질러 광을 낸다.",
+        "keywords": [
+          "타테라"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
@@ -1783,6 +2145,76 @@
         "title": "펀자브 주정부: 주도",
         "url": "https://punjab.gov.in/",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인도 환경산림기후변화부 · 펀자브의 페르시아어 어원과 다섯 강",
+        "url": "https://moef.gov.in/uploads/2017/09/Punjab.pdf#page=51",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 내무부 · 1966년 펀자브 재편법",
+        "url": "https://mha.gov.in/files/acts_rules_documets/punjabreorganisationact1966.pdf#page=6",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "히마찰프라데시 주정부 · 1966년 편입된 펀자브 산악 지역",
+        "url": "https://himachal.nic.in/Content/HtmlPage?qs=LdEF+AuYkB6pwWdrg4hgeg%3D%3D",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "찬디가르 행정청 · 두 주의 공동 주도와 연방직할지",
+        "url": "https://chandigarh.gov.in/about-us",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 하르만디르 사히브의 네 출입구",
+        "url": "https://sansadkikala.ignca.gov.in/details/sthapatya-deergha/en?goto=21",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 암리차르 황금사원과 공동 식사",
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1652418&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "암리차르 지구청 · 1919년 잘리안왈라 바그 학살과 추모 시설",
+        "url": "https://amritsar.nic.in/tourist-place/jallian-wala-bagh/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 아타리와 와가의 국기 하강식",
+        "url": "https://www.incredibleindia.gov.in/en/punjab/amritsar/attari-wagah-border",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 중앙지하수위원회 · 펀자브의 관개와 녹색혁명기 밀 수확량",
+        "url": "https://www.cgwb.gov.in/old_website/WQ/Punjab%20Book%20Final%20for%20Printing.pdf#page=45",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공영방송 · 바이사키와 칼사 창설",
+        "url": "https://newsonair.gov.in/baisakhi-being-celebrated-in-punjab-with-enthusiasm/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 풀카리의 천과 자수 기법",
+        "url": "https://ignca.gov.in/PDF_data/Report_Mapping_Indian_Textiles.pdf#page=222",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 무형문화유산 · 잔디알라 구루의 타테라 금속 공예",
+        "url": "https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845?RL=00845",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "펀자브 주정부 · 펀자브어와 구르무키 문자",
+        "url": "https://punjab.gov.in/know-punjab/",
+        "accessed": "2026-12-24"
       }
     ],
     "capitalNote": "찬디가르는 하리아나와 공유하는 주도이며, 별도의 연방직할지다.",
@@ -1802,11 +2234,163 @@
   {
     "id": "IN-RJ",
     "capital": "자이푸르 / Jaipur",
+    "description": [
+      {
+        "text": "라자스탄 서부에서 파키스탄 국경으로 이어지는 타르사막에는 자이살메르가 있다. 한편 아라발리산맥의 마운트아부는 숲이 우거진 산에 둘러싸여 있어 더위를 피해 사람들이 찾는 고지대 휴양지다.",
+        "keywords": [
+          "타르사막",
+          "마운트아부"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 주 인구의 36.9%가 라자스타니어를, 27.3%가 힌디어를, 9.0%가 마르와리어를 모어로 신고했다. 라자스타니어와 마르와리어는 이 조사에서 서로 다른 모어 항목으로 집계됐다.",
+        "keywords": [
+          "라자스타니어",
+          "마르와리어"
+        ]
+      },
+      {
+        "text": "북부 칼리방간의 초기 하라파 문화층에서는 밭을 간 흔적이 발굴됐다. 서로 다른 방향으로 낸 고랑들이 교차하는 모습이 남아 있어 당시 농민들이 땅을 어떻게 갈았는지 짐작할 수 있다.",
+        "keywords": [
+          "칼리방간"
+        ]
+      },
+      {
+        "text": "자이푸르는 1727년 자이 싱 2세가 세운 계획도시다. 성벽 안쪽에 격자 모양으로 길을 냈다. 1876년 영국 왕세자의 방문을 맞아 건물에 분홍색을 칠한 뒤 ‘핑크 시티’라는 별명이 붙었다.",
+        "keywords": [
+          "자이푸르",
+          "핑크 시티"
+        ]
+      },
+      {
+        "text": "자이 싱 2세가 자이푸르에 세운 잔타르 만타르 천문대에서는 관측 기구 자체가 건축물이다. 거대한 석조 해시계를 비롯해 맨눈으로 천체의 위치를 측정할 수 있도록 설계한 기구들이 들어서 있다.",
+        "keywords": [
+          "잔타르 만타르"
+        ]
+      },
+      {
+        "text": "아바네리 마을의 찬드 바오리는 수면까지 계단으로 내려가는 우물이다. 세 면에 놓인 계단은 지그재그로 맞물리고, 나머지 한 면에는 창과 발코니에 조각을 새긴 3층짜리 누각이 서 있다.",
+        "keywords": [
+          "찬드 바오리"
+        ]
+      },
+      {
+        "text": "모래와 비슷한 금빛을 띠는 자이살메르성은 소나르 킬라(Sonar Quila), 곧 ‘황금 요새’로도 불린다. 라자스탄의 산성들을 묶은 유네스코 세계유산으로, 성벽 안에는 지금도 주민들이 살고 있다.",
+        "keywords": [
+          "자이살메르성"
+        ]
+      },
+      {
+        "text": "우다이푸르의 피촐라 호수 한가운데에는 자그니와스와 자그만디르 두 섬이 있다. 호수 동쪽 기슭에는 왕궁이 서 있어 해 질 무렵 배를 타고 물 위에서 왕궁을 바라볼 수 있다.",
+        "keywords": [
+          "피촐라 호수"
+        ]
+      },
+      {
+        "text": "자이푸르 서쪽 약 30km의 바그루에서는 나무판으로 천에 무늬를 찍는다. 다부(Dabu) 기법으로 쪽물을 들일 때는 염료가 스며들지 않을 부분에 진흙 반죽을 먼저 찍어 무늬를 남긴다.",
+        "keywords": [
+          "바그루",
+          "다부"
+        ]
+      },
+      {
+        "text": "칼벨리아 공동체의 춤에는 한때 뱀을 다루던 사람들의 삶이 담겨 있다. 검은 치마를 입은 여성들이 뱀의 움직임을 따라 몸을 휘며 돌고, 남성들은 칸자리라는 타악기와 풍기라는 관악기를 연주한다.",
+        "keywords": [
+          "칼벨리아"
+        ]
+      },
+      {
+        "text": "바라트푸르의 케올라데오 국립공원은 한때 왕실에서 오리를 사냥하던 습지였다. 오늘날에는 여러 종류의 새가 번식하고 겨울을 나는 서식지로 보호받는다.",
+        "keywords": [
+          "케올라데오 국립공원"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인도 관광부 · 타르사막 자이살메르성의 주민과 상점",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 아라발리산맥의 마운트아부",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/mount-abu",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 고고학조사국 · 칼리방간의 취락과 밭고랑 유적",
+        "url": "https://ignca.gov.in/Asi_data/88329.pdf#page=152",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 1727년 자이푸르 건설과 1876년 왕세자 방문",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 자이푸르 성곽도시의 격자형 도로",
+        "url": "https://whc.unesco.org/en/list/1605/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 잔타르 만타르의 관측 기구와 석조 해시계",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/jantar-mantar",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 잔타르 만타르의 맨눈 천문 관측",
+        "url": "https://whc.unesco.org/en/list/1338/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라자스탄주 관광국 · 찬드 바오리의 세 면을 따라 놓인 계단과 누각",
+        "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라자스탄주 관광국 · 자이살메르의 황금 요새",
+        "url": "https://www.tourism.rajasthan.gov.in/jaisalmer.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라자스탄주 관광국 · 우다이푸르 피촐라 호수와 궁전",
+        "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/lake-pichola.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 바그루의 목판 날염과 다부 기법",
+        "url": "https://ignca.gov.in/PDF_data/Report_Mapping_Indian_Textiles.pdf#page=127",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 무형문화유산 · 칼벨리아의 민요와 춤",
+        "url": "https://ich.unesco.org/en/RL/kalbelia-folk-songs-and-dances-of-rajasthan-00340",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 케올라데오 국립공원의 유래와 조류 서식지",
+        "url": "https://culture.gov.in/keoladeo-national-park",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 우다이푸르와 피촐라 호수의 궁전",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/udaipur",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 아바네리 마을 찬드 바오리의 물 관리 기능",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/chand-baori",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -1824,12 +2408,173 @@
   },
   {
     "id": "IN-GJ",
+    "names": {
+      "gu": "ગુજરાત"
+    },
     "capital": "간디나가르 / Gandhinagar",
+    "description": [
+      {
+        "text": "1960년 5월 1일 봄베이주가 나뉘면서 구자라트주와 마하라슈트라주가 생겼다. 2011년 인구조사에서 구자라트 주민의 85.9%가 구자라트어를 모어로 신고했다. 구자라트 문자로 주 이름을 쓰면 ગુજરાત다.",
+        "keywords": [
+          "봄베이주",
+          "구자라트어"
+        ]
+      },
+      {
+        "text": "아라비아해와 맞닿은 구자라트의 주도는 간디나가르다. 주의 경제활동을 이끄는 도시로는 아마다바드가 꼽힌다. 남쪽 수라트에서는 직물 거래와 다이아몬드 가공 산업이 발달했다.",
+        "keywords": [
+          "간디나가르",
+          "아마다바드"
+        ]
+      },
+      {
+        "text": "쿠치 지방의 건조한 카디르섬에는 인더스 문명의 도시 돌라비라 유적이 있다. 이곳 사람들은 비가 올 때 물이 흐르는 두 하천을 이용했다. 성벽으로 둘러싸인 도시에는 물을 모아 두는 저수지와 배수 시설이 남아 있다.",
+        "keywords": [
+          "돌라비라"
+        ]
+      },
+      {
+        "text": "파탄의 라니 키 바브(Rani ki Vav)는 11세기에 지은 계단식 우물이다. 일곱 층을 따라 땅속으로 내려가며 신화 속 인물과 일상생활을 새긴 조각을 볼 수 있다. 인도 문화부는 이 우물의 구조를 거꾸로 세운 사원에 비유한다.",
+        "keywords": [
+          "라니 키 바브"
+        ]
+      },
+      {
+        "text": "파탄에서는 비단을 짜기 전에 날실과 씨실을 모두 무늬에 맞춰 묶고 물들인다. 베틀에서 두 방향의 실을 정확히 맞춰야 또렷한 무늬가 드러난다. 이렇게 짠 옷감이 파톨라(Patola)다.",
+        "keywords": [
+          "파톨라"
+        ]
+      },
+      {
+        "text": "아마다바드 구시가에는 폴(Pol)이라 부르는 작은 주거 구역이 여럿 있다. 목조 장식이 돋보이는 집들 사이로 난 좁은 길을 따라가면 공동 우물과 새 모이대가 있는 광장이 나온다. 구시가는 2017년 유네스코 세계유산에 올랐다.",
+        "keywords": [
+          "폴(Pol)",
+          "공동 우물"
+        ]
+      },
+      {
+        "text": "1930년 마하트마 간디는 소금에 세금을 매기는 영국 식민 정부에 항의해 소금 행진에 나섰다. 사바르마티 아슈람에서 해안 마을 단디까지 걸어간 간디와 일행은 바닷가의 소금을 직접 주워 소금법에 저항했다.",
+        "keywords": [
+          "소금 행진",
+          "단디"
+        ]
+      },
+      {
+        "text": "나브라트리 축제에는 가르바(Garba)를 춘다. 구멍을 낸 토기 안에 등불을 밝히거나 여신 암바의 상을 가운데 놓고 그 주위를 반시계 방향으로 돈다. 노래와 손뼉에 맞춰 천천히 시작한 춤은 점점 빨라진다.",
+        "keywords": [
+          "가르바"
+        ]
+      },
+      {
+        "text": "아난드 일대의 낙농가들은 우유 판로를 확보하기 위해 1946년 협동조합을 세웠다. 아물(Amul) 유업은 1948년 마을 두 곳의 조합이 모은 우유를 하루 약 250L씩 살균해 봄베이에 공급하기 시작했다.",
+        "keywords": [
+          "아물"
+        ]
+      },
+      {
+        "text": "구자라트의 기르 숲은 아시아사자의 서식지로 유명하다. 사자들은 숲을 벗어나 강을 따라 다른 지역으로도 퍼져 나갔다. 인도 정부가 발표한 전국 아시아사자 개체 수는 2020년 674마리에서 2025년 891마리로 늘었다.",
+        "keywords": [
+          "기르 숲",
+          "아시아사자"
+        ]
+      },
+      {
+        "text": "아마다바드는 2025년 주인도한국문화원이 주최한 전인도 케이팝 경연대회의 지역 예선 개최지였다. 전국에서 1,278개 팀이 참가를 신청했고, 열 개 도시에서 예선을 거쳐 7월 뉴델리에서 결선을 열었다.",
+        "keywords": [
+          "케이팝 경연대회"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "마하라슈트라주 관광국 · 1960년 봄베이주의 분리",
+        "url": "https://maharashtratourism.gov.in/festivals/maharashtra-din/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 측량국 · 구자라트어로 표기한 주 지도",
+        "url": "https://surveyofindia.gov.in/UserFiles/files/GUJARAT_STATE_MAP_GUJRATI_2026.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 대통령실 · 쿠치 카디르섬의 돌라비라 유적",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2107386&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 돌라비라의 계절 하천과 저수 시설",
+        "url": "https://whc.unesco.org/en/list/1645/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 파탄의 계단식 우물 라니 키 바브",
+        "url": "https://culture.gov.in/rani-ki-vav-queens-stepwell-patan-gujarat",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "구자라트주 관광국 · 파탄 파톨라의 날실과 씨실 염색",
+        "url": "https://gujarattourism.com/north-zone/patan/patola.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "구자라트주 관광국 · 아마다바드 구시가의 주거 구역과 공동 시설",
+        "url": "https://gujarattourism.com/central-zone/ahmedabad/heritage-walk.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 2017년 아마다바드 구시가의 세계유산 등재",
+        "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=167292",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국가원격탐사센터·국가교육연구훈련위원회 · 간디의 단디 행진",
+        "url": "https://bhuvan-app1.nrsc.gov.in/moe_ncert/help/Dandi_march.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 무형문화유산 · 구자라트의 가르바",
+        "url": "https://ich.unesco.org/en/RL/garba-of-gujarat-01962?RL=01962",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 카이라 낙농 협동조합의 설립과 아물의 초기 우유 공급",
+        "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=132043",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "수라트시 · 섬유 상업과 다이아몬드 가공 산업",
+        "url": "https://www.suratmunicipal.gov.in/Content/Documents/Departments/CESpecial/SuratSmartCitySCP.pdf#page=11",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 환경산림기후변화부 · 2020년과 2025년 아시아사자 개체 수",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223755&lang=2&reg=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2025년 전인도 케이팝 경연대회 지역 예선과 결선",
+        "url": "https://india.korean-culture.org/ko/1271/board/127/read/138660",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "대외경제정책연구원 · 구자라트의 입지와 주도·경제 중심지",
+        "url": "https://www.kiep.go.kr/galleryDownload.es?bid=0001&list_no=1448&seq=1#page=85",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "구자라트주 관광국 · 주도 간디나가르와 기르 숲",
+        "url": "https://gujarattourism.com/about-gujarat.html",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -1848,11 +2593,147 @@
   {
     "id": "IN-HP",
     "capital": "심라 / Shimla · 다람살라 / Dharamshala ❄️",
+    "description": [
+      {
+        "text": "1948년 산악 지대의 번왕국 30곳을 합쳐 히마찰프라데시가 출범했다. 1966년에는 캉그라를 비롯한 펀자브의 산악 지역 대부분이 합류했고, 1971년 1월 25일 정식으로 주가 됐다.",
+        "keywords": [
+          "캉그라"
+        ]
+      },
+      {
+        "text": "심라는 1864년 영국령 인도의 여름 수도로 지정됐다. 산 아래 칼카에서 심라까지 이어지는 협궤 철도는 1903년 개통했다. 열차는 약 96km의 산길에서 터널 100여 개와 아치형 다리를 지난다.",
+        "keywords": [
+          "심라",
+          "협궤 철도"
+        ]
+      },
+      {
+        "text": "히마찰프라데시 주정부는 2017년 다람살라를 두 번째 주도로 지정했다. 주의회가 겨울 회기를 여는 곳은 다람살라의 타포반(Tapovan)이다.",
+        "keywords": [
+          "다람살라",
+          "타포반"
+        ]
+      },
+      {
+        "text": "1959년 달라이 라마가 인도로 망명한 뒤 티베트 망명정부는 처음에 무수리에 자리 잡았다. 이듬해 5월 다람살라로 거처를 옮기면서 이곳에 티베트인 공동체가 형성됐다.",
+        "keywords": [
+          "티베트 망명정부"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 주민들이 모어로 신고한 이름을 따로 보면 파하리어가 31.9%, 캉그리어가 16.2%, 힌디어가 15.7%였다. 인구조사국의 언어 대분류에서는 세 항목이 모두 힌디어에 속한다.",
+        "keywords": [
+          "파하리어",
+          "캉그리어"
+        ]
+      },
+      {
+        "text": "쿨루의 두세라 축제는 힌두력으로 비자야다샤미라 부르는 날 시작해 일주일간 이어진다. 주변 마을에서 모셔 온 신상들이 한자리에 모이고 꽃줄로 장식한 라구나트 신의 수레가 행렬에 나선다.",
+        "keywords": [
+          "쿨루",
+          "두세라"
+        ]
+      },
+      {
+        "text": "히마찰프라데시의 잔칫상인 담(Dham)은 여러 음식을 나뭇잎 접시에 차례로 내는 방식이다. 보티(Boti)라고 불리는 요리사가 음식을 준비하고, 손님은 매번 나오는 요리를 쌀밥과 함께 먹는다.",
+        "keywords": [
+          "담(Dham)"
+        ]
+      },
+      {
+        "text": "캉그라 화파의 세밀화 〈크리슈나와 라다〉는 28×35.5cm 크기의 그림이다. 황금빛 양탄자에 앉은 라다 앞에서 노란 옷을 입은 크리슈나가 몸을 굽히고 있다. 19세기 초에 그린 이 작품은 인도 국립박물관에 소장돼 있다.",
+        "keywords": [
+          "캉그라 화파"
+        ]
+      },
+      {
+        "text": "마날리에서 라하울 계곡으로 가는 길은 과거 폭설로 해마다 약 반년씩 끊겼다. 2020년 피르판잘산맥을 관통하는 길이 9.02km의 아탈 터널이 열리면서 겨울에도 두 지역 사이를 오갈 수 있게 됐다.",
+        "keywords": [
+          "아탈 터널"
+        ]
+      },
+      {
+        "text": "2022년 제7회 한·인도 우호 퀴즈 대회에서 히마찰프라데시의 레인보 국제학교 학생이 북부 지역 대표 두 명 중 한 명으로 전국 결선에 진출했다. 주인도한국문화원에 따르면 그해 첫 라운드에는 인도 전역의 학교 6,810곳이 참가했다.",
+        "keywords": [
+          "한·인도 우호 퀴즈 대회"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "히마찰프라데시 주정부 · 행정구역의 변천과 1971년 주 승격",
+        "url": "https://himachal.nic.in/Content/HtmlPage?qs=LdEF+AuYkB6pwWdrg4hgeg%3D%3D",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 대통령실 · 여름 수도 심라와 대통령 별장",
+        "url": "https://www.rashtrapatibhavan.gov.in/rashtrapati-niwas-0",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 철도부 · 칼카와 심라를 잇는 산악 철도의 개통과 노선",
+        "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=40150",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "히마찰프라데시 주정부 · 2017년 다람살라 제2주도 지정 고시",
+        "url": "https://himachal.nic.in/WriteReadData/l892s/21_l892s/Dharamshala-50740507.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국립정보센터 · 타포반에서 열린 주의회 겨울 회기",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3f3e52c300b822a8123e7ace55fe15c08/uploads/2026/03/2026031865.pdf#page=4",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "히마찰프라데시 도시계획국 · 다람살라의 티베트인 정착사",
+        "url": "https://tcp.hp.gov.in/Application/uploadDocuments/news/News20170706_171322.pdf#page=28",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 측량국 · 쿨루 두세라의 일정과 행렬",
+        "url": "https://www.surveyofindia.gov.in/files/kullu.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 다람살라 지역의 전통 잔치 음식",
+        "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국립박물관 · 캉그라 화파의 〈크리슈나와 라다〉 소장품 기록",
+        "url": "https://museumsofindia.gov.in/repository/record/nat_del-88-338-9538",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 총리실 · 아탈 터널의 개통과 라하울 계곡의 겨울 교통",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1661260&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "라다크 행정부 · 히마찰프라데시의 번왕국 통합과 주 승격 기념일",
+        "url": "https://ladakh.gov.in/himachal-pradesh-statehood-day-celebrated-at-lok-niwas-under-ek-bharat-shreshtha-bharat-initiative/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2022년 제7회 한·인도 우호 퀴즈 대회 결선 진출자",
+        "url": "https://india.korean-culture.org/en/271/board/124/read/115244",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "달라이 라마 공식 연보 · 무수리와 1960년 다람살라 정착",
+        "url": "https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -1869,11 +2750,163 @@
   {
     "id": "IN-JK",
     "capital": "스리나가르 / Srinagar ☀️ · 잠무 / Jammu ❄️",
+    "description": [
+      {
+        "text": "2019년 10월 31일 인도 정부는 잠무 카슈미르주를 잠무 카슈미르와 라다크 두 연방직할지로 나눴다. 이 지도에 표시된 모어와 종교 비율은 2011년 인구조사 당시 라다크를 포함한 옛 주 전체의 수치다.",
+        "keywords": [
+          "라다크"
+        ]
+      },
+      {
+        "text": "겨울 주도 잠무는 타위강을 따라 발달했다. 오래된 사원이 많아 ‘사원의 도시’라고도 한다. 여름 주도 스리나가르는 카슈미르 계곡의 젤룸강 기슭에 자리 잡았다.",
+        "keywords": [
+          "타위강",
+          "젤룸강"
+        ]
+      },
+      {
+        "text": "계절에 맞춰 두 도시 사이로 관청을 옮기는 관행을 다르바르 무브(Darbar Move)라고 한다. 2026년 가을에도 당국은 스리나가르에서 잠무로 사무실을 옮겨 11월 2일부터 업무를 보도록 했다.",
+        "keywords": [
+          "다르바르 무브"
+        ]
+      },
+      {
+        "text": "2020년 공용어법이 정한 다섯 언어는 카슈미르어·도그리어·우르두어·힌디어·영어다. 2011년 라다크를 포함한 옛 주에서 카슈미르어를 모어로 신고한 주민은 51.7%, 도그리어는 20.0%였다.",
+        "keywords": [
+          "카슈미르어",
+          "도그리어"
+        ]
+      },
+      {
+        "text": "스리나가르의 달 호수에는 나무를 정교하게 조각해 꾸민 수상 가옥이 떠 있다. 시카라(Shikara)라는 나무배가 호수를 오가고 물 위에 시장도 선다. 여름에는 물에 떠 있는 정원에 연꽃이 핀다.",
+        "keywords": [
+          "달 호수",
+          "시카라"
+        ]
+      },
+      {
+        "text": "가을이면 팜포르 고원에 보라색 꽃이 핀다. 주민들은 바구니를 메고 꽃을 따서 붉은 암술머리만 분리해 말린다. 이렇게 얻는 향신료가 사프란이다. 카슈미르에서는 10월 말부터 11월 중순 사이에 수확한다.",
+        "keywords": [
+          "팜포르",
+          "사프란"
+        ]
+      },
+      {
+        "text": "카슈미르의 종이 공예인 파피에마셰에는 폐지와 쌀가루가 쓰인다. 표면을 매끈하게 다듬은 다음 물감으로 무늬를 그려 넣는다. 나카시(Naqashi)라고 부르는 이 장식 단계에서 금박을 입히기도 한다.",
+        "keywords": [
+          "파피에마셰"
+        ]
+      },
+      {
+        "text": "잠무 지방 카투아 지구의 바솔리 마을에서 발달한 세밀화는 선명한 색과 굵은 윤곽선이 특징이다. 화가들은 작은 화면에 종교적인 이야기를 담고 인물과 배경을 정교하게 그려 넣었다.",
+        "keywords": [
+          "바솔리",
+          "세밀화"
+        ]
+      },
+      {
+        "text": "2025년 6월 카트라와 스리나가르 사이에 반데 바라트 열차가 다니기 시작했다. 이 구간의 체나브 철교는 강바닥에서 높이가 359m에 이르고, 협곡을 가로지르는 아치의 양 끝은 467m 떨어져 있다.",
+        "keywords": [
+          "체나브 철교"
+        ]
+      },
+      {
+        "text": "2021년 주인도한국문화원은 잠무의 학생들을 한·인도 우호 퀴즈 대회 북부 지역에 배정했다. 한국의 문화와 전통, 음식 등을 묻는 온라인 시험을 치른 뒤 학교별 대표가 화상으로 도시 예선에 참가하는 방식이었다.",
+        "keywords": [
+          "한·인도 우호 퀴즈 대회"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인도 내무부 · 2019년 잠무 카슈미르주 재편과 두 연방직할지 출범",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1590112&lang=2&reg=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "잠무시 · 타위강과 사원의 도시 잠무",
+        "url": "https://jmc.jk.gov.in/adminjmcpanel/noticefiles/26122017496771538.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "잠무 카슈미르 무역진흥기구 · 스리나가르와 젤룸강",
+        "url": "https://jktpo.jk.gov.in/files/srinagar_Export_Action_plans.pdf#page=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "잠무 카슈미르 행정부 · 여름과 겨울의 주도",
+        "url": "https://cdn.s3waas.gov.in/s384117275be999ff55a987b9381e01f96/uploads/2025/02/2025020560.pdf#page=16",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공영방송 · 2026~2027년 겨울 관청 이전 계획",
+        "url": "https://newsonair.gov.in/jk-govt-orders-annual-darbar-move-of-offices-from-srinagar-to-jammu-for-winter-season-2026-27/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 2020년 잠무 카슈미르 공용어법에 명시된 다섯 언어",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1686899&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 달 호수의 시카라와 수상 시장",
+        "url": "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/srinagar/dal-lake",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국가개혁위원회 · 팜포르의 사프란 재배와 수확",
+        "url": "https://www.nitiforstates.gov.in/public-assets/Best_Practices/Compendiums/A%20Compendium%20of%20OECMs%20in%20India.pdf#page=62",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 카슈미르 사프란의 암술머리와 수확기",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1956610&lang=1&reg=6",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 카슈미르 종이 공예의 재료와 장식 과정",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/sep/doc202396249601.pdf#page=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "잠무 카슈미르 무역진흥기구 · 바솔리 세밀화의 기법과 소재",
+        "url": "https://jktpo.jk.gov.in/adminpanel/files/1020242407964.pdf#page=12",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 카트라와 스리나가르를 잇는 철도와 체나브 철교",
+        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160489&lang=1&reg=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2021년 한·인도 우호 퀴즈 대회의 잠무 지역과 예선 방식",
+        "url": "https://india.korean-culture.org/en/1271/board/127/read/107479",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 스리나가르 젤룸강변의 유적",
+        "url": "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/srinagar/shah-i-hamadan-mosque",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 공보국 · 카투아 지구 바솔리 마을의 그림 전통",
+        "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=150334&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 레와 카르길을 포함한 잠무 카슈미르주의 종교별 인구",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/11376",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -2099,11 +3132,177 @@
   {
     "id": "IN-UP",
     "capital": "러크나우 / Lucknow",
+    "description": [
+      {
+        "text": "1950년 1월 24일 인도 정부가 유나이티드 프로빈시스(United Provinces)의 이름을 우타르프라데시로 바꿨다. 2000년에는 북쪽 히말라야 산악 지역이 떨어져 나가 지금의 우타라칸드주가 됐다.",
+        "keywords": [
+          "우타르프라데시",
+          "우타라칸드주"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 주 인구의 80.2%가 힌디어를, 10.9%가 보지푸리어를, 5.4%가 우르두어를 모어로 신고했다. 보지푸리어를 모어로 꼽은 사람만 2,184만여 명이었다.",
+        "keywords": [
+          "보지푸리어"
+        ]
+      },
+      {
+        "text": "러크나우의 바라 이맘바라는 18세기 아사프 웃 다울라가 세운 건축군이다. 모스크와 계단식 우물 외에도 불불라이야(Bhul Bhulaiya)라고 부르는 미로가 있어 수많은 통로가 복잡하게 얽혀 있다.",
+        "keywords": [
+          "바라 이맘바라",
+          "불불라이야"
+        ]
+      },
+      {
+        "text": "러크나우의 전통 자수 치칸카리는 얇은 천에 무늬를 찍는 일부터 시작한다. 장인이 밑그림을 따라 실로 수를 놓은 다음 천을 깨끗이 빨면 처음에 찍었던 무늬가 지워지고 자수만 남는다.",
+        "keywords": [
+          "치칸카리"
+        ]
+      },
+      {
+        "text": "아그라의 야무나강 기슭에 서 있는 타지마할은 무굴 황제 샤 자한이 아내 뭄타즈 마할을 기리기 위해 세운 묘다. 흰 대리석에 홈을 파고 다른 빛깔의 돌을 맞춰 넣는 상감 기법으로 표면을 장식했다.",
+        "keywords": [
+          "타지마할",
+          "상감"
+        ]
+      },
+      {
+        "text": "칸나우지에서 전통 향수 아타르(Attar)를 만드는 장인들은 구리 용기에 장미나 재스민 같은 꽃을 넣고 끓인다. 꽃향기를 머금은 수증기를 찬물로 식혀 향을 얻는 증류 방식이다.",
+        "keywords": [
+          "칸나우지",
+          "아타르"
+        ]
+      },
+      {
+        "text": "프라야그라지에서는 갠지스강과 야무나강이 만난다. 힌두교 전승에서 눈에 보이지 않는 사라스바티강까지 이곳에 합류한다고 해서 세 강의 합류점이라는 뜻의 트리베니 상감이라 부른다. 쿰브 멜라 순례의 중심지다.",
+        "keywords": [
+          "트리베니 상감"
+        ]
+      },
+      {
+        "text": "바라나시 인근 사르나트는 석가모니가 보드가야에서 깨달음을 얻은 뒤 다섯 제자에게 첫 설법을 했다고 전해지는 곳이다. 인도의 국가 문장은 이곳에서 출토된 아소카왕 석주의 사자상을 본떠 만들었다.",
+        "keywords": [
+          "사르나트",
+          "사자상"
+        ]
+      },
+      {
+        "text": "바라나시는 바나라스라는 이름으로도 알려져 있다. 이곳의 바나라시 사리는 가느다란 비단실로 바탕을 짜면서 자리(Zari)라는 장식용 실로 정교한 무늬를 넣어 만든다.",
+        "keywords": [
+          "바나라시 사리"
+        ]
+      },
+      {
+        "text": "《삼국유사》는 금관가야 수로왕의 왕비 허황옥이 아유타국에서 왔다고 전한다. 그 위치에는 여러 설이 있다. 아유타국을 인도 아요디아로 보는 전승을 계기로 우타르프라데시주와 김해시는 2001년 아요디아에 허황옥 기념물을 세웠다.",
+        "keywords": [
+          "허황옥",
+          "아요디아"
+        ]
+      },
+      {
+        "text": "바라나시의 바나라스 힌두대학교(BHU)에는 외국어학과가 운영하는 한국어 디플로마 과정이 있다. 대학 안내서에 따르면 재학생과 정규 교직원을 대상으로 2년 동안 네 학기에 걸쳐 시간제로 수업한다.",
+        "keywords": [
+          "바나라스 힌두대학교"
+        ]
+      },
+      {
+        "text": "델리 수도권 동쪽의 노이다는 행정구역상 우타르프라데시에 속한다. 2018년 7월 이곳에서 삼성전자의 새 휴대전화 공장이 문을 열었다. 준공식에는 한국과 인도 정상이 함께 참석했다.",
+        "keywords": [
+          "노이다",
+          "삼성전자"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "우타르프라데시 주정부 · 1950년 주 이름 변경",
+        "url": "https://www.nri.up.gov.in/article/en/uttar-pradesh-divas",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타라칸드 주정부 · 2000년 우타르프라데시에서의 분리",
+        "url": "https://cm.uk.gov.in/at-a-glance/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타르프라데시 주정부 · 러크나우의 바라 이맘바라와 미로",
+        "url": "https://www.nri.up.gov.in/article/en/bara-imambara",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타르프라데시주 · 치칸카리의 밑그림과 자수 공정",
+        "url": "https://cdn.s3waas.gov.in/s3310dcbbf4cce62f762a2aaa148d556bd/uploads/2024/05/2024053023.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 타지마할의 입지와 대리석 상감 장식",
+        "url": "https://culture.gov.in/taj-mahal",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 정부 포털 · 칸나우지의 향수와 꽃의 증류",
+        "url": "https://www.india.gov.in/explore-india/odop/details/kannauj-perfume",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타르프라데시주 투자청 · 칸나우지에서 생산하는 여러 향수",
+        "url": "https://invest.up.gov.in/wp-content/themes/investup/pdf/_FINAL-ODOP-ENG-BOOKLET-compressed.pdf#page=55",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 프라야그라지의 트리베니 상감과 쿰브 멜라",
+        "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj/appreciate-the-beauty-of-nature-in-prayagraj",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "우타르프라데시 주정부 · 사르나트와 인도 국가 문장의 유래",
+        "url": "https://nri.up.gov.in/article/en/sarnath",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 섬유부 · 바나라시 비단 사리의 실과 직조 기법",
+        "url": "https://indiahandloombrand.gov.in/pages/downloadFile/banarasi-brocade-silk-saree.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "국사편찬위원회 우리역사넷 · 허황옥 전승과 아유타국의 위치에 관한 여러 견해",
+        "url": "https://contents.history.go.kr/front/ht/view.do?levelId=ht_001_0060_0010_0030",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 김해시와 우타르프라데시주의 허황옥 기념물 조성",
+        "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/ayodhya/memorial-of-heo-hwang-ok",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "바나라스 힌두대학교 · 외국어 과정 목록",
+        "url": "https://www.bhu.ac.in/site/Page/1_3255_6884_Controller-of-Examinations-Courses-Offered",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "바나라스 힌두대학교 · 한국어 디플로마의 수강 대상과 학기 편성",
+        "url": "https://storage.bhu.ac.in/strapi-media/uploads/Diploma_and_Certificate_Courses_Admission_Information_Bulletin_2026_Revised_30112026_903638a17a.pdf#page=34",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "삼성전자 인도법인 · 2018년 7월 노이다 휴대전화 공장 준공식",
+        "url": "https://news.samsung.com/in/samsung-inaugurates-worlds-largest-mobile-factory-in-india",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 총리실 · 양국 정상의 노이다 휴대전화 공장 준공식 참석",
+        "url": "https://www.pmindia.gov.in/en/news_updates/pm-korean-president-inaugurate-mobile-manufacturing-facility-in-noida/",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -3447,11 +4646,133 @@
   {
     "id": "IN-CH",
     "capital": "찬디가르 / Chandigarh",
+    "description": [
+      {
+        "text": "1947년 영국령 인도가 분할 독립하면서 펀자브의 주도 라호르가 파키스탄에 속하게 됐다. 인도 쪽 펀자브에는 새로운 주도가 필요했다. 히말라야 기슭 시왈릭 구릉 아래에 찬디가르를 세운 배경이다.",
+        "keywords": [
+          "라호르",
+          "시왈릭 구릉"
+        ]
+      },
+      {
+        "text": "찬디가르의 이름은 힘의 여신 찬디를 모신 사원에서 유래했다. 사원 너머에 요새가 있어 여신의 이름에 요새를 뜻하는 말 가르(Garh)가 붙었다.",
+        "keywords": [
+          "여신 찬디",
+          "가르(Garh)"
+        ]
+      },
+      {
+        "text": "1966년 11월 1일 펀자브주 개편으로 찬디가르 자체가 연방직할지가 됐다. 시내에서 펀자브와 하리아나 두 주의 행정 업무를 보지만, 도시의 행정구역은 어느 쪽에도 속하지 않는다.",
+        "keywords": [
+          "연방직할지"
+        ]
+      },
+      {
+        "text": "2011년 찬디가르 주민이 모어로 신고한 언어는 힌디어 67.8%, 펀자브어 22.0%, 보지푸리어 2.3% 순이었다. 이 수치의 범위는 인근 두 주의 도시들을 제외한 찬디가르 연방직할지다.",
+        "keywords": [
+          "힌디어",
+          "펀자브어"
+        ]
+      },
+      {
+        "text": "건축가 르 코르뷔지에는 찬디가르의 도시계획을 짜면서 도로마다 다른 역할을 부여했다. 섹터(Sector)라는 구역의 경계를 이루는 길은 V3, 상점이 늘어선 길은 V4, 집 앞까지 들어가는 길은 V6로 구분했다.",
+        "keywords": [
+          "르 코르뷔지에",
+          "섹터"
+        ]
+      },
+      {
+        "text": "찬디가르의 캐피톨 콤플렉스에는 고등법원·정부청사·의사당이 넓은 광장을 사이에 두고 서 있다. 이 건축군은 2016년 르 코르뷔지에의 여러 나라 작품과 함께 유네스코 세계유산에 올랐다.",
+        "keywords": [
+          "캐피톨 콤플렉스"
+        ]
+      },
+      {
+        "text": "찬디가르 정부박물관·미술관의 소장품 중 일부는 라호르 중앙박물관에서 왔다. 1948년 두 나라가 소장품을 나누면서 인도는 간다라 조각과 무굴·파하리 화파 세밀화 등을 포함한 40%를 넘겨받았다.",
+        "keywords": [
+          "간다라 조각"
+        ]
+      },
+      {
+        "text": "네크 찬드는 1957년부터 여가 시간에 남몰래 정원을 꾸몄다. 팔찌, 깨진 도자기, 타일, 유리병처럼 버려진 물건으로 조각상을 만들었다. 이렇게 시작한 정원이 오늘날 찬디가르의 록 가든이다.",
+        "keywords": [
+          "네크 찬드",
+          "록 가든"
+        ]
+      },
+      {
+        "text": "찬디가르의 수크나 호수는 1958년에 만든 인공 호수다. 시왈릭 구릉에서 비가 내릴 때 물이 흘러내리는 하천 수크나 초(Sukhna Choe)를 둑으로 막아 조성했다.",
+        "keywords": [
+          "수크나 호수"
+        ]
+      },
+      {
+        "text": "2021년 전인도 한식 요리 대회에서 찬디가르의 학생 가잘 타네자가 일반 부문 1위를 차지했다. 결선에서 한국식 프라이드치킨과 콘치즈, 채소전, 닭고기 김밥을 한 접시에 담아냈다.",
+        "keywords": [
+          "한식 요리 대회"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "찬디가르 행정청 · 라호르를 대신할 주도 선정과 도시계획",
+        "url": "https://chandigarh.gov.in/historical-background",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "찬디가르 행정청 · 지명 유래와 1966년 공동 주도 지정",
+        "url": "https://chandigarh.gov.in/about-us",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 내무부 · 1966년 펀자브 재편법의 찬디가르 연방직할지 조항",
+        "url": "https://mha.gov.in/files/acts_rules_documets/punjabreorganisationact1966.pdf#page=6",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "찬디가르 행정청 · 르 코르뷔지에의 도로 분류와 섹터 구조",
+        "url": "https://chandigarh.gov.in/circulation",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 캐피톨 콤플렉스의 세 건물과 세계유산 등재",
+        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chandigarh/complexe-du-capitole.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "찬디가르 정부박물관·미술관 · 1948년 라호르 중앙박물관 소장품 분배",
+        "url": "https://chdmuseum.gov.in/index.php/home/about",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "찬디가르 관광청 · 네크 찬드가 록 가든을 조성한 과정",
+        "url": "https://chandigarhtourism.gov.in/rock-garden",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "찬디가르 행정청 · 시왈릭 구릉과 수크나 호수",
+        "url": "https://chandigarh.gov.in/sites/default/files/documents/physical-setting.pdf#page=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "찬디가르 행정청 · 고등법원과 의사당, 정부청사의 배치",
+        "url": "https://chandigarh.gov.in/sites/default/files/documents/heritage.pdf#page=13",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2021년 전인도 한식 요리 대회 수상자와 결선 요리",
+        "url": "https://india.korean-culture.org/en/1271/board/127/read/112754",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -3465,11 +4786,158 @@
   {
     "id": "IN-MP",
     "capital": "보팔 / Bhopal",
+    "description": [
+      {
+        "text": "1956년 11월 1일 여러 지역을 통합해 마디아프라데시주가 출범했다. 2000년 11월 1일에는 이 주에 속한 16개 지구가 차티스가르주로 분리됐다.",
+        "keywords": [
+          "차티스가르주"
+        ]
+      },
+      {
+        "text": "나르마다강은 자발푸르를 지나 베다가트(Bhedaghat)의 대리석 절벽 사이를 흐른다. 좁은 협곡을 빠져나온 강물은 북쪽의 빈디아산맥과 남쪽의 사트푸라산맥 사이에 길게 펼쳐진 평야를 따라 서쪽으로 흘러간다.",
+        "keywords": [
+          "나르마다강",
+          "베다가트"
+        ]
+      },
+      {
+        "text": "2011년 주 전체 인구의 68.0%가 힌디어를 모어로 신고했다. 말비어는 6.4%, 분델리어는 5.9%였다. 인도 인구조사국은 이 세 모어를 힌디어라는 큰 분류 안에 두고 각각의 응답 인원도 공개했다.",
+        "keywords": [
+          "말비어",
+          "분델리어"
+        ]
+      },
+      {
+        "text": "빈디아 구릉의 빔베트카에는 사암이 처마처럼 튀어나와 사람이 비바람을 피할 수 있는 곳이 많다. 바위에 그려진 사냥과 의례, 일상생활의 장면은 중석기시대부터 역사시대까지 여러 시기에 걸쳐 남겨졌다.",
+        "keywords": [
+          "빔베트카"
+        ]
+      },
+      {
+        "text": "산치 대탑을 둘러싼 네 개의 문에는 부처의 전생 이야기가 새겨져 있다. 자신의 재산을 아낌없이 베푼 베산타라 왕자와 무리를 위해 스스로를 희생한 원숭이 왕의 이야기도 찾아볼 수 있다.",
+        "keywords": [
+          "산치 대탑"
+        ]
+      },
+      {
+        "text": "카주라호에는 찬델라 왕조가 950~1050년 무렵 세운 힌두교와 자이나교 사원이 함께 남아 있다. 신전 외벽을 따라 신과 사람의 모습을 정교하게 새긴 조각들이 이어진다.",
+        "keywords": [
+          "카주라호"
+        ]
+      },
+      {
+        "text": "마디아프라데시의 곤드족 가운데 파르단 공동체의 화가들은 1980년대 초부터 종이에 그림을 그리기 시작했다. 선명한 색으로 단순한 형태를 그린 뒤 점과 가느다란 선을 반복해서 그 안을 채운다.",
+        "keywords": [
+          "곤드족",
+          "파르단"
+        ]
+      },
+      {
+        "text": "1984년 12월 2일 밤부터 이튿날 새벽 사이 보팔의 유니언카바이드 농약 공장에서 메틸이소시아네이트(MIC)가 누출됐다. 수천 명이 숨졌고, 피해 주민을 위한 구호와 재활 사업이 수십 년 동안 이어졌다.",
+        "keywords": [
+          "보팔"
+        ]
+      },
+      {
+        "text": "인도르의 라즈와다 궁전 뒤에는 은 장신구로 이름난 사라파 시장이 있다. 밤이면 간식과 달콤한 과자를 파는 가게에 사람들이 몰려들어 보석상 거리에서 야시장 분위기를 즐길 수 있다.",
+        "keywords": [
+          "사라파 시장"
+        ]
+      },
+      {
+        "text": "괄리오르에서는 음악가 탄센을 기리는 인도 고전음악 축제 탄센 사마로가 열린다. 국내외 연주자들의 무대와 함께 신인 음악가의 공연, 관객과의 대화, 음악 워크숍도 마련된다.",
+        "keywords": [
+          "탄센 사마로"
+        ]
+      },
+      {
+        "text": "2022년 9월 17일 쿠노 국립공원에 나미비아에서 온 치타 여덟 마리가 도착했다. 인도에서 자취를 감춘 치타를 다시 야생에 정착시키기 위해 시작한 복원 사업의 첫 무대였다.",
+        "keywords": [
+          "쿠노 국립공원"
+        ]
+      },
+      {
+        "text": "2025년 주인도한국문화원은 전인도 케이팝 경연대회의 지역 예선 도시로 보팔을 선정했다. 온라인 심사를 통과한 참가자들은 거주지나 그곳에서 가장 가까운 예선 도시에서 무대에 섰다.",
+        "keywords": [
+          "케이팝 경연대회"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인도 감사원 · 1956년 주 통합과 2000년 차티스가르주 분리",
+        "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2013/Madhya_Pradesh_SF_2014_chap_1.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국립수문학연구소 · 자발푸르와 베다가트를 지나는 나르마다강",
+        "url": "https://nihroorkee.gov.in/sites/default/files/Reservoir_Sedimentation_Study_of_Bargi_Dam_using_Satellitte-Data%20_NIH_1999-2000.pdf#page=16",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 문화부 · 빔베트카의 사암 바위 그늘과 암벽화",
+        "url": "https://culture.gov.in/rock-shelters-bhimbetka",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마디아프라데시주 관광국 · 산치 제1탑 네 문에 새긴 불교 설화",
+        "url": "https://www.mptourism.com/pdf/Sanchi/Sanchi%20Destination%20Brochure.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 카주라호의 힌두교·자이나교 사원",
+        "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/khajuraho/khajuraho-temple-all-you-need",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 부족협동조합마케팅개발연맹 · 파르단 곤드 화가들의 종이 그림",
+        "url": "https://trifed.tribal.gov.in/sites/default/files/2020-05/Tribes%20India%20Green%20Book.pdf#page=7",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 화학석유화학국 · 1984년 보팔 가스 누출 사고와 피해 구제",
+        "url": "https://chemicals.gov.in/sites/default/files/Reports/annual_report_2025-26_Eng_1.pdf#page=18",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "마디아프라데시주 관광국 · 인도르 사라파 시장의 낮과 밤",
+        "url": "https://www.mptourism.com/places-to-visit-in-and-around-Indore.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 괄리오르 탄센 음악제",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/madhya-pradesh/tansen-music-festival",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 환경산림기후변화부 · 2022년 쿠노 국립공원의 치타 복원 사업",
+        "url": "https://moef.gov.in/uploads/2023/01/maoctober2022.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 2025년 케이팝 경연대회 지역 배정 기준",
+        "url": "https://india.korean-culture.org/en/271/board/124/read/137266",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주인도한국문화원 · 보팔을 비롯한 열 개 도시의 예선 결과",
+        "url": "https://india.korean-culture.org/ko/1271/board/127/read/138660",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 카주라호 사원의 조각과 건축",
+        "url": "https://whc.unesco.org/en/list/240/",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -3649,6 +5117,65 @@
   {
     "id": "IN-HR",
     "capital": "찬디가르 / Chandigarh",
+    "description": [
+      {
+        "text": "1966년 11월 1일 펀자브주에서 분리된 하리아나는 델리와 생활권을 공유한다. 인도 수도권계획위원회가 정한 수도권(NCR)에는 구루그람과 파리다바드를 비롯한 하리아나의 여러 지구가 들어간다.",
+        "keywords": [
+          "수도권(NCR)"
+        ]
+      },
+      {
+        "text": "구루그람은 구르가온(Gurgaon)이라는 이름으로도 알려져 있다. 다국적 기업들이 이곳에 사무실을 두고 있다. 현대자동차가 2024년 보도자료에서 ‘델리 사무소’로 소개한 인도법인 본사도 하리아나주 구루그람에 있다.",
+        "keywords": [
+          "구루그람",
+          "현대자동차"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 하리아나 주민의 48.0%가 힌디어를, 37.2%가 하리얀비어를 모어로 신고했다. 인구조사국은 하리얀비어를 힌디어 대분류에 넣지만 이 지도에서는 개별 응답으로 구분한다.",
+        "keywords": [
+          "하리얀비어"
+        ]
+      },
+      {
+        "text": "히사르 지구의 라키가리는 하라파 문명의 도시 유적이다. 집터 사이로 거리와 배수로가 나 있고 곡식을 보관한 창고와 방어 시설의 흔적도 발굴돼 당시 도시의 구조를 짐작할 수 있다.",
+        "keywords": [
+          "라키가리"
+        ]
+      },
+      {
+        "text": "쿠루크셰트라는 서사시 《마하바라타》의 전쟁 무대로 알려져 있다. 힌두교 전승에 따르면 인근 조티사르에서 크리슈나가 전사 아르주나에게 가르침을 전했다. 두 사람의 대화가 《바가바드 기타》다.",
+        "keywords": [
+          "쿠루크셰트라",
+          "바가바드 기타"
+        ]
+      },
+      {
+        "text": "파니파트에서는 1526년, 1556년, 1761년에 북인도의 세력 판도를 바꾼 큰 전투가 벌어졌다. 첫 전투에서 바부르는 수레를 이어 방어벽을 세우고 그 뒤에서 총과 대포를 쏴 이브라힘 로디의 군대를 물리쳤다.",
+        "keywords": [
+          "파니파트",
+          "바부르"
+        ]
+      },
+      {
+        "text": "세 차례 전투의 격전지였던 파니파트는 오늘날 ‘직조공의 도시’로도 불린다. 베틀로 천을 짜는 직조업이 발달해 담요와 카펫이 유명하다. 헌 모직물을 풀어 실을 다시 뽑는 재생사 산업도 자리 잡았다.",
+        "keywords": [
+          "직조공의 도시"
+        ]
+      },
+      {
+        "text": "파리다바드의 수라지쿤드에서는 해마다 국제 공예 장터가 열린다. 인도 여러 지역과 해외에서 온 장인들이 직물과 수공예품을 선보이고, 장터에서는 민속 음악과 춤 공연도 펼쳐진다.",
+        "keywords": [
+          "수라지쿤드"
+        ]
+      },
+      {
+        "text": "구루그람 지구의 술탄푸르 국립공원은 습지와 초원이 어우러진 곳이다. 겨울에는 줄기러기와 고방오리 같은 철새가 찾아온다. 하리아나주 산림 당국은 11월부터 이듬해 2월까지를 철새 관찰에 좋은 시기로 안내한다.",
+        "keywords": [
+          "술탄푸르 국립공원"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
@@ -3659,6 +5186,61 @@
         "title": "찬디가르 행정청: 공동 주도",
         "url": "https://chandigarh.gov.in/sites/default/files/documents/physical-setting.pdf",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "인도 내무부 · 1966년 펀자브 재편법의 하리아나 신설 조항",
+        "url": "https://mha.gov.in/files/acts_rules_documets/punjabreorganisationact1966.pdf#page=6",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 수도권계획위원회 · 수도권에 포함되는 주별 지구",
+        "url": "https://www.ncrpb.nic.in/ncrconstituent.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 구르가온과 구루그람의 기업 활동",
+        "url": "https://www.incredibleindia.gov.in/en/haryana/gurugram",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "현대자동차그룹 · 2024년 인도법인 구루그람 본사 방문 기록",
+        "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-group-executive-chair-euisun-chung-visits-india-to-underline-mid-to-long-term-mobility-strategic-commitments",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 2011년 C-16 주별 언어 대분류와 개별 모어 응답",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "히사르 지구청 · 라키가리의 하라파 도시 유적",
+        "url": "https://hisar.gov.in/culture-heritage/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 쿠루크셰트라와 조티사르의 전승",
+        "url": "https://www.incredibleindia.gov.in/en/haryana/kurukshetra",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "파니파트 지구청 · 세 차례 전투와 오늘날의 직조 산업",
+        "url": "https://panipat.gov.in/about-district/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "파니파트 지구청 · 1526년 제1차 파니파트 전투와 수레를 활용한 전술",
+        "url": "https://panipat.gov.in/first-battle/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "하리아나주 예술문화국 · 수라지쿤드 국제 공예 장터",
+        "url": "https://artandculturalaffairshry.gov.in/event/international-surajkund-crafts-mela-2026-from-31-01-2026-to-15-02-2026/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "하리아나주 산림국 · 술탄푸르 국립공원의 겨울 철새와 관찰 시기",
+        "url": "https://wildlife.haryanaforest.gov.in/places-centres/sultanpur-national-park/",
+        "accessed": "2026-12-24"
       }
     ],
     "capitalNote": "찬디가르는 펀자브와 공유하는 주도이며, 별도의 연방직할지다.",
