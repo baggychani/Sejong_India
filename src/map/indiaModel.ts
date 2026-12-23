@@ -206,13 +206,16 @@ const adminDetails: DetailRecord[] = admin.features.flatMap((feature) => {
   const kind = unionTerritories.has(id) ? "연방직할지" : "주";
   const content = stateContent.get(id);
   if (!content) throw new Error(`Missing state content: ${id}`);
+  const localNames = Object.entries(content.names ?? {})
+    .filter(([language]) => !["ko", "en", "hi"].includes(language))
+    .map(([, name]) => name);
   return [
     {
       id,
       eyebrow: kind,
       title: ko,
       // 힌디어와 마라티어처럼 주 이름의 표기가 같을 때는 한 번만 보여 준다.
-      subtitle: [...new Set([en, hi, content.names?.ta, content.names?.ml, content.names?.kn, content.names?.te, content.names?.mr])].filter(Boolean).join(" · "),
+      subtitle: [...new Set([en, hi, ...localNames])].filter(Boolean).join(" · "),
       description: content.description,
       facts: [
         { label: kind === "주" ? "주도" : "행정 중심지", value: content.capital, note: content.capitalNote },

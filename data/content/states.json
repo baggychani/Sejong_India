@@ -534,12 +534,145 @@
   },
   {
     "id": "IN-OR",
+    "names": {
+      "or": "ଓଡ଼ିଶା"
+    },
     "capital": "부바네스와르 / Bhubaneswar",
+    "description": [
+      {
+        "text": "영국령 인도 시기인 1936년 4월 1일, 여러 행정구역에 흩어져 있던 오디아어 사용 지역이 모여 하나의 주가 됐다. 2011년에는 주와 언어의 공식 영문 표기가 각각 Orissa에서 Odisha로, Oriya에서 Odia로 바뀌었다.",
+        "keywords": [
+          "오디아어"
+        ]
+      },
+      {
+        "text": "주도 부바네스와르 남쪽의 다울리 언덕 일대는 기원전 3세기 마우리아 왕조의 아소카왕이 칼링가와 전쟁을 벌인 곳으로 전해진다. 다야강이 내려다보이는 언덕에는 왕의 칙령을 새긴 바위와 코끼리의 앞모습을 깎아 낸 조각이 남아 있다.",
+        "keywords": [
+          "다울리",
+          "아소카왕"
+        ]
+      },
+      {
+        "text": "옛 칼링가의 뱃사람들은 바다를 건너 지금의 인도네시아 발리섬과 자바섬 등지로 교역을 떠났다. 쿠타크에서 발리 자트라 축제가 시작되는 보름날이면 사람들은 종이나 바나나 줄기로 만든 작은 배를 마하나디강에 띄우며 옛 항해를 기린다.",
+        "keywords": [
+          "발리 자트라",
+          "마하나디강"
+        ]
+      },
+      {
+        "text": "해안 도시 푸리에서는 해마다 수레 축제 라트 야트라(Rath Yatra)가 열린다. 자간나트와 그 형제자매인 발라바드라, 수바드라의 신상을 나무 수레 세 대에 나눠 모시고, 신자들이 큰길을 따라 군디차 사원까지 수레를 끈다.",
+        "keywords": [
+          "푸리",
+          "라트 야트라"
+        ]
+      },
+      {
+        "text": "13세기에 세운 코나르크 태양 사원은 건물 전체가 태양신 수리야의 전차를 본뜬 모습이다. 기단 양쪽에는 바퀴살과 테두리까지 정교하게 새긴 돌바퀴 24개가 달려 있다.",
+        "keywords": [
+          "코나르크 태양 사원"
+        ]
+      },
+      {
+        "text": "인도 고전무용 오디시(Odissi)의 춤사위에는 부바네스와르와 코나르크의 사원 조각에서 볼 수 있는 자세가 담겨 있다. 대표적인 트리방가(Tribhanga) 자세에서는 무릎과 몸통, 목을 서로 엇갈리게 굽혀 몸으로 S자 곡선을 그린다.",
+        "keywords": [
+          "오디시",
+          "트리방가"
+        ]
+      },
+      {
+        "text": "칠리카호는 강물과 바닷물이 섞이는 해안의 석호다. 겨울이면 중앙아시아 등지에서 날아온 철새들이 습지를 채운다. 사타파다 일대에는 이라와디돌고래가 산다.",
+        "keywords": [
+          "칠리카호",
+          "이라와디돌고래"
+        ]
+      },
+      {
+        "text": "부바네스와르의 칼링가산업기술대학교(KIIT) 언어문학과에서는 저녁 시간에 단기 어학 과정을 연다. 한국어도 일본어·중국어 등과 함께 수료증을 받을 수 있는 과목으로, 수업에서는 한국의 언어와 문화를 함께 다룬다.",
+        "keywords": [
+          "한국어"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "오디샤 관광청 · 오디아어 사용 지역의 통합과 1936년 주 성립",
+        "url": "https://odishatourism.gov.in/en/events",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 법전 · 2011년 오리사주 명칭 변경법",
+        "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_5_24_00021_201115_1517807326989&filename=A2011-15.pdf&type=actfile#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 법무부 · 헌법 제8부칙의 언어 명칭을 바꾼 제96차 개헌",
+        "url": "https://www.mha.gov.in/files/acts_rules_documets/TheConst96AndmtAct2011_0.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "오디샤 관광청 · 다울리 언덕과 칼링가 전쟁",
+        "url": "https://odishatourism.gov.in/en/places/dhauli-shanti-stupa-dhauli-hills",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 다울리의 아소카왕 칙령과 코끼리 조각",
+        "url": "https://ignca.gov.in/asi_reports/orkhurda280.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "오디샤 관광청 · 발리 자트라와 칼링가의 해상 교역",
+        "url": "https://odishatourism.gov.in/en/bali-jatra",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공영방송 · 물에 배를 띄우는 풍습과 쿠타크의 발리 자트라",
+        "url": "https://newsonair.gov.in/odisha-celebrates-kartik-purnima-with-traditional-fervour/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 푸리의 라트 야트라와 세 신의 수레 행렬",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/rath-yatra",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산센터 · 코나르크 태양 사원의 건축과 돌바퀴",
+        "url": "https://whc.unesco.org/en/list/246/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "사하피디아 · 오디시 무용의 역사와 트리방가 자세",
+        "url": "https://www.sahapedia.org/brief-history-odissi-dance",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "오디샤 관광청 · 칠리카호의 생태와 이라와디돌고래",
+        "url": "https://odishatourism.gov.in/en/places/chilika-lake",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "오디샤 관광청 · 칠리카호와 중앙아시아 철새 이동 경로",
+        "url": "https://odishatourism.gov.in/en/national-chilika-bird-festival",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "칼링가산업기술대학교 · 부바네스와르 언어문학과",
+        "url": "https://ksol.kiit.ac.in/contact-us/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "칼링가산업기술대학교 교양학부 · 한국어를 포함한 야간 단기 과정",
+        "url": "https://ksls.kiit.ac.in/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "칼링가산업기술대학교 언어문학과 · 한국어와 한국 문화 강의",
+        "url": "https://ksol.kiit.ac.in/visiting-faculty/",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -557,7 +690,58 @@
   },
   {
     "id": "IN-DH",
+    "names": {
+      "gu": "દાદરા અને નગર હવેલી અને દમણ અને દીવ"
+    },
     "capital": "다만 / Daman",
+    "description": [
+      {
+        "text": "2020년 1월 26일 두 연방직할지 ‘다드라 나가르하벨리’와 ‘다만 디우’가 하나로 합쳐졌다. 행정 중심지는 다만이다. 이 지도의 모어·종교 비율은 통합 전인 2011년에 조사한 두 직할지의 인원수를 합산해 계산했다.",
+        "keywords": [
+          "다드라 나가르하벨리",
+          "다만 디우"
+        ]
+      },
+      {
+        "text": "다드라 나가르하벨리에서는 1954년 포르투갈의 지배가 끝났고, 1961년 인도 연방직할지가 됐다. 다만과 디우는 1961년 고아와 함께 인도에 편입됐다가 1987년 고아가 주로 승격되면서 별도의 직할지로 남았다.",
+        "keywords": [
+          "포르투갈"
+        ]
+      },
+      {
+        "text": "내륙의 다드라와 나가르하벨리 사이에는 구자라트주 땅이 끼어 있다. 다드라는 사방이 구자라트주에 둘러싸인 월경지다. 실바사가 있는 나가르하벨리는 구자라트주와 마하라슈트라주 사이에 자리한다.",
+        "keywords": [
+          "월경지",
+          "실바사"
+        ]
+      },
+      {
+        "text": "실바사 일대에서는 구자라트어와 힌디어 외에 바를리어와 마라티어도 쓰인다. 바를리족의 전통 벽화는 쌀을 갈아 만든 흰 물감으로 흙벽에 그린다. 원과 삼각형, 선으로 사람과 동물을 표현하고 혼례 그림에는 신랑 신부가 타는 말을 그려 넣기도 한다.",
+        "keywords": [
+          "바를리족"
+        ]
+      },
+      {
+        "text": "다만은 아라비아해로 흘러드는 다만강가강을 사이에 두고 두 구역으로 나뉜다. ‘큰 다만’이라는 뜻의 모티 다만에는 요새 안에 관공서와 성당이 있다. ‘작은 다만’이라는 뜻의 나니 다만에는 상점과 주택이 모여 있고 강가에 선착장이 있다.",
+        "keywords": [
+          "모티 다만",
+          "나니 다만"
+        ]
+      },
+      {
+        "text": "디우섬은 다만에서 멀리 떨어진 구자라트주 카티아와르반도 남쪽에 있다. 16세기 구자라트 술탄이 무굴 제국에 맞서 포르투갈과 동맹을 맺으면서 섬 동쪽 끝에 디우 요새가 세워졌다. 삼면은 바다로, 나머지 한 면은 수로로 둘러싸여 있다.",
+        "keywords": [
+          "디우섬",
+          "디우 요새"
+        ]
+      },
+      {
+        "text": "디우는 바위가 많은 땅에 태양광 발전단지를 짓고 공공건물 79곳의 지붕에도 태양광 패널을 설치했다. 인도 정부는 2018년 디우가 낮 시간대에 필요한 전력을 모두 재생에너지로 충당하게 됐다고 발표했다.",
+        "keywords": [
+          "태양광"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
@@ -568,6 +752,81 @@
         "title": "다드라 나가르하벨리 다만 디우 행정부 FAQ",
         "url": "https://ddd.gov.in/faqs/",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "연방직할지 행정부 · 구자라트어 공식 명칭",
+        "url": "https://ddd.gov.in/gu/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 내무부 연례보고서 제6장 · 두 연방직할지의 통합과 행정 중심지",
+        "url": "https://mha.gov.in/files/annual_reports_documents/MHAARE_22042022.pdf#page=69",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "연방직할지 경찰청 · 포르투갈 통치 종료와 행정구역 변천",
+        "url": "https://police.ddd.gov.in/about-department/history/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "연방직할지 행정부 · 다드라 나가르하벨리와 다만·디우의 역사",
+        "url": "https://ddd.gov.in/introduction/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "다드라 나가르하벨리 지구 개황 · 구자라트주와 마하라슈트라주 사이의 두 지역",
+        "url": "https://cdn.s3waas.gov.in/s35878a7ab84fb43402106c575658472fa/uploads/2025/05/2025050996.pdf#page=8",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "다드라 나가르하벨리 지방정부 · 실바사 일대의 언어와 문화",
+        "url": "https://dnh.gov.in/district-at-a-glance/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "다드라 나가르하벨리 지방정부 · 실바사의 바를리족 그림과 혼례 풍습",
+        "url": "https://dnh.gov.in/handicraft-2/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 부족부 · 바를리족 그림의 기하학적 형태와 쌀 물감",
+        "url": "https://tribex.tribal.gov.in/course/warli-painting-warli-tribe-gujarat",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 다만 지구 편람 · 모티 다만과 나니 다만의 지명과 생활상",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/365/download/1108/DH_2011_2502_PART_B_DCHB_DAMAN.pdf#page=5",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 모티 다만 요새 안의 관공서와 성당",
+        "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/daman/fort-of-moti-daman",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "연방직할지 행정부 · 다만강가강의 나니 다만 선착장",
+        "url": "https://ddd.gov.in/places-centres/nani-daman-jetty/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "디우 지방정부 · 디우섬과 카티아와르반도의 위치",
+        "url": "https://diu.gov.in/location/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "연방직할지 행정부 · 구자라트 술탄과 포르투갈의 동맹 및 디우 요새 건설",
+        "url": "https://ddd.gov.in/places-centres/diu-fort/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "디우 지방정부 · 섬 동쪽의 요새와 수로",
+        "url": "https://diu.gov.in/tourist-place/forts/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공보국 · 2018년 디우의 태양광 설비와 주간 전력 공급",
+        "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=178853",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -990,11 +1249,146 @@
   {
     "id": "IN-JH",
     "capital": "란치 / Ranchi",
+    "description": [
+      {
+        "text": "초타나그푸르 고원이 주의 대부분을 차지한다. 비하르주에서 분리돼 주가 된 2000년 11월 15일은 문다족 지도자 비르사 문다의 생일이기도 하다. 그는 1899~1900년 영국의 식민 통치에 맞서 공동체의 토지권을 되찾기 위한 봉기를 이끌었다.",
+        "keywords": [
+          "초타나그푸르 고원",
+          "비르사 문다"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 자르칸드 주민이 모어로 가장 많이 답한 언어는 코르타어다. 단바드와 보카로 등지에서 널리 쓰이며 힌디어와 같은 데바나가리 문자로 적는다. 인구조사의 상위 분류에서는 코르타어가 힌디어에 포함된다.",
+        "keywords": [
+          "코르타어"
+        ]
+      },
+      {
+        "text": "오스트로아시아어족 문다어파에 속하는 산탈리어는 자르칸드와 오디샤, 서벵골 등 여러 주에서 쓰인다. 1925년 라구나트 무르무가 산탈리어를 위해 올치키(Ol Chiki) 문자를 만들기 전에는 데바나가리·벵골·로마 문자 등으로 적었다.",
+        "keywords": [
+          "산탈리어",
+          "올치키"
+        ]
+      },
+      {
+        "text": "봄에 사라수(Sal)에 꽃이 피면 마을을 지키는 신에게 감사하는 사르훌(Sarhul) 축제가 열린다. 파한(Pahan)이라 불리는 사제는 이웃 간의 우애를 상징하는 이 꽃을 주민들에게 나눠 주고 집집마다 지붕 위에도 올려놓는다.",
+        "keywords": [
+          "사르훌"
+        ]
+      },
+      {
+        "text": "하자리바그 일대에서는 여성들이 여러 빛깔의 흙으로 집 벽에 동물과 식물을 그린다. 혼례를 앞두고 그리는 그림은 코바르(Khovar), 겨울 수확을 기념하는 그림은 소라이(Sohrai)라고 한다. 소라이를 그릴 때는 천 뭉치나 끝을 씹어 부드럽게 만든 사라수 가지를 붓으로 쓴다.",
+        "keywords": [
+          "소라이",
+          "코바르"
+        ]
+      },
+      {
+        "text": "인도 동부의 춤 차우(Chhau)에는 무술의 겨루기 동작과 새나 짐승의 걸음걸이가 녹아 있다. 자르칸드의 세라이켈라와 서벵골의 푸룰리아에서는 무용수가 가면을 쓰고, 오디샤의 마유르반지에서는 맨얼굴로 춤을 춘다.",
+        "keywords": [
+          "차우",
+          "가면"
+        ]
+      },
+      {
+        "text": "철강 도시 잠셰드푸르의 옛 이름은 사크치였다. 타타스틸은 1912년 이곳 제철소에서 처음으로 강철을 생산했다. 1919년에는 타타그룹 창업자 잠셋지 타타를 기려 도시 이름을 잠셰드푸르로 바꿨다.",
+        "keywords": [
+          "잠셰드푸르"
+        ]
+      },
+      {
+        "text": "주도 란치의 자르칸드 중앙대학교는 2022년 한국어 전공 5년제 학·석사 통합과정을 시작했다. 기초 말하기와 듣기에서 출발해 한국 문학과 사회, 무역과 경제를 공부하고 비즈니스 한국어 회화도 익힌다.",
+        "keywords": [
+          "자르칸드 중앙대학교",
+          "한국어 전공"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "자르칸드 주정부 · 주의 탄생과 초타나그푸르 고원",
+        "url": "https://jharkhand.gov.in/home/AboutState",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 기상청 · 자르칸드의 성립과 비하르주 분리",
+        "url": "https://www.imdpune.gov.in/library/public/Cimate%20of%20Jharkhand.pdf#page=38",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공보국 · 비르사 문다와 문다족 공동체의 토지권 운동",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2189915&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 자르칸드의 2011년 모어 분포",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10207/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 자르칸드 언어 조사 · 코르타어의 분포와 문자",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/45248/download/48955/LSI_JHARKHAND.pdf#page=88",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 자르칸드 언어 조사 · 산탈리어와 올치키 문자",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/45248/download/48955/LSI_JHARKHAND.pdf#page=84",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "자르칸드 생물다양성위원회 수록 논문 · 사르훌 축제와 사라수 꽃을 나누는 의식",
+        "url": "https://jbb.jharkhand.gov.in/wp-content/uploads/2025/01/327.-TRIBALS-OF-JHARKHAND-CULTURE-FESTIVALS-CUISINE-AND-MEDICINAL-PLANTS-OF-ORAON-AND-SANTHAL-TRIBES.pdf#page=4",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "동국대학교 불교학술원 · 사라수의 이름과 학명",
+        "url": "https://buddhaland.dongguk.edu/bulVoca/view?dataId=KBDI0002955",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공보국 · 하자리바그의 흙 벽화와 동식물 문양",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/nov/doc2021112441.pdf#page=15",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "자르칸드 주정부 · 하자리바그의 코바르와 소라이 벽화",
+        "url": "https://cdn.s3waas.gov.in/s3ed265bc903a5a097f61d3ec064d96d2e/uploads/2018/05/2018052541.pdf#page=23",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 인류무형문화유산 · 인도 동부 세 지역의 차우 춤",
+        "url": "https://ich.unesco.org/en/RL/chhau-dance-00337",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 차우의 세 지역별 양식과 가면",
+        "url": "https://ignca.gov.in/ICH/ich_detail/ich00007.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "타타스틸 연혁 · 사크치 제철소의 첫 강철 생산",
+        "url": "https://www.tatasteel.com/heritage/heritage.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "타타스틸 · 잠셰드푸르 명명 100주년과 도시의 역사",
+        "url": "https://www.tatasteel.com/newsroom/press-releases/india/2019/steel-express-to-exhibit-jamshedpur-on-rails-through-special-branding-of-the-train/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "자르칸드 중앙대학교 · 란치 극동언어학과 한국어 전공",
+        "url": "https://www.cuj.ac.in/shashi_mishra.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "자르칸드 중앙대학교 · 2022년 개설한 한국어 학·석사 통합과정과 교과목",
+        "url": "https://www.cuj.ac.in/NAAC_2024/1.3.3/1.3.3_24C-Integrated-Korean.pdf#page=9",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
@@ -1072,6 +1466,60 @@
   {
     "id": "IN-CT",
     "capital": "라이푸르 / Raipur",
+    "description": [
+      {
+        "text": "차티스가르는 2000년 11월 1일 마디아프라데시주에서 분리됐다. 주도 라이푸르가 상공업 중심지로 성장하면서 부지가 부족해지자, 라이푸르 공항 남동쪽에 계획도시 나바 라이푸르를 조성했다.",
+        "keywords": [
+          "라이푸르",
+          "나바 라이푸르"
+        ]
+      },
+      {
+        "text": "차티스가르히어는 이 주의 공용어 중 하나다. 인도 인구조사에서는 차티스가르히어를 힌디어에 포함해 집계한다. 이 지도의 모어 항목에서는 주민들이 직접 답한 언어 이름을 기준으로 둘을 구분했다.",
+        "keywords": [
+          "차티스가르히어"
+        ]
+      },
+      {
+        "text": "마하나디강은 시하와 구릉에서 발원해 오디샤를 거쳐 벵골만으로 흐른다. 차티스가르 중부 평야는 재래종 벼가 많아 ‘인도 중부의 쌀창고’로 불린다. 북부 수르구자에서 재배하는 지라풀(Jeeraphool)은 낟알이 커민 씨처럼 가늘고 향이 짙은 쌀이다.",
+        "keywords": [
+          "마하나디강",
+          "지라풀"
+        ]
+      },
+      {
+        "text": "판다바니(Pandavani)는 서사시 《마하바라타》의 이야기를 차티스가르히어로 노래하고 연기하는 공연이다. 명창 티잔 바이는 반주용 현악기를 들어 장면에 따라 장수 비마의 철퇴나 드라우파디의 긴 머리카락을 표현했다.",
+        "keywords": [
+          "판다바니",
+          "티잔 바이"
+        ]
+      },
+      {
+        "text": "남부 바스타르의 치트라코트 폭포에서는 인드라바티강이 말발굽 모양의 절벽을 타고 약 29m 아래로 떨어진다. 우기에는 물줄기가 넓게 퍼지고, 건기가 되면 물에 가려졌던 바위가 드러난다.",
+        "keywords": [
+          "치트라코트 폭포"
+        ]
+      },
+      {
+        "text": "바스타르의 두세라 축제는 지역의 수호 여신 단테슈와리를 기리며 약 75일간 이어진다. 첫 의식에서는 숲에서 가져온 나무에 예를 올린다. 축제 기간에 주민들은 커다란 나무 수레를 만들어 자그달푸르 거리를 함께 끌고 간다.",
+        "keywords": [
+          "두세라",
+          "단테슈와리"
+        ]
+      },
+      {
+        "text": "바스타르의 금속 공예 도크라(Dhokra)는 흙으로 빚은 모형에 실처럼 가늘게 뽑은 밀랍으로 무늬를 내는 데서 시작한다. 겉을 흙으로 감싼 뒤 밀랍을 녹여 빼고 그 자리에 녹인 금속을 붓는다. 금속이 굳으면 거푸집을 깨 작품을 꺼낸다.",
+        "keywords": [
+          "도크라"
+        ]
+      },
+      {
+        "text": "빌라이 제철소는 인도 철도에 선로용 레일을 공급한다. 뜨거운 강철을 롤러 사이로 통과시켜 이음매 없이 최대 130m 길이의 레일을 뽑고, 두 개를 용접해 260m짜리로도 출하한다.",
+        "keywords": [
+          "빌라이 제철소"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
@@ -1082,6 +1530,86 @@
         "title": "차티스가르 주정부: 나바 라이푸르",
         "url": "https://jansampark.cg.gov.in/Janman/EN_OCT2025/JanmanOct2025_eng.pdf",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "나바 라이푸르 개발청 · 차티스가르주의 성립과 계획도시의 입지",
+        "url": "https://navaraipuratalnagar.com/NRDARevampTheme/tenderarchive/PIM_Knowledge_Park_July_2011.pdf#page=4",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인류학조사국 · 차티스가르히어의 계통과 인구조사 분류",
+        "url": "https://ansi.gov.in/download?id=12#page=187",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 차티스가르의 2011년 모어 분포",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10198/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "담타리 지방정부 · 마하나디강의 발원지와 벼농사",
+        "url": "https://dhamtari.gov.in/en/about-district/history/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 환경산림기후변화부 · 차티스가르 중부 평야의 재래종 벼",
+        "url": "https://moef.gov.in/uploads/2017/08/Chhattisgarh.pdf#page=21",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 산업무역진흥국 · 수르구자의 재래종 향미 지라풀",
+        "url": "https://www.dpiit.gov.in/static/uploads/2025/07/401e520a4d92c8ddb55269ae7d837501.pdf#page=33",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "사하피디아 · 차티스가르히어로 공연한 판다바니 영상과 대본",
+        "url": "https://www.sahapedia.org/pandvani-udyog-parv-prabha-yadav-mandali",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "후쿠오카상 · 티잔 바이와 서사시 공연 판다바니",
+        "url": "https://fukuoka-prize.org/en/laureates/detail/ee9492c5-06c3-4702-af74-7a2c2d824e13",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "더 위크 · 티잔 바이 인터뷰와 무대에서의 악기 활용",
+        "url": "https://www.theweek.in/theweek/leisure/teejan-bai.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "차티스가르 관광청 · 인드라바티강의 치트라코트 폭포",
+        "url": "https://tourism.cgstate.gov.in/destinations/Bastar/Chitrakote",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 우기와 건기의 치트라코트 폭포",
+        "url": "https://www.incredibleindia.gov.in/en/chhattisgarh/jagdalpur/chitrakote-waterfalls",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 축제 안내 · 바스타르 두세라와 단테슈와리 여신",
+        "url": "https://www.utsav.gov.in/public/view-event/bastar-dussehra-jagdalpur-chhattisgarh-1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 바스타르 두세라의 수레 제작과 행렬",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/chhattisgarh/bastar-dussehra",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 바스타르의 도크라 금속 공예",
+        "url": "https://www.incredibleindia.gov.in/en/chhattisgarh/bastar-dhokra",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "주프랑스 인도대사관 공예품 도록 · 도크라의 밀랍 주조 과정",
+        "url": "https://www.eoiparis.gov.in/content/TRIBES-INDIA-Product-Catalogue_2024.pdf#page=10",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 철강부 연례보고서 · 빌라이 제철소의 장대 레일 생산과 용접 설비",
+        "url": "https://www.steel.gov.in/sites/default/files/2025-04/Annual%20Report%20%28English%29_0.pdf#page=7",
+        "accessed": "2026-12-24"
       }
     ],
     "majorCities": [
