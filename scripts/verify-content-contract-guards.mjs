@@ -9,6 +9,9 @@ export function verifyContentContractGuards(outDir) {
   const extraField = [...institutes, { futurePublicNote: "new public information" }];
   assert.throws(() => verifyContentContract(outDir, { datasets: { institutes: extraField } }), /unclassified content field: .*futurePublicNote/);
   assert.throws(() => verifyContentContract(outDir, { datasets: { "new-content-kind": [] } }), /unclassified content dataset: new-content-kind.json/);
+  const festivals = JSON.parse(readFileSync("data/content/festivals.json", "utf8"));
+  festivals[0].native = "RULE_LOCAL_FESTIVAL_NAME_MUST_BE_RENDERED";
+  assert.throws(() => verifyContentContract(outDir, { datasets: { festivals } }), /public field missing.*native/);
   if (institutes.length) {
     const changedAddress = structuredClone(institutes);
     changedAddress[0].address = "RULE_ADDRESS_MUST_BE_RENDERED_0f71";

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "pongal",
+    "ko": "퐁갈",
+    "native": "பொங்கல்",
+    "en": "Pongal",
+    "languageId": "tamil",
+    "date": "2026-01-15",
+    "theme": "수확의 명절",
+    "stateId": "IN-TN",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "타밀 농경 문화",
+    "summary": "햅쌀이 항아리 밖으로 끓어 넘치면 풍요가 찾아온다고 믿는다. 나흘 동안 태양과 농사를 도운 소에게 감사를 전한다.",
+    "holiday": "첸나이 중앙정부 행정기관",
+    "sources": [
+      {
+        "title": "인도 정부 · 퐁갈의 의미와 풍습",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1599384&lang=2&reg=48"
+      },
+      {
+        "title": "인도 관광부 · 타밀나두의 나흘간의 수확제",
+        "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/mamallapuram"
+      },
+      {
+        "title": "첸나이 중앙정부 기관 · 2026년 공휴일표",
+        "url": "https://mepz.gov.in/wp-content/uploads/2026/01/Holidays_List_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "holi",
+    "ko": "홀리",
+    "native": "होली",
+    "en": "Holi",
+    "languageId": "hindi",
+    "date": "2026-03-04",
+    "theme": "색의 축제",
+    "stateId": "IN-UP",
+    "place": "브린다반",
+    "placeNative": "वृन्दावन",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "크리슈나 전승",
+    "summary": "서로에게 색가루와 물을 뿌리며 봄을 맞는다. 브린다반에서는 신자들 머리 위로 꽃잎이 쏟아지는 홀리도 열린다.",
+    "holiday": "델리 중앙정부 행정기관",
+    "sources": [
+      {
+        "title": "인도 관광부 · 홀리",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/holi"
+      },
+      {
+        "title": "인도 관광부 · 브라지의 꽃잎 홀리",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 델리 공휴일표",
+        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "buddha",
+    "ko": "붓다 푸르니마",
+    "native": "बुद्ध पूर्णिमा",
+    "en": "Buddha Purnima",
+    "languageId": "hindi",
+    "date": "2026-05-01",
+    "theme": "부처를 기리는 보름날",
+    "stateId": "IN-BR",
+    "place": "보드가야",
+    "placeNative": "बोधगया",
+    "religionIds": [
+      "buddhism"
+    ],
+    "summary": "보름달이 뜨는 날, 부처의 탄생과 깨달음, 열반을 함께 기린다. 사원에서는 무상함을 상징하는 꽃과 지혜를 뜻하는 등을 바친다.",
+    "holiday": "델리 중앙정부 행정기관",
+    "sources": [
+      {
+        "title": "인도 관광부 · 비하르의 붓다 푸르니마",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/bihar/buddha-purnima"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 델리 공휴일표",
+        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "eid",
+    "ko": "이드 알아드하",
+    "native": "عید الاضحیٰ",
+    "en": "Eid al-Adha",
+    "languageId": "urdu",
+    "date": "2026-05-28",
+    "theme": "희생제",
+    "stateId": "IN-DL",
+    "place": "자마 마스지드",
+    "placeNative": "جامع مسجد",
+    "religionIds": [
+      "islam"
+    ],
+    "summary": "예언자 이브라힘의 믿음을 기린다. 델리에서는 아침 일찍 자마 마스지드에 모여 함께 예배를 드리고 축하 인사를 나눈다.",
+    "holiday": "델리 중앙정부 행정기관",
+    "note": "달 관측에 따라 5월 27일에서 변경",
+    "sources": [
+      {
+        "title": "인도 공영방송 · 델리의 희생제 예배",
+        "url": "https://newsonair.gov.in/eid-ul-azha-celebrated-with-religious-fervour-and-due-reverence-across-country-2/"
+      },
+      {
+        "title": "인도 정부 · 2026년 델리 휴일 변경 공지",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2264081&lang=2&reg=48"
+      }
+    ]
+  },
+  {
+    "id": "onam",
+    "ko": "오남",
+    "native": "ഓണം",
+    "en": "Onam",
+    "languageId": "malayalam",
+    "date": "2026-08-26",
+    "theme": "꽃으로 맞는 수확제",
+    "stateId": "IN-KL",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "여러 종교가 함께 기념",
+    "summary": "해마다 백성을 찾아온다는 마하발리 왕을 맞으려고 집 앞에 꽃잎으로 푸칼람(പൂക്കളം)이라는 무늬를 만든다.",
+    "holiday": "케랄람 주정부 관공서",
+    "note": "티루오남(തിരുവോണം) 당일 기준",
+    "sources": [
+      {
+        "title": "케랄람 관광청 · 마하발리 전승과 오남",
+        "url": "https://www.keralatourism.org/onam/history/mahabali-legend"
+      },
+      {
+        "title": "케랄람 관광청 · 푸칼람",
+        "url": "https://www.keralatourism.org/onam/onam-rituals/ona-pookkalam"
+      },
+      {
+        "title": "주정부 관보 · 2026년 관공서 공휴일표",
+        "url": "https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "diwali",
+    "ko": "디왈리",
+    "native": "दिवाली",
+    "en": "Diwali",
+    "languageId": "hindi",
+    "date": "2026-11-08",
+    "theme": "빛의 축제",
+    "stateId": "IN-UP",
+    "place": "아요디아",
+    "placeNative": "अयोध्या",
+    "religionIds": [
+      "hinduism",
+      "jainism"
+    ],
+    "summary": "아요디아에서는 라마의 귀환을 기리며 강가에 수많은 등잔을 밝힌다. 자이나교에서는 이날 마하비라의 열반을 기린다.",
+    "holiday": "델리 중앙정부 행정기관",
+    "sources": [
+      {
+        "title": "인도 관광부 · 아요디아의 등불 축제",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ayodhya-deepotsav-20260"
+      },
+      {
+        "title": "인도 정부 · 디왈리의 여러 전승",
+        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=2&NoteId=156406&lang=1&reg=6"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 델리 공휴일표",
+        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
+      }
+    ]
+  }
+]

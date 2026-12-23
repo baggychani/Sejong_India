@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { parse, serializeOuter } from "parse5";
 import { readablePage } from "./readable-html.mjs";
@@ -164,6 +164,65 @@ export function verifyContentFields(outDir) {
 
   const list = page("bharat/languages");
   const languages = data("languages");
+  const festival = page("bharat/festivals");
+  const festivalHtml = readFileSync(join(outDir, "bharat/festivals/index.html"), "utf8");
+  assert(festivalHtml.split("</head>")[0].includes("FestivalPage-"), "festival CSS must load before hydration");
+  const rendered = allNodes(parse(festivalHtml));
+  const dates = data("festivals").sort((a, b) => a.date.localeCompare(b.date));
+  assert(dates.length && new Set(dates.map(item => item.id)).size === dates.length);
+  assert.equal(new Set(dates.map(item => item.date.slice(0, 4))).size, 1, "each dial covers one year");
+  const buttons = rendered.filter(node => attr(node, "data-festival"));
+  assert.deepEqual(buttons.map(node => attr(node, "data-festival")), dates.map(item => item.id));
+  assert.equal(buttons.filter(node => attr(node, "aria-pressed") === "true").length, 1);
+  const current = rendered.find(node => attr(node, "data-current"));
+  const stories = rendered.filter(node => attr(node, "class") === "festival-story");
+  assert.deepEqual(stories.map(node => attr(node, "id")), ["festival-" + attr(current, "data-current")]);
+  const staticRecords = allNodes(parse(festivalHtml, { scriptingEnabled: false }));
+  const faiths = data("religion-pages");
+  const assets = readdirSync(join(outDir, "assets"));
+  for (const [i, item] of dates.entries()) {
+    const id = "festival-" + item.id;
+    const record = festival(id);
+    const parts = allNodes(staticRecords.find(node => attr(node, "id") === id));
+    const button = buttons[i];
+    assert.equal(button.tagName, "button");
+    assert.equal(attr(button, "aria-controls"), "festival-selection");
+    assert.equal(attr(button, "aria-pressed"), String(item.id === attr(current, "data-current")));
+    assert(attr(button, "aria-label").includes(item.native));
+    const date = new Date(item.date);
+    assert.equal(date.toISOString().slice(0, 10), item.date);
+    assert(parts.some(node => node.tagName === "time" && attr(node, "datetime") === item.date));
+    record.expect("일월화수목금토"[date.getUTCDay()] + "요일");
+    const language = languages.find(entry => entry.id === item.languageId);
+    const region = admin.find(entry => entry.properties.iso_3166_2 === item.stateId);
+    assert(language && region && item.native && item.ko && item.en && item.holiday && item.summary && item.theme);
+    const regionNative = states.find(state => state.id === item.stateId)?.names?.[language.tag]
+      ?? region.properties["name_" + language.tag];
+    assert(regionNative, id + ": missing name for region in " + language.ko);
+    record.expect(regionNative);
+    assert.equal(Boolean(item.place), Boolean(item.placeNative), id + ": include the local place name");
+    assert(item.sources.length && item.religionIds.length);
+    for (const text of [item.native, regionNative, item.placeNative].filter(Boolean)) {
+      assert(parts.some(node => attr(node, "lang") === language.tag && node.childNodes.some(n => n.value === text)),
+        id + ": missing local script with correct language: " + text);
+    }
+    record.expect(language.ko);
+    record.expect("/bharat/languages/" + language.id);
+    record.expect(region.properties.name_ko);
+    record.expect("/bharat/map?place=" + item.stateId);
+    if (item.note) record.expect(item.holiday + " " + item.note);
+    for (const key of item.religionIds) {
+      const faith = faiths.find(entry => entry.id === key);
+      assert(faith, id + ": unknown religion " + key);
+      record.expect(faith.ko);
+      record.expect("/bharat/religions/" + key);
+    }
+    if (existsSync("src/assets/festivals/" + item.id + ".webp")) {
+      assert(allNodes(button).some(node => node.tagName === "img" && attr(node, "src").includes("/assets/" + item.id + "-")));
+      assert(assets.some(file => file.startsWith(item.id + "-spin-") && file.endsWith(".webp")), id + ": missing turntable");
+    }
+  }
+  console.log(`PASS: ${dates.length} festival selections, dates, local names, religion, language and map links verified.`);
   for (const language of languages) {
     for (const record of [list(`language-${language.id}`), page(`bharat/languages/${language.id}`)(`language-${language.id}`)]) {
       record.expect(language.family);

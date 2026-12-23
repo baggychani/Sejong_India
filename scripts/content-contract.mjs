@@ -20,6 +20,19 @@ const geometry = {
   label: layout, summary: publicValue(),
 };
 const jsonContracts = {
+  festivals: { targets: row => [["bharat/festivals", `festival-${row.id}`]], schema: {
+    id: identity, ko: publicValue(), native: publicValue(), en: publicValue(), theme: publicValue(),
+    date: publicValue(value => {
+      const [year, month, day] = value.split("-").map(Number);
+      return `${year}년 ${month}월 ${day}일`;
+    }),
+    languageId: technical("언어 목록에 연결하는 키다. 해당 언어명과 원어의 lang은 축제별로 검사한다."),
+    stateId: technical("대표 지역을 지도에 연결하는 키다. 행정구역의 현재 이름과 링크는 축제별로 검사한다."),
+    religionIds: [technical("종교 상세 페이지 연결 키다. 해당 종교명과 링크는 축제별로 검사한다.")],
+    place: publicValue(), placeNative: publicValue(),
+    summary: publicValue(), tradition: publicValue(), holiday: publicValue(), note: publicValue(),
+    sources: [{ title: publicValue(), url: publicValue() }],
+  } },
   religions: { targets: () => [["bharat/religions", "religion-reference"], ["bharat/map", "religion-reference"]], schema: {
     year: publicValue(), title: publicValue(), description: publicValue(), methodology: publicValue(),
     groups: [{ id: identity, name: publicValue(), en: publicValue() }],

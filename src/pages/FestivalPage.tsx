@@ -1,8 +1,164 @@
+import { Fragment, useId } from "react";
+import { Link, useSearchParams } from "react-router";
+import { Icon } from "../site/Icon";
 import { usePageTitle } from "../site/title";
 import { siteTitle } from "../site/sections";
+import { days, festivals, indiaShape, months, type Festival } from "../site/festivals";
+import { FestivalModel } from "./FestivalModel";
+import "../styles/festivals.css";
 
-/** 인도 > 축제. 아직 내용이 없는 자리다. */
+// Twelve divisions follow the actual lengths of the months. Use a single path
+// for the small graduation marks to keep the initial HTML compact.
+function polar(degrees: number, radius: number) {
+  const phi = degrees * Math.PI / 180;
+  return [Number((Math.sin(phi) * radius).toFixed(3)), Number((-Math.cos(phi) * radius).toFixed(3))];
+}
+const ticks = Array.from({ length: days }, (_, i) => {
+  const deg = i * 360 / days;
+  return "M" + polar(deg, 225) + "L" + polar(deg, 231);
+}).join("");
+
+function Dial() {
+  const petal = useId();
+  return <svg className="festival-engraving" aria-hidden="true" viewBox="-320 -320 640 640" fill="none" stroke="currentColor">
+    <defs>
+      <g id={petal}>
+        <path d="M0-105Q-49-139 0-194Q49-139 0-105Z M0-117Q-33-145 0-183Q33-145 0-117Z" />
+        <path d="M0-193Q5-183 18-181Q30-179 26-166Q21-155 15-163Q11-170 18-170M0-193Q-5-183-18-181Q-30-179-26-166Q-21-155-15-163Q-11-170-18-170" />
+        <circle cy="-172" r="2" fill="currentColor" />
+      </g>
+    </defs>
+    <g className="festival-petals">
+      {Array.from({ length: 24 }, (_, i) => <use key={i} href={"#" + petal} transform={"rotate(" + i * 15 + ")"} />)}
+    </g>
+    <g strokeOpacity=".42">
+      <circle r="197" /><circle r="222"/><circle r="234"/><circle r="273" strokeDasharray="1 6" strokeWidth="2"/>
+    </g>
+    <path d={ticks} strokeOpacity=".7" />
+    {months.map(({ start, middle }, i) => {
+      const [x, y] = polar(middle, 210);
+      return <g key={i}>
+        <g transform={"rotate(" + start + ")"}>
+          <path d="M0-238V-222M-3-209L0-214L3-209L0-204Z" fill="currentColor" strokeWidth=".8" />
+          <path d="M-4-242L0-247L4-242L0-237Z" strokeOpacity=".6" />
+        </g>
+        <text x={x} y={y} dy=".34em" textAnchor="middle" stroke="none" fill="currentColor">{i + 1}월</text>
+      </g>;
+    })}
+  </svg>;
+}
+
+function Wheel({ current, choose }: { current: Festival; choose: (item: Festival) => void }) {
+  return <div className="festival-wheel" role="group" aria-label="월별 축제 선택">
+    <Dial />
+    <div className="festival-needle" aria-hidden="true" style={{ transform: "rotate(" + current.degrees + "deg)" }} />
+    <div className="festival-sparks" key={current.id} aria-hidden="true">
+      {Array.from({ length: 28 }, (_, i) => {
+        const [x, y] = polar(137.5 * i, 20 + (i % 5) * 2.4);
+        return <i key={i} style={{ left: 50 + x + "%", top: 50 + y + "%", animationDelay: i % 7 * .21 + "s" }} />;
+      })}
+    </div>
+    {festivals.map(item => {
+      const [x, y] = polar(item.degrees, 42.65);
+      const label = item.ko + " · " + item.native + " · " + item.when;
+      return <button className="festival-stop" type="button" key={item.id}
+        style={{ left: 50 + x + "%", top: 50 + y + "%" }}
+        aria-pressed={item === current} aria-label={label} aria-controls="festival-selection"
+        onClick={() => choose(item)} data-festival={item.id}>
+        {item.poster ? <img src={item.poster} alt="" width="80" height="80" draggable="false"/> : item.ko}
+        <span aria-hidden="true" className={x > 0 ? "festival-tip to-left" : "festival-tip"}>
+          {item.ko} <bdi lang={item.language.tag}>{item.native}</bdi>
+        </span>
+      </button>;
+    })}
+    {current.poster && current.spin
+      ? <FestivalModel key={current.id} name={current.ko} poster={current.poster} spin={current.spin} />
+      : <span className="festival-monogram" lang={current.language.tag}>{current.native}</span>}
+  </div>;
+}
+
+function Location({ item }: { item: Festival }) {
+  const [x, y] = item.center;
+  return <Link className="festival-location" to={"/bharat/map?place=" + item.stateId}>
+    <span>{item.region} <bdi lang={item.language.tag}>{item.regionNative}</bdi></span>
+    {item.place && <span>{item.place} <bdi lang={item.language.tag}>{item.placeNative}</bdi></span>}
+    <svg className="festival-locator" viewBox="0 0 120 122" width="120" height="122" aria-hidden="true">
+      <path d={indiaShape} fill="currentColor" fillOpacity=".12" stroke="currentColor" strokeWidth=".8"/>
+      <path d={item.shape} fill="currentColor" stroke="currentColor" />
+      <circle cx={x} cy={y} r="7" stroke="currentColor" fill="none" />
+      <circle cx={x} cy={y} r="3" fill="currentColor" stroke="#131327" strokeWidth="1.6" />
+    </svg>
+  </Link>;
+}
+
+function FestivalStory({ item }: { item: Festival }) {
+  return <article id={"festival-" + item.id} className="festival-story">
+    <header>
+      <p className="festival-date"><time dateTime={item.date}>{item.when} {item.weekday}</time>
+        <span aria-hidden="true" />{item.theme}</p>
+      <h2>{item.ko}</h2>
+      <div className="festival-names">
+        <bdi lang={item.language.tag}>{item.native}</bdi>
+        <Link to={"/bharat/languages/" + item.languageId}>{item.language.ko}</Link>
+        <span lang="en">{item.en}</span>
+      </div>
+    </header>
+    <p className="festival-storyline">{item.summary}</p>
+    <dl className="festival-facts">
+      <div><dt>대표 지역</dt><dd><Location item={item} /></dd></div>
+      <div><dt>종교·문화</dt><dd>
+        {item.religions.map((religion, i) => <Fragment key={religion.id}>{i > 0 && " · "}
+          <Link to={"/bharat/religions/" + religion.id}>{religion.ko}</Link></Fragment>)}
+        {item.tradition && <span className="festival-tradition">{item.tradition}</span>}
+      </dd></div>
+      <div><dt>공휴일</dt><dd><span>{item.holiday}</span>{item.note && <small>{item.note}</small>}</dd></div>
+    </dl>
+    <details className="festival-sources">
+      <summary>출처 <Icon name="arrow" /></summary>
+      <ul>{item.sources.map(source => <li key={source.url}>
+        <a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>
+      </li>)}</ul>
+    </details>
+  </article>;
+}
+
+const number = (value: number) => String(value).padStart(2, "0");
+
 export function FestivalPage() {
-  usePageTitle(`축제 · ${siteTitle}`);
-  return <section className="festival-page" />;
+  usePageTitle("축제 · " + siteTitle);
+  const [params, setParams] = useSearchParams();
+  const current = festivals.find(item => item.id === params.get("festival"))
+    ?? festivals.find(item => item.id === "diwali") ?? festivals[0];
+  const index = festivals.indexOf(current);
+  const choose = (item: Festival) => setParams({ festival: item.id }, { replace: true });
+  const step = (offset: number) => choose(festivals[(index + offset + festivals.length) % festivals.length]);
+  return <section className="festival-page" data-current={current.id}
+    onKeyDown={event => {
+      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+        event.preventDefault();
+        step(event.key === "ArrowRight" ? 1 : -1);
+      }
+    }}>
+    <div className="festival-stage">
+      <div className="festival-bar">
+        <h1><Icon name="map"/> 인도의 축제</h1>
+        <div className="festival-nav">
+          <button type="button" aria-label="이전 축제" onClick={() => step(-1)}><Icon name="arrow" /></button>
+          <span aria-hidden="true">{number(index + 1)} <span>/ {number(festivals.length)}</span></span>
+          <button type="button" aria-label="다음 축제" onClick={() => step(1)}><Icon name="arrow" /></button>
+        </div>
+      </div>
+      <Wheel current={current} choose={choose} />
+      <div className="festival-selection" id="festival-selection" aria-live="polite">
+        <FestivalStory item={current} key={current.id} />
+      </div>
+    </div>
+    <noscript>
+      <section className="festival-reference">
+        <p>원형 달력에는 1월부터 12월까지 시계 방향으로 축제를 배치했습니다. 날짜는 각 항목에 적힌 기관의 공휴일 기준이며, 지도에는 축제와 관련된 대표 지역을 표시했습니다.</p>
+        {festivals.filter(item => item !== current).map(item => <FestivalStory key={item.id} item={item} />)}
+      </section>
+    </noscript>
+  </section>;
 }

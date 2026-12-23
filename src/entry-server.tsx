@@ -7,6 +7,7 @@ import { LessonsPage } from "./pages/LessonsPage";
 import { MapPage } from "./pages/MapPage";
 import LanguagePage from "./pages/LanguagePage";
 import { ReligionPage } from "./pages/ReligionPage";
+import { FestivalPage } from "./pages/FestivalPage";
 import { renderedTitle, resetRenderedTitle } from "./site/title";
 
 export function render(pathname: string, basename: string) {
@@ -18,7 +19,7 @@ export function render(pathname: string, basename: string) {
   const html = renderToString(
     <StrictMode>
       <MemoryRouter initialEntries={[location]} basename={prefix || "/"}>
-        <App pages={{ LibraryPage, BookPage, LessonsPage, MapPage, LanguagePage, ReligionPage }} />
+        <App pages={{ LibraryPage, BookPage, LessonsPage, MapPage, LanguagePage, ReligionPage, FestivalPage }} />
       </MemoryRouter>
     </StrictMode>,
   );

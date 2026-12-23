@@ -18,6 +18,7 @@ function stylesFor(manifest, pathname, base) {
     : pathname.startsWith("/lessons") ? "src/pages/LessonsPage.tsx"
     : pathname.startsWith("/bharat/languages") ? "src/pages/LanguagePage.tsx"
     : pathname.startsWith("/bharat/religions") ? "src/pages/ReligionPage.tsx"
+    : pathname.startsWith("/bharat/festivals") ? "src/pages/FestivalPage.tsx"
     : pathname.startsWith("/bharat/map") ? "src/pages/MapPage.tsx" : null;
   const css = new Set();
   const visited = new Set();

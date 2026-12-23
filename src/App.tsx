@@ -11,7 +11,6 @@ import { FoodPage } from "./pages/FoodPage";
 import { HindiWordsPage } from "./pages/HindiWordsPage";
 import { HindiWordQuizPage } from "./pages/HindiWordQuizPage";
 import { HindiScriptPage } from "./pages/HindiScriptPage";
-import { FestivalPage } from "./pages/FestivalPage";
 import { HistoryPage } from "./pages/HistoryPage";
 import { LearningPage, LearningSection } from "./pages/LearningPage";
 import { learningCollections } from "./site/sections";
@@ -21,6 +20,7 @@ const BookPage = lazy(() => import("./library/LibraryPage").then(({ BookPage }) 
 const MapPage = lazy(() => import("./pages/MapPage").then(({ MapPage }) => ({ default: MapPage })));
 const LanguagePage = lazy(() => import("./pages/LanguagePage"));
 const ReligionPage = lazy(() => import("./pages/ReligionPage").then(({ ReligionPage }) => ({ default: ReligionPage })));
+const FestivalPage = lazy(() => import("./pages/FestivalPage").then(({ FestivalPage }) => ({ default: FestivalPage })));
 const LessonsPage = lazy(() => import("./pages/LessonsPage").then(({ LessonsPage }) => ({ default: LessonsPage })));
 
 function IndiaSection() {
@@ -43,11 +43,11 @@ function IndiaSection() {
   </div>;
 }
 
-export type PageComponents = Record<"LibraryPage" | "BookPage" | "MapPage" | "LanguagePage" | "ReligionPage" | "LessonsPage", ComponentType>;
-const browserPages: PageComponents = { LibraryPage, BookPage, MapPage, LanguagePage, ReligionPage, LessonsPage };
+export type PageComponents = Record<"LibraryPage" | "BookPage" | "MapPage" | "LanguagePage" | "ReligionPage" | "FestivalPage" | "LessonsPage", ComponentType>;
+const browserPages: PageComponents = { LibraryPage, BookPage, MapPage, LanguagePage, ReligionPage, FestivalPage, LessonsPage };
 
 export function App({ pages = browserPages }: { pages?: PageComponents } = {}) {
-  const { LibraryPage, BookPage, MapPage, LanguagePage, ReligionPage, LessonsPage } = pages;
+  const { LibraryPage, BookPage, MapPage, LanguagePage, ReligionPage, FestivalPage, LessonsPage } = pages;
   const { pathname } = useLocation();
   return (
     <SiteShell>
@@ -74,7 +74,7 @@ export function App({ pages = browserPages }: { pages?: PageComponents } = {}) {
         <Route path="languages/:id?" element={<Suspense fallback={null}><LanguagePage /></Suspense>} />
         <Route path="religions/:id?" element={<Suspense fallback={null}><ReligionPage /></Suspense>} />
         <Route path="foods" element={<FoodPage />} />
-        <Route path="festivals" element={<FestivalPage />} />
+        <Route path="festivals" element={<Suspense fallback={null}><FestivalPage /></Suspense>} />
         <Route path="history" element={<HistoryPage />} />
         </Route>
         <Route path="/library" element={<Suspense fallback={null}><LibraryPage /></Suspense>} />
