@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { missedQuestions, type QuizRun } from "./quiz";
 import type { QuizMapState } from "./MapView";
 import { Icon } from "../site/Icon";
-import quizIcon from "../assets/quiz.webp";
+import { QuizMark } from "./QuizMark";
 
 const isRight = (run: QuizRun, index: number) => run.picks[index] === run.questions[index].id;
 
@@ -39,7 +39,7 @@ function QuizResult({ run, names, onRestart, onRetry, onOpenPlace }: Props) {
   const total = run.questions.length;
   return <div className="quiz-result">
     <h1 className="quiz-prompt" tabIndex={-1}>퀴즈 결과</h1>
-    <p className="quiz-score"><span>정답</span> {total - missed.length} <span>/ {total}</span></p>
+    <p className="quiz-score"><span>정답</span> <strong>{total - missed.length}</strong> <span>/ {total}</span></p>
     <div className="quiz-actions">
       {missed.length > 0 && <button type="button" className="quiz-retry" onClick={onRetry}>틀린 {missed.length}문제 다시 풀기</button>}
       <button type="button" className="quiz-next" onClick={onRestart}>새 퀴즈 풀기</button>
@@ -90,38 +90,35 @@ export function QuizPanel(props: Props) {
           const label = { correct: "정답", wrong: "오답", current: "현재 문제", pending: "풀기 전" }[status];
           return <li key={item.id} className={`is-${status}`} aria-label={`${i + 1}번 ${label}`}
             aria-current={i === run.index ? "step" : undefined}>
-            {status === "correct" ? "○" : status === "wrong" ? "×" : ""}
+            {(status === "correct" || status === "wrong") && <QuizMark status={status} size={13} />}
           </li>;
         })}
       </ol>
-      <button type="button" className="quiz-close" aria-label="퀴즈 끝내기" onClick={onClose}>×</button>
+      <button type="button" className="quiz-close" aria-label="퀴즈 끝내기" onClick={onClose}><Icon name="close" /></button>
     </header>
     {!question ? <QuizResult {...props} /> : <>
       <h1 id="quiz-prompt" className="quiz-prompt" tabIndex={-1} aria-live="polite" aria-atomic="true" key={question.id}>
-        <img src={quizIcon} width="32" height="32" alt="" />
-        <span>{question.kind === "name" ? "표시된 지역의 이름은 무엇인가요?" :
-          <><em>{names.get(question.id)}</em>의 위치를 찾아보세요.</>}</span>
+        {question.kind === "name" ? "표시된 지역의 이름은 무엇인가요?" :
+          <><em>{names.get(question.id)}</em>의 위치를 찾아보세요.</>}
       </h1>
       {question.kind === "name" ? <div className="quiz-choices">
         {question.choices.map((id, i) => {
           const status = !picked ? "" : id === question.id ? "correct" : id === picked ? "wrong" : "";
           return <button type="button" key={id} disabled={Boolean(picked)} onClick={() => onPick(id)}
             aria-keyshortcuts={String(i + 1)} className={status ? `is-${status}` : undefined}>
-            <span className="quiz-index" aria-hidden="true">{status ? status === "correct" ? "○" : "×" : i + 1}</span>
+            <span className="quiz-index" aria-hidden="true">{status ? <QuizMark status={status} size={17} /> : i + 1}</span>
             <span>{names.get(id)}</span>
           </button>;
         })}
       </div> : !picked && <p className="quiz-hint">지도에서 지역을 눌러 주세요. 작은 지역은 원으로 표시했어요.</p>}
-      <div className="quiz-confirm">
-        <div role="status" aria-atomic="true">
-          {picked && <span className="quiz-feedback is-correct">○ 정답　{names.get(question.id)}</span>}
-          {picked && picked !== question.id &&
-            <span className="quiz-feedback is-wrong">× 내 답　{names.get(picked)}</span>}
-        </div>
-        {picked && <button type="button" className="quiz-next" autoFocus onClick={onNext}>
-          {run.index === total - 1 ? "결과 보기" : "다음"} <Icon name="arrow" />
-        </button>}
+      <div className="quiz-announcement" role="status" aria-atomic="true">
+        {picked && (picked === question.id
+          ? `정답입니다. ${names.get(question.id)}`
+          : `오답입니다. 고른 답은 ${names.get(picked)}, 정답은 ${names.get(question.id)}입니다.`)}
       </div>
+      {picked && <button type="button" className="quiz-next" autoFocus onClick={onNext}>
+        {run.index === total - 1 ? "결과 보기" : "다음"} <Icon name="arrow" />
+      </button>}
     </>}
   </div>;
 }

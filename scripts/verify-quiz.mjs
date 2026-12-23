@@ -97,7 +97,7 @@ export function verifyQuiz(outDir) {
   verifyReview(makeQuiz(regions, seeded(77)));
   verifyMapLayout(regions);
   const html = readFileSync(join(outDir, "bharat/map/index.html"), "utf8");
-  assert(html.includes('class="quiz-toggle"'), "quiz button missing from the map");
+  assert.match(html, /<button[^>]*class="quiz-toggle"[^>]*>\s*퀴즈 풀기\s*<\/button>/, "map quiz must start with a text-only button");
   const mapText = readablePage(html, "https://example.org/");
   const mapMarkdown = readFileSync(join(outDir, "bharat/map/index.md"), "utf8");
   for (const line of quizGuide) {

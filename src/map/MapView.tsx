@@ -5,7 +5,7 @@ import { zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
 import type { MapLabel, MapPoint, MapShape, MapViewProps } from "./types";
 import type { PartCallout } from "./indiaModel";
 import { positionLabels, positionSpots } from "./quizLayout";
-import quizIcon from "../assets/quiz.webp";
+import { QuizMark } from "./QuizMark";
 import "../styles/map.css";
 import "../styles/map-quiz.css";
 
@@ -264,11 +264,12 @@ export function MapView({
             {quiz && <g className="quiz-labels">
               {labels.map(({ id, cx, cy, x, y }) => <g key={id} className={quizClass(id)}>
                 <line x1={cx} y1={cy} x2={x} y2={y} />
-                <circle cx={cx} cy={cy} r="3" />
+                <circle className="quiz-anchor" cx={cx} cy={cy} r="3" />
               </g>)}
               {labels.map(({ id, x, y, width }) => <g key={id} className={quizClass(id)} transform={`translate(${x} ${y})`}>
                 <rect x={-width / 2} y="-11" width={width} height="22" rx="7" />
-                <text textAnchor="middle" dy="0.35em">{quiz.marks[id] === "correct" ? "○ " : "× "}{quiz.names.get(id)}</text>
+                <QuizMark status={quiz.marks[id]} size={12} x={-width / 2 + 7} y={-6} />
+                <text textAnchor="middle" x="7" dy="0.35em">{quiz.names.get(id)}</text>
               </g>)}
             </g>}
             {paths.lines
@@ -372,7 +373,6 @@ export function MapView({
       <a className="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a>
       <div className="map-controls">
         {!quiz && <button ref={quizButton} className="quiz-toggle" type="button" onClick={onStartQuiz}>
-          <img src={quizIcon} alt="" width="34" height="34" />
           퀴즈 풀기
         </button>}
         {!quiz && <div className="map-toolbar">
