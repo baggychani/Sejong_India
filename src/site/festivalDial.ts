@@ -1,9 +1,10 @@
 // At the narrowest (290px) dial, 23° leaves ~49px between centres for
 // a 40px target, including its selection ring. Dates arrive in year order.
-const gap = 23;
+// Aim for no more than half a month between an icon and its exact day tick.
+const maxShift = 16;
 const epsilon = 1e-8;
 
-export function arrangeDial(angles: number[], monthCentres: number[]): (number | null)[] {
+export function arrangeDial(angles: number[], monthCentres: number[], gap = 23): (number | null)[] {
   // Pack from both directions, wrapping at New Year. Taking the midpoint
   // preserves the gap and shares the displacement between neighbours.
   const n = angles.length;
@@ -18,7 +19,7 @@ export function arrangeDial(angles: number[], monthCentres: number[]): (number |
       }
       return (low + high) / 2;
     });
-    if (positions.every((a, i) => Math.abs(a - angles[i]) <= gap / 2 + epsilon)) return positions;
+    if (positions.every((a, i) => Math.abs(a - angles[i]) <= maxShift + epsilon)) return positions;
   }
 
   // In a crowded year, retain one marker per occupied month. Choose the

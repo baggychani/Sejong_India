@@ -27,7 +27,11 @@ export const months = Array.from({ length: 12 }, (_, i) => {
 
 const ordered = [...entries].sort((a, b) => a.date.localeCompare(b.date));
 const dates = ordered.map(item => angle(Date.parse(item.date) + day / 2));
-const slots = arrangeDial(dates, ordered.map(item => months[new Date(item.date).getUTCMonth()].middle));
+const centres = ordered.map(item => months[new Date(item.date).getUTCMonth()].middle);
+const slots = arrangeDial(dates, centres);
+// With more space the same touch targets need fewer degrees. Keep the same
+// events on the ring at both sizes so keyboard order and focus stay stable.
+const wideSlots = slots.includes(null) ? slots : arrangeDial(dates, centres, 20);
 
 export const festivals = ordered.map((item, index) => {
   const date = new Date(item.date);
@@ -41,7 +45,7 @@ export const festivals = ordered.map((item, index) => {
   const when = year + "년 " + (date.getUTCMonth() + 1) + "월 " + date.getUTCDate() + "일";
   return {
     ...item, when, weekday: "일월화수목금토"[date.getUTCDay()] + "요일",
-    degrees: dates[index], slot: slots[index],
+    degrees: dates[index], slot: slots[index], wideSlot: wideSlots[index],
     language, regionNative,
     religions: item.religionIds.map(id => religions.find(religion => religion.id === id)!),
     region: region.properties.name_ko, shape: draw(shape) ?? "", center: draw.centroid(shape),

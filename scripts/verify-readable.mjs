@@ -59,6 +59,33 @@ for (const file of files) {
     assert(existsSync(join(outDir, match[1].replace(/^\/Sejong_India\//, "").replace(/^\//, ""))), `${file}: missing CSS`);
   }
 }
+// Check dialog wiring and the wide layout in addition to the compact dial
+// and per-record text checks in verifyContentFields.
+{
+  const page = parse(read("bharat/festivals/index.html"), { scriptingEnabled: false });
+  const attr = (node, name) => node.attrs?.find(a => a.name === name)?.value;
+  const points = [];
+  function verifyFestivalUi(node) {
+    if (attr(node, "class") === "festival-stop") {
+      const position = [...attr(node, "style").matchAll(/--wide-[xy]:([.\d]+)%/g)].map(m => Number(m[1]));
+      assert.equal(position.length, 2);
+      for (const [x, y] of points) {
+        assert(Math.hypot(x - position[0], y - position[1]) * 3.52 >= 52, "wide dial targets overlap");
+      }
+      points.push(position);
+    }
+    if (attr(node, "class") === "festival-story") {
+      const trigger = node.childNodes.find(child => attr(child, "class") === "festival-sources");
+      const dialog = node.childNodes.find(child => child.tagName === "dialog");
+      assert(trigger?.tagName === "button" && attr(trigger, "aria-haspopup") === "dialog");
+      assert(dialog && attr(dialog, "id") && attr(trigger, "aria-controls") === attr(dialog, "id"));
+      assert.equal(attr(dialog, "open"), undefined);
+      assert(attr(dialog, "aria-labelledby"));
+    }
+    for (const child of node.childNodes ?? []) verifyFestivalUi(child);
+  }
+  verifyFestivalUi(page);
+}
 const hindi = readablePage(read("bharat/languages/hindi/index.html"), siteUrl);
 for (const word of ["힌디어", "हिन्दी", "Hindi"]) assert(hindi.includes(word));
 const catalog = JSON.parse(readFileSync("data/content/languages.json", "utf8"));

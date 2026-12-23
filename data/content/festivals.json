@@ -141,6 +141,63 @@
     ]
   },
   {
+    "id": "fitr",
+    "ko": "이드 알피트르",
+    "native": "عید الفطر",
+    "en": "Eid al-Fitr",
+    "languageId": "urdu",
+    "date": "2026-03-21",
+    "theme": "금식을 마치는 명절",
+    "stateId": "IN-DL",
+    "place": "자마 마스지드",
+    "placeNative": "جامع مسجد",
+    "religionIds": [
+      "islam"
+    ],
+    "summary": "이드 알피트르는 새벽부터 해 질 때까지 금식하는 라마단(رمضان)이 끝난 기쁨을 나누는 날이다. 이드 알아드하(عید الاضحیٰ)는 이브라힘의 헌신을 기리는 희생제다.",
+    "scenes": [
+      {
+        "label": "이웃과 나눔",
+        "text": "명절 예배 전에 형편이 어려운 이웃에게 먹을거리를 나눈다. 이를 자카트 알피트르(زکوٰۃ الفطر)라고 한다."
+      },
+      {
+        "label": "아침 예배",
+        "text": "델리의 자마 마스지드 등에서 함께 예배를 드리고 ‘이드 무바라크(عید مبارک)!’라고 명절 인사를 건넨다."
+      },
+      {
+        "label": "명절 음식",
+        "text": "우유에 가는 국수와 대추야자, 견과류를 넣어 끓인 시르 쿠르마(شیر خرما)를 가족과 손님에게 대접한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 이드 알피트르의 나눔과 음식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-fitr"
+      },
+      {
+        "title": "이슬라믹 릴리프 · 명절 예배 전의 기부",
+        "url": "https://islamic-relief.org/zakat/zakat-al-fitr/"
+      },
+      {
+        "title": "인도 공영방송 · 2026년 델리의 이드 예배",
+        "url": "https://newsonair.gov.in/eid-ul-fitr-celebrated-across-country-president-droupadi-murmu-extends-greetings/"
+      },
+      {
+        "title": "인디언 익스프레스 · 시르 쿠르마의 재료",
+        "url": "https://indianexpress.com/article/lifestyle/food-wine/5-types-seviyan-try-eid-al-fitr-9907126/"
+      },
+      {
+        "title": "인도 관광부 · 이드 알아드하와 희생의 의미",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-adha"
+      },
+      {
+        "title": "인도 통신부 · 2026년 델리 공휴일표",
+        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
+      }
+    ]
+  },
+  {
     "id": "buddha",
     "ko": "붓다 푸르니마",
     "native": "बुद्ध पूर्णिमा",
@@ -224,6 +281,49 @@
       {
         "title": "인도 정부 · 2026년 델리 휴일 변경 공지",
         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2264081&lang=2&reg=48"
+      }
+    ]
+  },
+  {
+    "id": "independence",
+    "ko": "독립기념일",
+    "native": "स्वतंत्रता दिवस",
+    "en": "Independence Day",
+    "languageId": "hindi",
+    "date": "2026-08-15",
+    "theme": "국가 기념일",
+    "stateId": "IN-DL",
+    "place": "붉은 요새",
+    "placeNative": "लाल क़िला",
+    "religionIds": [],
+    "summary": "1947년 8월 15일, 인도가 영국의 식민 지배에서 벗어난 날을 기린다. 델리에서는 붉은 요새에 삼색기가 오르고 주택가 옥상마다 연이 날아오른다.",
+    "scenes": [
+      {
+        "label": "붉은 요새",
+        "text": "총리가 델리의 붉은 요새인 랄 킬라(लाल क़िला)에서 삼색기를 게양하고 국민에게 연설한다."
+      },
+      {
+        "label": "학교와 거리",
+        "text": "학교에서는 학생들이 애국가요를 부르고 공연을 펼친다. 집집마다 발코니에 작은 국기를 내건다."
+      },
+      {
+        "label": "하늘의 연",
+        "text": "색색의 연(पतंग)을 띄운 뒤 이웃과 연싸움을 벌인다. 서로 줄을 걸어 상대의 연줄을 끊으면 이긴다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 독립기념일의 역사와 기념식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/independence-day"
+      },
+      {
+        "title": "델리 관광청 · 국기 게양과 연날리기",
+        "url": "https://delhitourism.gov.in/dt/festivals/independence_day.html"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
+        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf"
       }
     ]
   },
@@ -319,6 +419,57 @@
       {
         "title": "마하라슈트라 주정부 관보 · 2026년 공휴일표",
         "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Whats%20New/Public%20Holidays%202026.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "gandhi",
+    "ko": "간디 탄생일",
+    "native": "गांधी जयंती",
+    "en": "Gandhi Jayanti",
+    "languageId": "hindi",
+    "date": "2026-10-02",
+    "theme": "국가 기념일",
+    "stateId": "IN-DL",
+    "place": "라지가트",
+    "placeNative": "राजघाट",
+    "religionIds": [],
+    "summary": "비폭력으로 인도 독립운동을 이끈 마하트마 간디가 1869년 이날 태어났다. 유엔은 그의 생일을 ‘세계 비폭력의 날’로 정했다.",
+    "scenes": [
+      {
+        "label": "헌화",
+        "text": "델리의 라지가트(राजघाट)에서는 간디의 화장터에 세운 검은 대리석 추모단에 꽃을 바친다."
+      },
+      {
+        "label": "공동 기도",
+        "text": "여러 종교의 사람들이 함께 기도하고 간디가 즐겨 듣던 찬가 ‘라구파티 라가브 라자 람(रघुपति राघव राजा राम)’을 부른다."
+      },
+      {
+        "label": "물레의 뜻",
+        "text": "간디는 외국산 옷감 대신 직접 실을 잣고 천을 짜자고 호소했다. 손으로 돌리는 물레 차르카(चरखा)가 자립의 상징이 된 이유다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 간디 탄생일의 기도와 찬가",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gandhi-jayanti"
+      },
+      {
+        "title": "인도 공영방송 · 라지가트 헌화와 공동 기도",
+        "url": "https://newsonair.gov.in/nation-pays-tribute-to-mahatma-gandhi-and-former-pm-lal-bahadur-shastri-on-their-birth-anniversary/"
+      },
+      {
+        "title": "인도 관광부 · 물레와 자립 운동",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1661264&lang=2&reg=48"
+      },
+      {
+        "title": "유엔 · 세계 비폭력의 날",
+        "url": "https://www.un.org/observances/non-violence-day"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
+        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf"
       }
     ]
   },

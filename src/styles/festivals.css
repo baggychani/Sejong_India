@@ -15,6 +15,9 @@
   display: grid;
   align-items: center;
 }
+.festival-page[data-current=fitr] { --wash: 0 137 160; }
+.festival-page[data-current=independence] { --wash: 205 72 32; }
+.festival-page[data-current=gandhi] { --wash: 170 105 48; }
 .festival-page[data-current=ganesha] { --wash: 211 96 57; }
 .festival-page[data-current=durga] { --wash: 189 39 78; }
 .festival-page[data-current=republic] { --wash: 74 108 196; }
@@ -73,6 +76,13 @@
   width: 10px; height: 10px; transform: rotate(45deg); background: var(--gold); box-shadow: 0 0 14px #ffd470;
 }
 .festival-orbit { display: contents; }
+.festival-stop { left: var(--left); top: var(--top); }
+.dial-wide { display: none; }
+@container (min-width: 352px) {
+  .festival-stop { left: var(--wide-x); top: var(--wide-y); }
+  .dial-compact { display: none; }
+  .dial-wide { display: inline; }
+}
 .festival-grid {
   display: grid; gap: 10px; margin-top: 12px;
   grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
@@ -197,13 +207,60 @@
 .festival-location:hover svg { color: #fff3d4; }
 .festival-tradition, .festival-facts small { display: inline-block; margin-left: 9px; color: var(--soft); font-size: 13px; }
 .festival-facts small { display: block; margin: 3px 0 0; }
-.festival-sources { margin-top: 6px; font-size: 13px; color: var(--soft); }
-.festival-sources summary { display: inline-flex; gap: 5px; align-items: center; cursor: pointer; list-style: none; padding: 6px 0; }
-.festival-sources summary::-webkit-details-marker { display: none; }
-.festival-sources summary:hover { color: var(--gold); }
-.festival-sources summary svg { width: 14px; height: 14px; transform: rotate(90deg); }
-.festival-sources[open] summary svg { transform: rotate(-90deg); }
-.festival-sources ul { list-style: none; margin: 0; padding: 0; line-height: 2.1; }
+.festival-page .festival-sources {
+  display: inline-flex; align-items: center; gap: 7px; margin-top: 6px; padding: 8px 0;
+  font-size: 14px; line-height: 1.4; color: var(--soft);
+}
+.festival-sources svg { width: 16px; height: 16px; }
+.festival-sources:hover { color: var(--gold); }
+/* Keep the document's scrollbar and viewport geometry untouched. The native
+   modal covers the viewport and contains wheel and touch scrolling. */
+.festival-source-dialog {
+  color: var(--text); color-scheme: dark; background: none; border: 0;
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; padding: 24px 16px; overflow: auto; overscroll-behavior: contain;
+}
+.festival-source-dialog[open] { display: flex; }
+.festival-source-dialog::backdrop { background: #040619aa; backdrop-filter: blur(7px); }
+.festival-source-panel {
+  width: min(490px, 100%); margin: auto; max-height: 100%; overflow: auto; overscroll-behavior: contain;
+  border: 1px solid #f2cb855e; border-radius: 22px; box-shadow: 0 22px 90px #030514a8;
+  padding: 0 26px 12px;
+  background: radial-gradient(ellipse at 3% 0%, rgb(var(--wash) / .32), transparent 60%),
+    linear-gradient(125deg, #20213b, #12152a 85%);
+}
+.festival-source-panel header {
+  display: flex; align-items: center; gap: 15px; padding: 22px 0;
+}
+.festival-source-panel header img { width: 62px; height: 62px; filter: drop-shadow(0 5px 6px #0005); }
+.festival-source-panel h2 {
+  margin: 0; line-height: 1.4; letter-spacing: -.025em; font-weight: 500; font-size: 21px; word-break: keep-all;
+}
+.festival-source-panel bdi { font-size: 18px; color: var(--gold); line-height: 1.6; }
+.festival-page .festival-source-panel button {
+  display: grid; place-items: center; width: 40px; height: 40px; margin-left: auto;
+  flex: none; border-radius: 50%; border: 1px solid var(--rule); color: var(--text);
+}
+.festival-source-panel button:hover { background: #ffffff13; }
+.festival-source-panel ul { padding: 0; margin: 0; list-style: none; }
+.festival-source-panel li { border-top: 1px solid var(--rule); }
+.festival-source-panel a {
+  display: flex; justify-content: space-between; align-items: center; gap: 14px;
+  padding: 16px 0; text-decoration: none; font-size: 15px; line-height: 1.55;
+  word-break: keep-all; overflow-wrap: anywhere; color: #f3effb;
+}
+.festival-source-panel a svg { color: var(--gold); flex: none; }
+@media (max-width: 480px) {
+  .festival-source-panel { padding-inline: 17px; }
+  .festival-source-panel header { gap: 10px; padding: 16px 0; }
+  .festival-source-panel header img { width: 44px; height: 44px; }
+  .festival-source-panel h2 { font-size: 18px; }
+  .festival-source-panel a { padding-block: 13px; font-size: 14px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .festival-source-dialog[open] .festival-source-panel { animation: festival-open .2s ease-out; }
+}
+@keyframes festival-open { from { opacity: 0; transform: translateY(7px) scale(.98); } }
 .festival-reference { width: min(600px, 95%); margin: 12px auto; }
 .festival-reference article { margin-block: 40px; }
 @media (prefers-reduced-motion: no-preference) {
@@ -235,7 +292,6 @@
   .festival-scenes div:not(:last-child)::after { bottom: -.7em; }
   .festival-storyline { margin-block: 10px 14px; font-size: 15px; }
   .festival-facts { padding-block: 14px; gap: 9px; }
-  .festival-sources { margin-top: 7px; }
 }
 @media (max-width: 800px) {
   .festival-stage { grid-template-columns: 1fr; width: min(100%, 555px); padding: 16px 20px 34px; grid-template-rows: auto auto; }
@@ -268,6 +324,10 @@
   }
 }
 @media (scripting: none) {
-  .festival-calendar { display: none; }
+  .festival-calendar, .festival-page .festival-sources, .festival-source-panel header :is(img, button, bdi) { display: none; }
+  .festival-source-dialog:not([open]) {
+    display: block; position: static; height: auto; padding: 0;
+  }
+  .festival-source-panel { padding: 0; border: 0; box-shadow: none; background: none; }
   .festival-stage { display: block; max-width: 650px; }
 }

@@ -1,4 +1,4 @@
-import { Fragment, useId } from "react";
+import { Fragment, useId, useRef, type CSSProperties } from "react";
 import { Link, useSearchParams } from "react-router";
 import { Icon } from "../site/Icon";
 import { usePageTitle } from "../site/title";
@@ -38,8 +38,12 @@ function Dial({ current }: { current: Festival }) {
     {festivals.map(item => {
       const [x, y] = polar(item.degrees, 229);
       const [endX, endY] = polar(item.slot ?? item.degrees, 273);
+      const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, 273);
       return <g key={item.id} strokeWidth={item === current ? 2.5 : 1.5}>
-        {item.slot !== null && <path d={`M${x} ${y}L${endX} ${endY}`} />}
+        {item.slot !== null && <>
+          <path className="dial-compact" d={`M${x} ${y}L${endX} ${endY}`} />
+          <path className="dial-wide" d={`M${x} ${y}L${wideX} ${wideY}`} />
+        </>}
         <circle cx={x} cy={y} r={item === current ? 4.6 : 3.2} fill="currentColor" stroke="#1c1423" />
       </g>;
     })}
@@ -62,9 +66,13 @@ const overflow = festivals.filter(item => item.slot === null);
 function Wheel({ current, choose }: { current: Festival; choose: (item: Festival) => void }) {
   function option(item: Festival) {
     const [x, y] = polar(item.slot ?? item.degrees, 42.65);
+    const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, 42.65);
     const label = item.ko + " · " + item.native + " · " + item.when;
     return <button className={item.slot === null ? "festival-extra" : "festival-stop"} type="button" key={item.id}
-      style={item.slot === null ? undefined : { left: 50 + x + "%", top: 50 + y + "%" }}
+      style={item.slot === null ? undefined : {
+        "--left": 50 + x + "%", "--top": 50 + y + "%",
+        "--wide-x": 50 + wideX + "%", "--wide-y": 50 + wideY + "%",
+      } as CSSProperties}
       aria-pressed={item === current} aria-label={label} aria-controls="festival-selection"
       onClick={() => choose(item)} data-festival={item.id}>
       {item.poster ? <img src={item.poster} alt="" width="80" height="80" draggable="false"/> : item.slot === null ? null : item.ko}
@@ -109,6 +117,49 @@ function Location({ item }: { item: Festival }) {
   </Link>;
 }
 
+function FestivalSources({ item }: { item: Festival }) {
+  const modal = useRef<HTMLDialogElement>(null);
+  const id = "sources-" + item.id;
+
+  function showSources() {
+    const dialog = modal.current;
+    if (!dialog || dialog.open) return;
+    dialog.showModal();
+    dialog.querySelector(".festival-source-panel")?.scrollTo(0, 0);
+  }
+
+  return <>
+    <button type="button" className="festival-sources" aria-label="출처" aria-haspopup="dialog"
+      aria-controls={id} onClick={showSources}>
+      <Icon name="learn" /><span aria-hidden="true">출처</span>
+    </button>
+    <dialog className="festival-source-dialog" ref={modal} id={id} aria-labelledby={id + "-title"}
+      onKeyDown={event => event.stopPropagation()}
+      onClick={event => {
+        if (event.currentTarget === event.target) event.currentTarget.close();
+      }}>
+      <div className="festival-source-panel">
+        <header>
+          {item.poster && <img src={item.poster} alt="" width="64" height="64" />}
+          <div>
+            <h2 id={id + "-title"}>{item.ko} 출처</h2>
+            <bdi lang={item.language.tag}>{item.native}</bdi>
+          </div>
+          <button type="button" aria-label="출처 닫기" onClick={() => modal.current?.close()}><Icon name="close" /></button>
+        </header>
+        <ul>{item.sources.map(source => <li key={source.url}>
+          <a href={source.url} target="_blank" rel="noreferrer">{source.title}
+            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 16 16 4M5 4h11v11" />
+            </svg>
+          </a>
+        </li>)}</ul>
+      </div>
+    </dialog>
+  </>;
+}
+
 function FestivalStory({ item }: { item: Festival }) {
   return <article id={"festival-" + item.id} className="festival-story">
     <header>
@@ -136,12 +187,7 @@ function FestivalStory({ item }: { item: Festival }) {
       </dd></div>}
       <div><dt>공휴일</dt><dd><span>{item.holiday}</span>{item.note && <small>{item.note}</small>}</dd></div>
     </dl>
-    <details className="festival-sources">
-      <summary>출처 <Icon name="arrow" /></summary>
-      <ul>{item.sources.map(source => <li key={source.url}>
-        <a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>
-      </li>)}</ul>
-    </details>
+    <FestivalSources item={item} />
   </article>;
 }
 
