@@ -19,6 +19,16 @@ export function verifyRoutes(outDir) {
   for (const file of filesIn(outDir).filter(file => file.endsWith(".html"))) {
     const html = read(file);
     const document = nodes(parse(html, { scriptingEnabled: false }));
+    const favicon = document.find(node => node.tagName === "link" && attribute(node, "rel") === "icon");
+    const iconUrl = attribute(favicon, "href");
+    assert(iconUrl, `${file}: missing favicon`);
+    if (file === join(outDir, "index.html")) {
+      assert(readablePage(html, base.href).includes("인디아 게이트"), "home must identify the miniature");
+    } else {
+      const brand = document.find(node => node.tagName === "a" && attribute(node, "class") === "brand");
+      assert(brand && nodes(brand).some(node => node.tagName === "img" && attribute(node, "src") === iconUrl),
+        `${file}: header must use the site icon`);
+    }
     for (const node of document) {
       for (const name of ["href", "src"]) {
         const value = attribute(node, name);

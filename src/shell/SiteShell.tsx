@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { NavLink, Link, useLocation } from "react-router";
 import { contents, siteTitle } from "../site/sections";
-import { Icon } from "../site/Icon";
+import indiaGateIcon from "../assets/india-gate-icon.png";
 
 export function SiteShell({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
@@ -10,7 +10,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
     <div className="site">
       {!isHome && <header className="site-header">
         <Link to="/" className="brand">
-          <Icon name="map" />{siteTitle}
+          <img src={indiaGateIcon} alt="" width="34" height="34" />{siteTitle}
         </Link>
         <nav aria-label="메뉴">
           {contents.map((item) => (

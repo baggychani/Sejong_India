@@ -6,6 +6,7 @@ import { geoConicEqualArea, geoPath } from "d3-geo";
 import type { GeoGeometryObjects } from "d3-geo";
 import country from "../../data/processed/india-country.json";
 import institutes from "../../data/content/institutes.json";
+import indiaGate from "../assets/india-gate.webp";
 import ksifLogo from "../assets/ksif-logo.png";
 
 const countryGeometryOnly = country.features[0].geometry as GeoGeometryObjects;
@@ -20,13 +21,16 @@ export function HomePage() {
     <article className="home">
       <div className="home-cover">
         <h1>세종학당 <span>인도 가보기</span> 프로젝트!</h1>
-        <svg className="home-india" viewBox="0 0 225 230" aria-hidden="true">
-          <path d={silhouette} fill="#fbe1a7" stroke="#ab733e" strokeWidth="1.3" strokeLinejoin="round"/>
-          {institutes.map(point => {
-            const at = projection([point.lon, point.lat]);
-            return at && <circle key={point.id} cx={at[0]} cy={at[1]} r="3.4" fill="#aa4232" stroke="#fff6df" strokeWidth="1.3"/>;
-          })}
-        </svg>
+        <div className="home-art">
+          <svg className="home-india" viewBox="0 0 225 230" aria-hidden="true">
+            <path d={silhouette} fill="#fbe1a7" stroke="#ab733e" strokeWidth="1.3" strokeLinejoin="round"/>
+            {institutes.map(point => {
+              const at = projection([point.lon, point.lat]);
+              return at && <circle key={point.id} cx={at[0]} cy={at[1]} r="3.4" fill="#aa4232" stroke="#fff6df" strokeWidth="1.3"/>;
+            })}
+          </svg>
+          <img className="home-gate" src={indiaGate} width="576" height="576" alt="뉴델리의 인디아 게이트 미니어처" />
+        </div>
       </div>
       <nav className="toc" aria-label="메뉴">
         {contents.map((item) => (
