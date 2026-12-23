@@ -6,7 +6,7 @@
     "summary": "히말라야에서 시작해 북인도 평원을 지나 벵골만으로 가는 강이다.",
     "major": true,
     "at": [85.6, 25.6],
-    "label": { "dx": 0, "dy": -10, "anchor": "middle", "leader": false }
+    "label": { "dx": -18, "dy": -12, "anchor": "end", "leader": false }
   },
   {
     "id": "Yamuna",
@@ -15,7 +15,7 @@
     "summary": "갠지스강의 지류. 델리와 아그라를 지난다.",
     "major": false,
     "at": [77.6, 27.6],
-    "label": { "dx": -12, "dy": 8, "anchor": "end", "leader": false }
+    "label": { "dx": -15, "dy": -10, "anchor": "end", "leader": false }
   },
   {
     "id": "Brahmaputra",
@@ -33,7 +33,7 @@
     "summary": "인도 중부를 동에서 서로 흘러 아라비아해로 간다.",
     "major": false,
     "at": [76.2, 22.4],
-    "label": { "dx": 0, "dy": 12, "anchor": "middle", "leader": false }
+    "label": { "dx": -10, "dy": 6, "anchor": "middle", "leader": false }
   },
   {
     "id": "Godävari",

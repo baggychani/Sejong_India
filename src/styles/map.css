@@ -87,8 +87,9 @@
 .institute-list button { width: 100%; display: flex; align-items: center; gap: 14px; text-align: left; border: 0; border-bottom: 1px solid var(--line); color: var(--ink); background: transparent; padding: 15px 4px; cursor: pointer; }
 .institute-list button:hover { background: #f3f7f4; }
 .row-pin { flex: none; display: grid; place-items: center; width: 34px; height: 36px; border-radius: 10px; background: #faeee7; color: #9a4435; }
-.institute-list strong { display: block; font-size: 16px; letter-spacing: -.02em; }
-.institute-list span { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
+.institute-list strong { display: flex; align-items: center; gap: 6px; font-size: 16px; letter-spacing: -.02em; }
+.institute-list .recruitment-mark { color: #ae7000; line-height: 1; font-weight: 400; }
+.institute-list strong + span { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
 .institute-list button > .icon { margin-left: auto; width: 16px; color: #77877c; }
 .back-to-list { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 6px 9px; border: 1px solid var(--line); border-radius: 7px; background: white; color: var(--accent); cursor: pointer; }
 .back-to-list .icon { width: 15px; }

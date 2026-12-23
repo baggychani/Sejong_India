@@ -87,7 +87,7 @@
     "lat": 27.172366,
     "lon": 78.013075,
     "summary": "우타르프라데시의 도시. 야무나강 유역에 있다.",
-    "label": { "dx": 8, "dy": 4, "anchor": "start", "leader": false }
+    "label": { "dx": 8, "dy": 10, "anchor": "start", "leader": false }
   },
   {
     "id": "Varanasi",
@@ -96,7 +96,7 @@
     "lat": 25.331936,
     "lon": 82.998094,
     "summary": "우타르프라데시의 도시. 갠지스강 유역에 있다.",
-    "label": { "dx": 8, "dy": 12, "anchor": "start", "leader": false }
+    "label": { "dx": -8, "dy": 4, "anchor": "end", "leader": false }
   },
   {
     "id": "Amritsar",

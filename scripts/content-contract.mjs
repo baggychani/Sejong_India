@@ -54,6 +54,11 @@ const jsonContracts = {
   institutes: {
     targets: row => [["bharat/map", `institute-${row.id}`]],
     schema: { id: identity, stateId: technical("학당을 states 및 지도 행정구역에 연결하는 키다. 소속 주 이름은 레코드별 검사로 대조한다."), names: name, operator: name, city: name, address: publicValue(),
+      // 공고에 포함된 학당만 표시한다. 필드가 없으면 공고 여부를 단정하지 않는다.
+      inRecruitmentNotice: publicValue(value => {
+        assert.equal(value, true, "inRecruitmentNotice must be true or omitted");
+        return "★ 이번 공고에 포함된 학당";
+      }),
       locationNote: publicValue(), homepage: publicValue(), mapsQuery: publicValue(encodeURIComponent),
       allowances: { housingManwon: publicValue(value => `${value}만 원`), hardshipManwon: publicValue(value => value === null ? "미확인" : `${value}만 원`) },
       sources: [{ title: publicValue(), url: publicValue(), accessed: publicValue() }],

@@ -43,11 +43,12 @@ export function MapPage() {
   const [params, setParams] = useSearchParams();
   const requestedPlace = params.get("place");
   const selectedId = requestedPlace && details.has(requestedPlace) ? requestedPlace : null;
-  const [selectingStates, setSelectingStates] = useState(true);
+  const [stateSelectionEnabled, setStateSelectionEnabled] = useState(true);
+  const selectingStates = visible.has("admin") && stateSelectionEnabled;
   const [directory, setDirectory] = useState<Directory>("institutes");
   const panel = useRef<HTMLElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
-  const lastRowId = useRef<string | null>(null);
+  const lastPlaceId = useRef<string | null>(null);
 
   usePageTitle(`${mapSection.title} · ${siteTitle}`);
 
@@ -57,7 +58,18 @@ export function MapPage() {
   }, [selectedId]);
 
   useEffect(() => {
-    if (!selectedId || !panel.current) return;
+    if (!panel.current) return;
+    // URL 변경이 반영되어 목록이 다시 렌더링된 뒤에만 초점을 돌려준다.
+    const previousId = lastPlaceId.current;
+    lastPlaceId.current = selectedId;
+    if (!selectedId) {
+      if (!previousId) return;
+      panel.current.scrollTop = 0;
+      const rows = panel.current.querySelectorAll<HTMLButtonElement>("button[data-id]");
+      const target = Array.from(rows).find(row => row.dataset.id === previousId);
+      (target ?? rows[0])?.focus();
+      return;
+    }
     panel.current.scrollTop = 0;
     closeButton.current?.focus({ preventScroll: true });
     if (window.matchMedia("(max-width: 800px)").matches) {
@@ -84,16 +96,9 @@ export function MapPage() {
   function showDirectory(next: Directory) {
     setDirectory(next);
     clearPlace();
-    if (panel.current) panel.current.scrollTop = 0;
-    requestAnimationFrame(() => {
-      const rows = panel.current?.querySelectorAll<HTMLButtonElement>(next === "institutes" ? ".institute-list button" : ".region-list button");
-      const target = Array.from(rows ?? []).find((row) => row.dataset.id === lastRowId.current);
-      (target ?? rows?.[0])?.focus();
-    });
   }
 
   function toggle(id: string) {
-    if (id === "admin") setSelectingStates(false);
     setVisible((current) => {
       const next = new Set(current);
       if (next.has(id)) next.delete(id);
@@ -121,7 +126,7 @@ export function MapPage() {
         selectingStates={selectingStates}
         onToggleStateSelection={() => {
           if (!visible.has("admin")) setVisible((current) => new Set(current).add("admin"));
-          setSelectingStates(!selectingStates);
+          setStateSelectionEnabled(!selectingStates);
         }}
         quiz={quiz ? quizMapState(quiz, quizNames, answer) : undefined}
         onToggleQuiz={() => {
@@ -131,7 +136,6 @@ export function MapPage() {
         selectedId={quiz ? null : selectedId}
         callouts={quiz || !selectedId ? [] : partCallouts.get(selectedId) ?? []}
         onSelect={(id) => {
-          lastRowId.current = null;
           if (id) openPlace(id);
           else clearPlace();
         }}
@@ -169,14 +173,20 @@ export function MapPage() {
                     type="button"
                     data-id={institute.id}
                     onClick={() => {
-                      lastRowId.current = institute.id;
                       setVisible((current) => current.has("sejong") ? current : new Set(current).add("sejong"));
                       openPlace(institute.id);
                     }}
                   >
                     <i className="row-pin"><Icon name="pin" /></i>
                     <div>
-                      <strong>{institute.title}</strong>
+                      <strong>
+                        {institute.names.ko}{" "}
+                        {institute.notice && (
+                          <span className="recruitment-mark" role="img" aria-label={institute.notice.label} title={institute.notice.label}>
+                            {institute.notice.symbol}
+                          </span>
+                        )}
+                      </strong>
                       <span>{institute.place}</span>
                     </div>
                     <Icon name="arrow" />
@@ -189,10 +199,7 @@ export function MapPage() {
           <RegionDirectory
             title={directories[directory].title}
             rows={directories[directory].rows}
-            onOpen={(id) => {
-              lastRowId.current = id;
-              openPlace(id);
-            }}
+            onOpen={openPlace}
           />
         )}
       </aside>

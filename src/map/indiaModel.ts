@@ -297,9 +297,11 @@ export const details = new Map<string, DetailRecord>(
   ),
 );
 
+const recruitmentMark = { symbol: "★", label: "이번 공고에 포함된 학당" };
+
 export const instituteList = institutes.map((institute) => ({
-  id: institute.id,
-  title: institute.names.ko,
+  ...institute,
+  notice: "inRecruitmentNotice" in institute && institute.inRecruitmentNotice ? recruitmentMark : null,
   place: `${institute.city.ko} | ${stateName(institute.stateId)}`,
 }));
 

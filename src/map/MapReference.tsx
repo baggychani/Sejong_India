@@ -1,11 +1,10 @@
-import institutes from "../../data/content/institutes.json";
 import cities from "../../data/content/cities.json";
 import rivers from "../../data/content/rivers.json";
 import landforms from "../../data/content/landforms.json";
 import census from "../../data/content/mother-tongues.json";
 import neighbors from "../../data/content/neighbors.json";
 import states from "../../data/content/states.json" with { type: "json" };
-import { details } from "./indiaModel";
+import { details, instituteList } from "./indiaModel";
 import { DetailCard, seasonMarks } from "./details";
 import { ReligionReference } from "../pages/ReligionReference";
 
@@ -14,9 +13,12 @@ export function MapReference() {
   return <details className="map-reference" id="map-reference">
     <summary>지도 정보 전체 보기</summary>
     <section aria-labelledby="institute-reference-title">
-      <h2 id="institute-reference-title">세종학당 {institutes.length}곳</h2>
-      {institutes.map(institute => <details key={institute.id} id={`institute-${institute.id}`}>
-        <summary>{institute.names.ko} · {institute.city.ko}</summary>
+      <h2 id="institute-reference-title">세종학당 {instituteList.length}곳</h2>
+      {instituteList.map(institute => <details key={institute.id} id={`institute-${institute.id}`}>
+        <summary>
+          {institute.names.ko} · {institute.city.ko}
+          {institute.notice && ` · ${institute.notice.symbol} ${institute.notice.label}`}
+        </summary>
         <DetailCard detail={details.get(institute.id)!} />
         {institute.locationNote ? <p>{institute.locationNote}</p> : null}
         {institute.sources.length > 0 && <ul className="institute-sources">

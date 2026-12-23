@@ -2,6 +2,7 @@
   {
     "id": "delhi-kcci",
     "stateId": "IN-DL",
+    "inRecruitmentNotice": true,
     "allowances": { "housingManwon": 125, "hardshipManwon": 70 },
     "mapsQuery": "King Sejong Institute, Korean Cultural Centre India, New Delhi, India",
     "names": { "ko": "인도 한국문화원 세종학당", "en": "King Sejong Institute, Korean Cultural Centre India" },
@@ -119,7 +120,7 @@
     "precision": "campus",
     "locationNote": "재단 주소는 Mitcon International School 뒤 MIMA 2층이다. 점은 그 학교(OpenStreetMap의 MIS International School, 우편번호 411045)이고, 2층 강의실은 아니다. 운영기관 사이트가 2026년 10월 인디라 대학교와 새 센터 협약을 알렸으나, 재단 목록의 수업 주소는 아직 발레와디다.",
     "homepage": "https://justkiwa.in/",
-    "label": { "dx": -14, "dy": -14, "anchor": "end", "leader": true },
+    "label": { "dx": 12, "dy": -14, "anchor": "start", "leader": true },
     "sources": [
       { "title": "세종학당재단 학당 목록", "url": "https://www.ksif.or.kr/ste/ksf/hkd/ajaxLocalHakdangList_v2.do", "accessed": "2026-11-13" },
       { "title": "Indo Korean Center", "url": "https://justkiwa.in/", "accessed": "2026-11-13" }
@@ -128,6 +129,7 @@
   {
     "id": "bengaluru-cmr",
     "stateId": "IN-KA",
+    "inRecruitmentNotice": true,
     "allowances": { "housingManwon": 125, "hardshipManwon": 60 },
     "mapsQuery": "King Sejong Institute Bengaluru, CMR University, Banaswadi, Bengaluru, India",
     "names": { "ko": "벵갈루루 세종학당", "en": "King Sejong Institute Bengaluru" },
@@ -160,7 +162,7 @@
     "precision": "campus",
     "locationNote": "재단 목록의 주소칸은 델리 문화원으로 적혀 있어 수업 장소로 쓰지 않았다. 운영기관명과 OpenStreetMap의 Anugrah Narayan College가 가리키는 캠퍼스에 점을 찍었다.",
     "homepage": "https://patna.sejonghakdang.org",
-    "label": { "dx": -14, "dy": 14, "anchor": "end", "leader": true },
+    "label": { "dx": 12, "dy": 14, "anchor": "start", "leader": true },
     "sources": [
       { "title": "세종학당재단 학당 목록", "url": "https://www.ksif.or.kr/ste/ksf/hkd/ajaxLocalHakdangList_v2.do", "accessed": "2026-11-13" },
       { "title": "Outlook India, 파트나 A.N. College의 세종학당", "url": "https://www.outlookindia.com/culture-society/finding-a-slice-of-korea-in-patna", "accessed": "2026-11-13" }

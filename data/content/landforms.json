@@ -15,7 +15,7 @@
     "kind": "range",
     "at": [74.2, 15.2],
     "summary": "반도 서해안을 따라 남북으로 이어지는 산맥이다.",
-    "label": { "dx": -14, "dy": 0, "anchor": "end", "leader": false }
+    "label": { "dx": -14, "dy": -9, "anchor": "end", "leader": false }
   },
   {
     "id": "EASTERN GHATS",
@@ -51,7 +51,7 @@
     "kind": "range",
     "at": [74.2, 25.6],
     "summary": "라자스탄을 남서–북동으로 지나는 오래된 산맥이다.",
-    "label": { "dx": -10, "dy": -8, "anchor": "end", "leader": false }
+    "label": { "dx": -10, "dy": -3, "anchor": "end", "leader": false }
   },
   {
     "id": "Vindhya Range",
@@ -60,7 +60,7 @@
     "kind": "range",
     "at": [79.4, 24.2],
     "summary": "인도 중북부의 산맥이다.",
-    "label": { "dx": 0, "dy": -10, "anchor": "middle", "leader": false }
+    "label": { "dx": 0, "dy": 2, "anchor": "middle", "leader": false }
   },
   {
     "id": "Satpura Range",
@@ -69,6 +69,6 @@
     "kind": "range",
     "at": [77.4, 21.8],
     "summary": "빈디아산맥 남쪽, 나르마다강과 타피강 사이의 산맥이다.",
-    "label": { "dx": 0, "dy": 10, "anchor": "middle", "leader": false }
+    "label": { "dx": 0, "dy": 13, "anchor": "middle", "leader": false }
   }
 ]

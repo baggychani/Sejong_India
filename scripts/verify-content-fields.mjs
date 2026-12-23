@@ -99,8 +99,24 @@ export function verifyContentFields(outDir) {
       assert(!allNodes(description).some(child => /^h[1-6]$/.test(child.tagName)), `${state.id}: description must not have an added heading`);
     }
   }
-  for (const institute of institutes) {
+  const instituteList = nodes.find(node => attr(node, "class") === "institute-list");
+  assert(instituteList, "missing institute list in the initial map HTML");
+  const instituteRows = allNodes(instituteList).filter(node => node.tagName === "button");
+  assert.deepEqual(instituteRows.map(row => attr(row, "data-id")), institutes.map(institute => institute.id));
+  for (const [index, institute] of institutes.entries()) {
     const record = map(`institute-${institute.id}`);
+    const marks = allNodes(instituteRows[index]).filter(node => attr(node, "class") === "recruitment-mark");
+    assert.equal(marks.length, institute.inRecruitmentNotice ? 1 : 0, `${institute.id}: wrong recruitment mark in list`);
+    assert.equal(record.text.includes("★ 이번 공고에 포함된 학당"), Boolean(institute.inRecruitmentNotice), `${institute.id}: wrong recruitment mark in reference`);
+    if (institute.inRecruitmentNotice) {
+      const [mark] = marks;
+      assert.equal(mark.parentNode.tagName, "strong");
+      assert.equal(attr(mark, "role"), "img");
+      assert.equal(mark.childNodes[0].value, "★");
+      assert.equal(attr(mark, "aria-label"), "이번 공고에 포함된 학당");
+      assert.equal(attr(mark, "title"), attr(mark, "aria-label"));
+      record.expect(`${institute.names.ko} · ${institute.city.ko} · ★ ${attr(mark, "aria-label")}`);
+    }
     assert(stateIds.has(institute.stateId), `${institute.id}: unknown state link`);
     assert(geoContains(admin.find(feature => feature.properties.iso_3166_2 === institute.stateId), [institute.lon, institute.lat]), `${institute.id}: institute point lies outside its assigned state`);
     const stateName = admin.find(feature => feature.properties.iso_3166_2 === institute.stateId).properties.name_ko;
