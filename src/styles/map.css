@@ -91,9 +91,9 @@
 .institute-list .recruitment-mark { color: #ae7000; line-height: 1; font-weight: 400; }
 .institute-list strong + span { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
 .institute-list button > .icon { margin-left: auto; width: 16px; color: #77877c; }
-.back-to-list { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 6px 9px; border: 1px solid var(--line); border-radius: 7px; background: white; color: var(--accent); cursor: pointer; }
-.back-to-list .icon { width: 15px; }
-.detail-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.back-to-list { display: inline-flex; align-items: center; gap: 4px; margin: 0; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: white; color: var(--accent); font-size: 13px; line-height: 16px; cursor: pointer; }
+.back-to-list .icon { width: 13px; height: 13px; }
+.detail-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 22px; }
 .region-directory .list-heading { border-bottom-color: var(--line); }
 .region-directory .list-heading h1 { font-size: clamp(22px, 2vw, 28px); }
 .region-list { list-style: none; margin: 0; padding: 0; }
