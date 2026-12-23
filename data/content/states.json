@@ -1553,6 +1553,9 @@
   },
   {
     "id": "IN-PB",
+    "names": {
+      "pa": "ਪੰਜਾਬ"
+    },
     "capital": "찬디가르 / Chandigarh",
     "sources": [
       {

@@ -4,6 +4,7 @@ import { Icon } from "../site/Icon";
 import { usePageTitle } from "../site/title";
 import { siteTitle } from "../site/sections";
 import { days, festivals, indiaShape, months, type Festival } from "../site/festivals";
+import { compactDial, wideDial } from "../site/festivalDial";
 import { FestivalModel } from "./FestivalModel";
 import "../styles/festivals.css";
 
@@ -37,8 +38,8 @@ function Dial({ current }: { current: Festival }) {
     <path d={ticks} strokeOpacity=".7" />
     {festivals.map(item => {
       const [x, y] = polar(item.degrees, 229);
-      const [endX, endY] = polar(item.slot ?? item.degrees, 273);
-      const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, 273);
+      const [endX, endY] = polar(item.slot ?? item.degrees, compactDial.radius);
+      const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, wideDial.radius);
       return <g key={item.id} strokeWidth={item === current ? 2.5 : 1.5}>
         {item.slot !== null && <>
           <path className="dial-compact" d={`M${x} ${y}L${endX} ${endY}`} />
@@ -65,8 +66,8 @@ const overflow = festivals.filter(item => item.slot === null);
 
 function Wheel({ current, choose }: { current: Festival; choose: (item: Festival) => void }) {
   function option(item: Festival) {
-    const [x, y] = polar(item.slot ?? item.degrees, 42.65);
-    const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, 42.65);
+    const [x, y] = polar(item.slot ?? item.degrees, compactDial.radius * 100 / 640);
+    const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, wideDial.radius * 100 / 640);
     const label = item.ko + " · " + item.native + " · " + item.when;
     return <button className={item.slot === null ? "festival-extra" : "festival-stop"} type="button" key={item.id}
       style={item.slot === null ? undefined : {
@@ -182,7 +183,7 @@ function FestivalStory({ item }: { item: Festival }) {
       <div><dt>대표 지역</dt><dd><Location item={item} /></dd></div>
       {item.religions.length > 0 && <div><dt>종교·문화</dt><dd>
         {item.religions.map((religion, i) => <Fragment key={religion.id}>{i > 0 && " · "}
-          <Link to={"/bharat/religions/" + religion.id}>{religion.ko}</Link></Fragment>)}
+          {religion.href ? <Link to={religion.href}>{religion.ko}</Link> : religion.ko}</Fragment>)}
         {item.tradition && <span className="festival-tradition">{item.tradition}</span>}
       </dd></div>}
       <div><dt>공휴일</dt><dd><span>{item.holiday}</span>{item.note && <small>{item.note}</small>}</dd></div>

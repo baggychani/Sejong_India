@@ -29,7 +29,7 @@ const jsonContracts = {
     }),
     languageId: technical("언어 목록에 연결하는 키다. 해당 언어명과 원어의 lang은 축제별로 검사한다."),
     stateId: technical("대표 지역을 지도에 연결하는 키다. 행정구역의 현재 이름과 링크는 축제별로 검사한다."),
-    religionIds: [technical("종교 상세 페이지 연결 키다. 해당 종교명과 링크는 축제별로 검사한다.")],
+    religionIds: [technical("종교 상세 페이지 또는 인구조사의 종교 분류 키다. 축제마다 이름과 상세 페이지 유무에 따른 링크를 검사한다.")],
     place: publicValue(), placeNative: publicValue(),
     summary: publicValue(), scenes: [{ label: publicValue(), text: publicValue() }],
     tradition: publicValue(), holiday: publicValue(), note: publicValue(),
@@ -53,7 +53,7 @@ const jsonContracts = {
       name: publicValue(), source: publicValue(), credit: publicValue(), license: publicValue() },
     censusGroup: technical("종교 페이지를 인구조사 분류에 연결하는 키다. 전국 인원수·비율과 상위 지역은 레코드별 검사로 대조한다.") } },
   states: { targets: row => [["bharat/map", `state-${row.id}`]], schema: {
-    id: identity, names: { ...name, te: publicValue(), mr: publicValue(), or: publicValue(), gu: publicValue(), bn: publicValue(), mni: publicValue(), as: publicValue() }, capital: publicValue(), capitalNote: publicValue(), majorCities: [publicValue()], description,
+    id: identity, names: { ...name, te: publicValue(), mr: publicValue(), or: publicValue(), gu: publicValue(), bn: publicValue(), mni: publicValue(), as: publicValue(), pa: publicValue() }, capital: publicValue(), capitalNote: publicValue(), majorCities: [publicValue()], description,
     parts: [{ name: publicValue(), at: coordinates, label: layout }],
     sources: [{ title: publicValue(), url: publicValue(), accessed: publicValue() }],
     emblem: { file: technical("주정부 문장 PNG 파일명이다. 의미와 출처는 caption 및 source로 검사한다."), caption: publicValue(), source: publicValue(), credit: publicValue(), license: publicValue() },

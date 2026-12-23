@@ -15,6 +15,9 @@
   display: grid;
   align-items: center;
 }
+.festival-page[data-current=christmas] { --wash: 170 38 74; }
+.festival-page[data-current=nanak] { --wash: 14 99 185; }
+.festival-page[data-current=mahavir] { --wash: 157 65 125; }
 .festival-page[data-current=fitr] { --wash: 0 137 160; }
 .festival-page[data-current=independence] { --wash: 205 72 32; }
 .festival-page[data-current=gandhi] { --wash: 170 105 48; }
@@ -167,9 +170,10 @@
 .festival-date {
   display: flex; align-items: center; gap: 12px; margin: 0 0 14px; font-size: 15px; color: var(--gold);
 }
-.festival-date span { width: 4px; height: 4px; background: currentColor; transform: rotate(45deg); }
+.festival-date time { white-space: nowrap; }
+.festival-date span { flex: none; width: 4px; height: 4px; background: currentColor; transform: rotate(45deg); }
 .festival-story h1 { font-size: clamp(37px, 4vw, 60px); line-height: 1.2; margin: 0; font-weight: 500; letter-spacing: -.055em; }
-.festival-names { margin-top: 10px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.festival-names { margin-top: 10px; display: flex; align-items: center; gap: 3px 12px; flex-wrap: wrap; }
 .festival-names bdi { font-size: clamp(24px,2.4vw,33px); color: #ffe09e; line-height: 1.55; }
 .festival-names a { font-size: 13px; color: var(--soft); }
 .festival-names span { font-family: Georgia, var(--serif-fallback); font-size: 21px; font-style: italic; color: #fff3db; }
@@ -276,6 +280,9 @@
 @media (prefers-reduced-motion: reduce) {
   .festival-page *, .festival-page *::before { transition: none; }
 }
+@media (max-width: 1280px) {
+  .festival-names span::before { display: none; }
+}
 @media (max-width: 1020px) {
   .festival-stage { column-gap: 28px; padding-inline: 22px; grid-template-columns: minmax(0,1.25fr) minmax(320px,1fr); }
   .festival-facts dt { width: 74px; }
@@ -294,15 +301,17 @@
   .festival-facts { padding-block: 14px; gap: 9px; }
 }
 @media (max-width: 800px) {
-  .festival-stage { grid-template-columns: 1fr; width: min(100%, 555px); padding: 16px 20px 34px; grid-template-rows: auto auto; }
+  .festival-stage { grid-template-columns: 1fr; width: min(100%, 555px); padding: 23px 20px 34px; grid-template-rows: auto auto; }
   .festival-calendar { grid-area: 1/1; width: min(100%, 47svh); min-width: min(100%, 348px); }
+  /* The outermost buttons sit near the edge of the small dial. */
+  .festival-stop[aria-pressed=true]::after { top: -7px; width: 8px; height: 8px; left: calc(50% - 4px); }
   .festival-selection { grid-area: 2/1; padding-top: 14px; }
   .festival-scenes div { grid-template-columns: 5.8em 1fr; }
   .festival-scenes dt { padding-left: .95em; }
   .festival-engraving text { font-size: 18px; }
   .festival-date { font-size: 14px; gap: 10px; margin-bottom: 10px; }
   .festival-story h1 { font-size: 38px; }
-  .festival-names { margin-top: 6px; gap: 9px; }
+  .festival-names { margin-top: 6px; gap: 3px 9px; }
   .festival-names span { font-size: 19px; }
   .festival-storyline { margin: 14px 0 18px; line-height: 1.7; }
   .festival-facts { gap: 12px; padding-block: 18px; font-size: 14px; }
@@ -317,6 +326,9 @@
   .festival-facts dt { width: 66px; }
   .festival-locator { width: 73px; }
   .festival-facts div:first-child, .festival-facts div:nth-child(2) { padding-right: 77px; }
+}
+@media (max-width: 365px) {
+  .festival-date { font-size: 13px; gap: 7px; }
 }
 @media (max-width: 420px) {
   .india-section:has(.festival-page) .india-navigation {

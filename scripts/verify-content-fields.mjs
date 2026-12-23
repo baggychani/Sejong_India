@@ -5,7 +5,7 @@ import { parse, serializeOuter } from "parse5";
 import { readablePage } from "./readable-html.mjs";
 import { geoContains } from "d3-geo";
 import adminData from "../src/map/adminData.ts";
-import { arrangeDial } from "../src/site/festivalDial.ts";
+import { arrangeDial, compactDial, wideDial } from "../src/site/festivalDial.ts";
 
 const data = name => JSON.parse(readFileSync(`data/content/${name}.json`, "utf8"));
 const normalize = value => String(value).replace(/\s+/g, " ").trim();
@@ -217,6 +217,13 @@ export function verifyContentFields(outDir) {
   }
   assert.deepEqual(arrange([12, 150, 305]), [12, 150, 305]);
   assert.deepEqual(arrange([1, 2, 3, 4, 201]), [null, null, null, 15, 195]);
+  // A cluster spanning late summer through New Year must still fit both orbits.
+  const crowded = [14, 25, 62, 78, 88, 119, 145, 223, 234, 253, 271, 288, 307, 323, 354];
+  for (const { gap } of [compactDial, wideDial]) {
+    const slots = arrangeDial(crowded, crowded.map(a => Math.floor(a / 30) * 30 + 15), gap);
+    assert(slots.every((angle, i) => angle !== null &&
+      (slots[(i + 1) % slots.length] - angle + 360) % 360 >= gap), "lost or overlapping festival on the dial");
+  }
   const dense = arrange(Array.from({ length: 45 }, (_, i) => i * 8));
   assert.deepEqual(dense.filter(slot => slot !== null), Array.from({ length: 12 }, (_, i) => 15 + 30 * i));
   const byFestival = new Map(buttons.map(node => [attr(node, "data-festival"), node]));
@@ -231,6 +238,7 @@ export function verifyContentFields(outDir) {
   assert.deepEqual(stories.map(node => attr(node, "id")), ["festival-" + attr(current, "data-current")]);
   const staticRecords = allNodes(parse(festivalHtml, { scriptingEnabled: false }));
   const faiths = data("religion-pages");
+  const faithGroups = data("religions").groups;
   const assets = readdirSync(join(outDir, "assets"));
   for (const item of dates) {
     const id = "festival-" + item.id;
@@ -278,10 +286,19 @@ export function verifyContentFields(outDir) {
     record.expect("/bharat/map?place=" + item.stateId);
     if (item.note) record.expect(item.holiday + " " + item.note);
     for (const key of item.religionIds) {
-      const faith = faiths.find(entry => entry.id === key);
-      assert(faith, id + ": unknown religion " + key);
-      record.expect(faith.ko);
-      record.expect("/bharat/religions/" + key);
+      const faith = faiths.find(entry => entry.id === key || entry.censusGroup === key);
+      if (faith) {
+        record.expect(faith.ko);
+        record.expect("/bharat/religions/" + faith.id);
+      } else {
+        const group = faithGroups.find(entry => entry.id === key);
+        assert(group && !["other", "not-stated"].includes(key), id + ": unknown religion " + key);
+        record.expect(group.name);
+        const fact = parts.find(node => attr(node, "class") === "festival-facts");
+        assert(allNodes(fact).some(node => node.nodeName === "#text" && node.value === group.name
+          && node.parentNode.tagName === "dd"), id + ": missing unlinked religion name");
+        assert(!record.text.includes("/bharat/religions/" + key));
+      }
     }
     if (existsSync("src/assets/festivals/" + item.id + ".webp")) {
       assert(allNodes(button).some(node => node.tagName === "img" && attr(node, "src").includes("/assets/" + item.id + "-")));

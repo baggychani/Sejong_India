@@ -198,6 +198,55 @@
     ]
   },
   {
+    "id": "mahavir",
+    "ko": "마하비르 탄생일",
+    "native": "महावीर जयंती",
+    "en": "Mahavir Jayanti",
+    "languageId": "hindi",
+    "date": "2026-03-31",
+    "theme": "아힘사의 가르침",
+    "stateId": "IN-BR",
+    "place": "파트나",
+    "placeNative": "पटना",
+    "religionIds": [
+      "jainism"
+    ],
+    "summary": "자이나교에서 해탈의 길을 가르친 스승을 티르탕카라(तीर्थंकर)라고 한다. 이날은 그중 스물네 번째인 마하비르의 탄생을 기린다.",
+    "scenes": [
+      {
+        "label": "수레 행렬",
+        "text": "비하르주 파트나에서는 마하비르상을 수레에 모시고 거리를 행진한다. 이 행렬을 라트 야트라(रथ यात्रा)라고 한다."
+      },
+      {
+        "label": "사원에서",
+        "text": "신자들은 마하비르상을 씻기는 의식인 아비셰크(अभिषेक)를 치르고, 사원에서 명상하거나 이웃을 위한 기부에 참여한다."
+      },
+      {
+        "label": "손바닥의 뜻",
+        "text": "바퀴를 새긴 손바닥은 잠시 멈춰서 내 행동을 돌아보라는 표시다. 어떤 생명도 해치지 않는다는 가르침, 아힘사(अहिंसा)를 담았다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 파트나의 마하비르 탄생일",
+        "url": "https://utsav.gov.in/view-event/mahavir-jayanti"
+      },
+      {
+        "title": "인도 공영방송 · 마하비르의 삶과 가르침",
+        "url": "https://newsonair.gov.in/mahavir-jayanti-being-celebrated-across-country-today/"
+      },
+      {
+        "title": "자이나교 연구소 · 손바닥과 바퀴의 의미",
+        "url": "https://jainpedia.org/wp-content/uploads/2021/08/IOJ_Discover-Jainism-Book-110521.pdf#page=14"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
+        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf#page=4"
+      }
+    ]
+  },
+  {
     "id": "buddha",
     "ko": "붓다 푸르니마",
     "native": "बुद्ध पूर्णिमा",
@@ -571,6 +620,113 @@
       {
         "title": "인도 중앙정부 · 2026년 델리 공휴일표",
         "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nanak",
+    "ko": "구루 나나크 탄생일",
+    "native": "ਗੁਰੂ ਨਾਨਕ ਗੁਰਪੁਰਬ",
+    "en": "Guru Nanak Gurpurab",
+    "languageId": "punjabi",
+    "date": "2026-11-24",
+    "theme": "첫 구루를 기리는 날",
+    "stateId": "IN-PB",
+    "place": "암리차르",
+    "placeNative": "ਅੰਮ੍ਰਿਤਸਰ",
+    "religionIds": [
+      "sikhism"
+    ],
+    "summary": "시크교의 창시자이자 첫 스승인 구루 나나크의 탄생을 기린다. 펀자브주 암리차르에서는 황금사원 하르만디르 사히브(ਹਰਿਮੰਦਰ ਸਾਹਿਬ)에 신자들이 모인다.",
+    "scenes": [
+      {
+        "label": "경전 낭독",
+        "text": "아칸드 파트(ਅਖੰਡ ਪਾਠ)는 경전 전체를 약 48시간 동안 쉬지 않고 읽는 의식이다. 여러 사람이 돌아가며 소리 내어 읽는다."
+      },
+      {
+        "label": "거리 행렬",
+        "text": "나가르 키르탄(ਨਗਰ ਕੀਰਤਨ)에서는 경전을 모신 가마를 따라 거리를 걸으며 다 함께 찬가를 부른다."
+      },
+      {
+        "label": "공동 식사",
+        "text": "랑가르(ਲੰਗਰ)에서는 종교나 신분에 관계없이 나란히 앉아 밥을 먹는다. 자원봉사자들이 음식을 만들고 나눈다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 구루 나나크 탄생일과 경전 낭독",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/guru-nanak-jayant"
+      },
+      {
+        "title": "시크교 사원 관리위원회 · 기념일의 행렬과 랑가르",
+        "url": "https://sgpc.net/gurpurbs/"
+      },
+      {
+        "title": "펀자비 트리뷴 · 암리차르의 나가르 키르탄",
+        "url": "https://www.punjabitribuneonline.com/news/amritsar/guru-nanak-gurpurab-nagar-kirtan-organized-from-akal-takht-on-the-occasion-of-guru-nanak-devs-birth-anniversary/"
+      },
+      {
+        "title": "인도 관광부 · 황금사원과 공동 식당",
+        "url": "https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
+        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "christmas",
+    "ko": "크리스마스",
+    "native": "বড়দিন",
+    "en": "Christmas",
+    "languageId": "bengali",
+    "date": "2026-12-25",
+    "theme": "콜카타의 성탄절",
+    "stateId": "IN-WB",
+    "place": "콜카타",
+    "placeNative": "কলকাতা",
+    "religionIds": [
+      "christian"
+    ],
+    "tradition": "앵글로인디언 공동체",
+    "summary": "예수의 탄생을 기념하는 크리스마스를 벵골어로는 ‘큰 날’이라는 뜻의 보로딘(বড়দিন)이라고 한다. 콜카타에서는 골목과 빵집도 축제의 무대가 된다.",
+    "scenes": [
+      {
+        "label": "별빛 골목",
+        "text": "붉은 벽돌집이 늘어선 보 배럭스(বো ব্যারাক)에서는 발코니마다 별을 매달고 아기 예수가 누운 구유를 꾸민다."
+      },
+      {
+        "label": "인력거 산타",
+        "text": "이 동네 산타는 두 바퀴 인력거를 타고 등장한다. 사람이 인력거를 끌고 골목을 지나면 산타가 아이들에게 선물을 나눠 준다."
+      },
+      {
+        "label": "이브의 빵집",
+        "text": "크리스마스이브면 유대계 빵집 나훔 앤드 선즈 앞에 긴 줄이 생긴다. 말린 과일이 듬뿍 든 케이크를 사려는 사람들이다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인디언 익스프레스 · 콜카타의 크리스마스와 보로딘",
+        "url": "https://indianexpress.com/article/research/how-christmas-became-a-citywide-ritual-in-calcutta-10434959/"
+      },
+      {
+        "title": "인도 관광부 · 보 배럭스의 별 장식과 구유",
+        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/kolkata/bow-barracks.html"
+      },
+      {
+        "title": "타임스 오브 인디아 · 인력거를 타는 산타",
+        "url": "https://timesofindia.indiatimes.com/city/kolkata/for-them-christmas-is-bow-barracks-forever/articleshow/11237817.cms"
+      },
+      {
+        "title": "인디언 익스프레스 · 유대계 빵집의 크리스마스",
+        "url": "https://indianexpress.com/article/cities/kolkata/this-bakery-offers-a-taste-of-history-of-cakes-too/"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
+        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf#page=4"
       }
     ]
   }

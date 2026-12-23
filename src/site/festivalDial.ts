@@ -1,5 +1,8 @@
-// At the narrowest (290px) dial, 23° leaves ~49px between centres for
-// a 40px target, including its selection ring. Dates arrive in year order.
+// On the 640-unit dial, a 292-unit radius and 21° gap give 48.2px centre
+// spacing even at a 290px width. Both layouts keep a 40px touch target.
+export const compactDial = { radius: 292, gap: 21 };
+export const wideDial = { radius: 273, gap: 20 };
+
 // Aim for no more than half a month between an icon and its exact day tick.
 const maxShift = 16;
 const epsilon = 1e-8;

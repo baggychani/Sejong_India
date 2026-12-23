@@ -1,11 +1,11 @@
 import { geoConicEqualArea, geoPath, type GeoGeometryObjects } from "d3-geo";
 import entries from "../../data/content/festivals.json";
 import languages from "../../data/content/languages.json";
-import religions from "../../data/content/religion-pages.json";
+import { religionGroups, religionPageByGroup, religionPages } from "./religions";
 import states from "../../data/content/states.json" with { type: "json" };
 import country from "../../data/processed/india-country.json";
 import admin from "../map/adminData";
-import { arrangeDial } from "./festivalDial";
+import { arrangeDial, compactDial, wideDial } from "./festivalDial";
 
 const pictures = import.meta.glob<string>("../assets/festivals/*.webp", { eager: true, import: "default" });
 const geometry = country.features[0].geometry as GeoGeometryObjects;
@@ -28,10 +28,20 @@ export const months = Array.from({ length: 12 }, (_, i) => {
 const ordered = [...entries].sort((a, b) => a.date.localeCompare(b.date));
 const dates = ordered.map(item => angle(Date.parse(item.date) + day / 2));
 const centres = ordered.map(item => months[new Date(item.date).getUTCMonth()].middle);
-const slots = arrangeDial(dates, centres);
+// Compact screens use a slightly larger orbit to keep the 40px touch targets apart.
+const slots = arrangeDial(dates, centres, compactDial.gap);
 // With more space the same touch targets need fewer degrees. Keep the same
 // events on the ring at both sizes so keyboard order and focus stay stable.
-const wideSlots = slots.includes(null) ? slots : arrangeDial(dates, centres, 20);
+const wideSlots = slots.includes(null) ? slots : arrangeDial(dates, centres, wideDial.gap);
+
+// Some census groups, including Christians, have no dedicated article yet.
+function festivalReligion(id: string) {
+  const page = religionPages.find(entry => entry.id === id) ?? religionPageByGroup.get(id);
+  if (page) return { id, ko: page.ko, href: "/bharat/religions/" + page.id };
+  const group = religionGroups.get(id);
+  if (!group || id === "not-stated" || id === "other") throw new Error("Unknown festival religion: " + id);
+  return { id, ko: group.name, href: null };
+}
 
 export const festivals = ordered.map((item, index) => {
   const date = new Date(item.date);
@@ -47,7 +57,7 @@ export const festivals = ordered.map((item, index) => {
     ...item, when, weekday: "일월화수목금토"[date.getUTCDay()] + "요일",
     degrees: dates[index], slot: slots[index], wideSlot: wideSlots[index],
     language, regionNative,
-    religions: item.religionIds.map(id => religions.find(religion => religion.id === id)!),
+    religions: item.religionIds.map(festivalReligion),
     region: region.properties.name_ko, shape: draw(shape) ?? "", center: draw.centroid(shape),
     poster: pictures["../assets/festivals/" + item.id + ".webp"],
     spin: pictures["../assets/festivals/" + item.id + "-spin.webp"],
