@@ -173,11 +173,158 @@
   {
     "id": "IN-MZ",
     "capital": "아이자울 / Aizawl",
+    "description": [
+      {
+        "text": "미조람은 미얀마와 방글라데시에 국경을 맞댄 산악 지역이다. 주도 아이자울은 길쭉한 산등성이를 따라 발달했다. 2025년 9월에는 터널 45개를 지나는 철도가 아이자울 인근 사이랑역까지 이어졌다.",
+        "keywords": [
+          "아이자울",
+          "사이랑역"
+        ]
+      },
+      {
+        "text": "개통 엿새 뒤인 2025년 9월 19일, 사이랑역에서 처음 접수한 철도 소포는 안투리움 꽃이었다. 이 꽃은 델리 아난드 비하르역으로 향하는 라지다니 급행열차의 화물칸에 실렸다.",
+        "keywords": [
+          "안투리움",
+          "라지다니"
+        ]
+      },
+      {
+        "text": "미조람에서는 약 48년마다 대나무의 한 종류가 일제히 꽃을 피우고 열매를 맺는다. 이 열매를 먹고 불어난 쥐 떼가 농작물까지 먹어 치우면서 1959년 큰 기근이 들었다. 이 현상을 미조어로 마우탐(Mautam)이라 한다.",
+        "keywords": [
+          "마우탐"
+        ]
+      },
+      {
+        "text": "기근 구호 단체에서 출발한 미조민족전선(MNF)은 1966년 무장 봉기를 일으켰다. 1972년 아삼주에서 분리된 미조람은 연방직할지가 됐다. 1986년 인도 정부와 미조민족전선이 평화 협정을 맺고 이듬해 미조람은 주로 승격됐다.",
+        "keywords": [
+          "미조민족전선",
+          "평화 협정"
+        ]
+      },
+      {
+        "text": "미조어는 티베트버마어파에 속하며 미얀마와 방글라데시 일부 지역에서도 쓰인다. 오늘날 미조어를 로마자로 적는 전통은 1894년 기독교 선교사들이 미조어의 소리에 맞춰 표기법을 만든 데서 비롯됐다.",
+        "keywords": [
+          "미조어",
+          "로마자"
+        ]
+      },
+      {
+        "text": "2011년 인구조사에서 미조람 주민 10명 중 9명 가까이가 기독교를 믿는다고 답했다. 크리스마스이브에는 교회마다 예배를 드리고 거리에서 가스펠 공연이 열린다. 미조 전통 가락에 맞춰 다 함께 부르는 성탄 찬송이 자정까지 이어지기도 한다.",
+        "keywords": [
+          "크리스마스이브"
+        ]
+      },
+      {
+        "text": "봄 축제 찹차르 쿳(Chapchar Kut)은 화전 농사를 위해 베어 둔 나무와 대나무가 마르는 동안 일손을 쉬며 즐기던 잔치다. 대나무 춤 체라우(Cheraw)에서는 마주 앉은 사람들이 장대를 벌렸다가 맞부딪치면 무용수들이 그 사이로 발을 옮긴다.",
+        "keywords": [
+          "찹차르 쿳",
+          "체라우"
+        ]
+      },
+      {
+        "text": "미조어로 천을 푸안(Puan)이라고 한다. 여성들이 축제나 혼례 때 허리에 둘러 입는 푸안체이(Puanchei)는 보통 두 폭을 따로 짠 다음 이어 붙인다. 여러 전통 직물에서 가져온 무늬를 한 벌에 담는다.",
+        "keywords": [
+          "푸안체이"
+        ]
+      },
+      {
+        "text": "미조람의 지역 방송에서는 한국 드라마를 미조어로 더빙해 내보냈다. 아이자울에서는 《풀하우스》가 인기를 끌었다. 2026년 1월 아이자울 북부 공립대학은 한국어 교육기관과 3개월 과정의 한국어 초급반을 열기로 협약을 맺었다.",
+        "keywords": [
+          "풀하우스",
+          "한국어 초급반"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "미조람 경제통계국 · 주도와 미얀마·방글라데시 국경",
+        "url": "https://des.mizoram.gov.in/uploads/attachments/c17bbd8f0cb516b82ae2583ec5701da0/pages-223-2020.pdf#page=11",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 도시개발빈곤완화부 · 아이자울의 산등성이와 시가지 지형",
+        "url": "https://udpa.mizoram.gov.in/uploads/attachments/2024/02/0a43bd9d68d38b1a88d4cd6c29579ed6/posts-196-final-draft-master-plan-r6-v2-04-01-24.pdf#page=43",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 철도부 · 바이러비와 사이랑을 잇는 철도의 터널과 운행 구간",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203707&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 철도부 · 개통 1주년 기록과 사이랑역에서 델리로 보낸 첫 철도 소포",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309650&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 재난관리국 · 대나무 개화 주기와 기근 기록",
+        "url": "https://dmr.mizoram.gov.in/uploads/attachments/2024/07/f8874cd6bafdbe4c6be29ce7ebb57961/pages-110-mizoram-state-dmp-2023.pdf#page=54",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 주정부 · 마우탐 기근과 미조민족전선, 1986년 평화 협정",
+        "url": "https://gad.mizoram.gov.in/uploads/attachments/2023/08/ce7cd4c568d793cef3e4410ec21ae79e/pages-269-report-of-remna-ni-2023.pdf#page=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 주정부 의전국 · 아삼주에서 분리된 경위와 주 승격",
+        "url": "https://protocol.mizoram.gov.in/page/profile-of-mizoram",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 선거관리국 · 1972년 연방직할지 출범과 1987년 주 성립",
+        "url": "https://ceo.mizoram.gov.in/storage/Statistical-Report/Mizoram%20Votes%202023%20%20FINAL.pdf#page=37",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 중앙중등교육위원회 · 미조어의 계통과 분포, 문자",
+        "url": "https://www.cbse.gov.in/cbsenew/curriculum/Languages/Mizo_Sec_2020-21.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 학교교육부 · 1894년 로마자 표기 도입과 학교 교육",
+        "url": "https://schooleducation.mizoram.gov.in/page/profile",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 감사원 · 미조람의 대나무 개화와 쥐 개체 수의 변화",
+        "url": "https://saiindia.gov.in/webroot/uploads/download_audit_report/2023/Report-of-the-Comptroller-and-Auditor-General-of-India-on-Social%2C-Economic%2C-Revenue-Sectors-and-Local-Government-for-the-year-ended-31-March-2023%2C-Government-of-Mizoram--068ac2e9f20dca4.58869311.pdf#page=67",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 관광청 · 성탄절의 음악과 찹차르 쿳 축제",
+        "url": "https://tourism.mizoram.gov.in/page/fairs-festivals",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인디라 간디 국립예술센터 · 체라우 춤의 장대와 발동작",
+        "url": "https://ignca.gov.in/divisionss/janapada-sampada/northeastern-regional-centre/miscellaneous-arts-and-crafts-in-mizoram/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "미조람 문화예술국 · 푸안체이의 직조법과 쓰임새",
+        "url": "https://mizoculture.mizoram.gov.in/page/mizo-puanchei-gi-583",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "더프린트 · 아이자울에서 한국 드라마를 접한 세대와 현지 대중음악",
+        "url": "https://theprint.in/feature/mizoram-giving-its-own-twist-to-the-k-pop-culture-an-all-girls-group-is-born/1328445/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "콜카타대학교 학술지 · 미조람 지역 방송과 미조어로 더빙한 한국 드라마",
+        "url": "https://www.caluniv.ac.in/global-mdia-journal/ARTICLEE/Article3.pdf#page=10",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "아이자울 북부 공립대학 · 2026년 1월 한국어 강좌 개설 협약과 초급반 계획",
+        "url": "https://ganc.edu.in/government-aizawl-north-college-signs-mou-with-mgh-korea-to-launch-on-campus-korean-language-course/",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -190,12 +337,166 @@
   },
   {
     "id": "IN-TR",
+    "names": {
+      "bn": "ত্রিপুরা"
+    },
     "capital": "아가르탈라 / Agartala",
+    "description": [
+      {
+        "text": "트리푸라는 북쪽과 서쪽, 남쪽이 방글라데시에 둘러싸여 있다. 인도 안에서는 아삼주와 미조람주에 접한다. 마니키아 왕조가 다스리던 이 지역은 1949년 인도에 편입됐고, 1972년 1월 21일 주로 승격됐다.",
+        "keywords": [
+          "방글라데시",
+          "마니키아 왕조"
+        ]
+      },
+      {
+        "text": "1947년 영국령 인도가 분할된 뒤 오늘날 방글라데시에 해당하는 동파키스탄에서 벵골어를 쓰는 피란민들이 국경을 넘어 트리푸라에 정착했다. 2011년 인구조사에서는 주민 10명 중 6명가량이 벵골어를 모어로 답했다.",
+        "keywords": [
+          "동파키스탄",
+          "벵골어"
+        ]
+      },
+      {
+        "text": "코크보로크어는 트리푸리족이 쓰는 언어다. 코크(Kok)는 ‘말’, 보로크(Borok)는 ‘사람’을 뜻한다. 1979년 주 공용어로 지정됐으며, 초등학교부터 고등학교까지 이 언어를 정규 과목으로 가르치는 학교가 있다.",
+        "keywords": [
+          "코크보로크어"
+        ]
+      },
+      {
+        "text": "주도 아가르탈라의 우자얀타 궁전은 1901년에 지어졌다. 왕실이 떠난 뒤 주의회 의사당을 거쳐 지금은 주립박물관이 됐다. 인도 북동부 사람들의 생활용품과 공예품, 옛 화폐 등을 전시한다.",
+        "keywords": [
+          "우자얀타 궁전",
+          "주립박물관"
+        ]
+      },
+      {
+        "text": "왕실의 여름 별궁 니르마할(Neermahal)은 이름 그대로 ‘물 위의 궁전’이다. 1930년대 루드라사가르호 한가운데 지었다. 궁전 안의 계단 두 곳이 선착장으로 이어지고, 호수에서는 해마다 배 경주가 열린다.",
+        "keywords": [
+          "니르마할",
+          "루드라사가르호"
+        ]
+      },
+      {
+        "text": "시인 라빈드라나트 타고르는 트리푸라의 고빈다 마니키아왕을 주인공으로 소설 《라자르시》를 썼다. 이 소설을 각색한 희곡 《비사르잔》에서는 동물을 제물로 바치는 관습을 금지한 왕과 이에 반대하는 사제가 맞선다.",
+        "keywords": [
+          "타고르",
+          "비사르잔"
+        ]
+      },
+      {
+        "text": "우나코티의 바위 절벽에는 시바의 거대한 얼굴과 코끼리 머리를 한 가네샤가 새겨져 있다. 전설에 따르면 시바와 함께 길을 떠난 신들이 이곳에서 하룻밤을 보낸 뒤 약속한 시간에 일어나지 못해 돌로 변했다고 한다.",
+        "keywords": [
+          "우나코티"
+        ]
+      },
+      {
+        "text": "레앙족의 춤 호자기리(Hojagiri)에서는 여성 무용수들이 질항아리 위에 올라 머리에는 병을 이고 손에는 등잔을 든다. 대나무 피리와 타악기 소리에 맞춰 주로 하체를 움직이며 균형을 잡는다.",
+        "keywords": [
+          "호자기리"
+        ]
+      },
+      {
+        "text": "트리푸라의 특산물 퀸 파인애플은 한 통이 평균 600~800g으로 작은 편이다. 익으면 껍질과 과육이 황금빛을 띠고 향이 짙어진다. ‘트리푸라 퀸 파인애플’이라는 이름으로 인도의 지리적 표시 보호를 받는다.",
+        "keywords": [
+          "퀸 파인애플"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "트리푸라 주정부 · 국경과 1949년 인도 편입, 1972년 주 성립",
+        "url": "https://tripura.gov.in/sites/default/files/Tripura%20Marching%20Ahead%20%281972-2012%29%20English.pdf#page=8",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "트리푸라 고등법원 · 왕국의 역사와 인도 편입",
+        "url": "https://thc.tripura.gov.in/history.html",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 측량국 · 트리푸라의 벵골어 지명과 행정 지도",
+        "url": "https://surveyofindia.gov.in/UserFiles/files/Tripura_Bangla_1ST%20EDTN_2025.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "트리푸라 주정부 경제보고서 · 1947년 인도 분할과 동파키스탄 피란민의 이주",
+        "url": "https://tripura.gov.in/sites/default/files/ECONOMIC_REVIEW_2014-15%28WORD%29_FILE.pdf#page=4",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 트리푸라의 벵골어 사용 피란민 정착 기록",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/31492/download/34673/47552_1971_POR.pdf#page=73",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "트리푸라 부족지역 자치의회 · 코크보로크어 소개와 공용어 지정",
+        "url": "https://tripura.gov.in/sites/default/files/Learn%20Kokborok%20Language%20Tripura%20Tribal%20Area%20Autonomous%20District%20Council.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "케랄람 주정부 · 코크보로크어의 명칭과 어원",
+        "url": "https://www.gad.kerala.gov.in/wp-content/uploads/2024/11/Current-Affairs-Magazine-January-2025.pdf#page=33",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "트리푸라 코크보로크어·소수언어국 · 학교급별 코크보로크어 수업",
+        "url": "https://kokborokoml.tripura.gov.in/sites/default/files/2024-12/Kokborok.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "트리푸라 관광청 · 우자얀타 궁전의 건축과 주립박물관 전시",
+        "url": "https://tripuratourism.gov.in/images/documents/1731059654.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 영화진흥 플랫폼 인디아 시네 허브 · 니르마할의 건립과 왕실 별궁",
+        "url": "https://indiacinehub.gov.in/location/neermahal",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 니르마할의 계단과 루드라사가르호 배 경주",
+        "url": "https://www.incredibleindia.gov.in/en/tripura/agartala/neermahal",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국립필사본사업단 수록 트리푸라 역사서 · 타고르의 소설과 고빈다 마니키아왕",
+        "url": "https://namami.gov.in/sites/default/files/book_pdf/History-of-Tripura_0.pdf#page=174",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국립필사본사업단 수록 트리푸라 역사서 · 소설 라자르시의 희곡 각색",
+        "url": "https://namami.gov.in/sites/default/files/book_pdf/History-of-Tripura_0.pdf#page=175",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "유네스코 세계유산 잠정목록 · 우나코티의 시바상과 가네샤상",
+        "url": "https://whc.unesco.org/en/tentativelists/6628/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 우나코티의 바위 조각과 시바 전설",
+        "url": "https://www.incredibleindia.gov.in/en/tripura/unakoti/rock-cut-heritage",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공보국 · 레앙족의 호자기리 춤과 반주 악기",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1480970&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 산업무역진흥국 · 트리푸라 퀸 파인애플의 무게와 특징",
+        "url": "https://www.dpiit.gov.in/static/uploads/2025/07/401e520a4d92c8ddb55269ae7d837501.pdf#page=8",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 특허디자인상표청 · 트리푸라 퀸 파인애플 지리적 표시 등록부",
+        "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/436",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -1206,12 +1507,168 @@
   },
   {
     "id": "IN-LD",
+    "names": {
+      "ml": "ലക്ഷദ്വീപ്"
+    },
     "capital": "카바라티 / Kavaratti",
+    "description": [
+      {
+        "text": "말라얄람어와 산스크리트어로 락샤드위프는 ‘십만 개의 섬’이라는 뜻이다. 인도 서남쪽 아라비아해에 있는 36개 섬 중 10곳에 사람이 산다.",
+        "keywords": [
+          "십만 개의 섬",
+          "아라비아해"
+        ]
+      },
+      {
+        "text": "고리 모양의 산호초인 환초가 얕은 바다를 둘러싸면 안쪽에 석호가 생긴다. 락샤드위프에는 이런 환초가 12개 있다. 여러 섬에서 서쪽 산호초와 동쪽 육지 사이에 석호가 펼쳐진다.",
+        "keywords": [
+          "환초",
+          "석호"
+        ]
+      },
+      {
+        "text": "인도 본토에서 섬으로 건너가는 관문은 케랄람주의 항구 도시 코치다. 여객선 외에 아가티섬으로 가는 항공편도 있다. 바다가 잔잔한 계절에는 아가티섬에서 배를 타고 행정 중심지 카바라티로 건너갈 수 있다.",
+        "keywords": [
+          "코치",
+          "아가티섬"
+        ]
+      },
+      {
+        "text": "카바라티의 우즈라 모스크는 17세기에 지어진 이슬람 예배당이다. 비가 많은 해안 기후에 맞춰 기와지붕을 가파르게 기울인 모습이 케랄람 해안의 사원과 닮았다. 건물 안에는 정교한 조각으로 꾸민 기둥과 천장이 있다.",
+        "keywords": [
+          "우즈라 모스크"
+        ]
+      },
+      {
+        "text": "대부분의 섬에서는 말라얄람어를 쓰지만, 남쪽 끝 미니코이섬에서는 몰디브의 언어인 디베히어의 한 방언을 쓴다. 인도에서는 이 방언을 ‘Mahl’, 몰디브에서는 ‘Maliku’라고 부른다.",
+        "keywords": [
+          "미니코이섬",
+          "디베히어"
+        ]
+      },
+      {
+        "text": "미니코이섬에서는 마을을 아바(Avah)라고 한다. 마을마다 대표가 있고 공동 소유의 어선과 코코넛 나무에서 수입을 얻는다. 축제 때는 라바(Lava) 춤을 추고 색색으로 꾸민 경주용 배 자하도니(Jahadhoni)를 볼 수 있다.",
+        "keywords": [
+          "아바",
+          "자하도니"
+        ]
+      },
+      {
+        "text": "어부들은 석호와 산호초 주변에서 잡은 작은 물고기를 산 채로 뿌려 다랑어 떼를 배 가까이 유인한다. 긴 낚싯대로 가다랑어를 한 마리씩 낚아 올린다. 가다랑어 살을 익힌 뒤 훈연과 건조를 거듭해 만든 저장식품이 마스민(Masmin)이다.",
+        "keywords": [
+          "가다랑어",
+          "마스민"
+        ]
+      },
+      {
+        "text": "코코넛의 두꺼운 겉껍질에서 얻는 섬유를 코이어(Coir)라고 한다. 북부 체틀라트섬에서는 이 섬유를 꼬아 실을 만드는 일이 오랫동안 주민들의 생업이었다. 야자 잎을 엮거나 자리를 짜는 일도 한다.",
+        "keywords": [
+          "코이어",
+          "체틀라트섬"
+        ]
+      },
+      {
+        "text": "카바라티에는 2005년 바닷물의 온도 차를 이용하는 해수 담수화 시설이 들어섰다. 기압을 낮춘 장치 안에서 따뜻한 표층수를 증발시킨 뒤 차가운 심층수로 수증기를 식혀 민물을 얻는다.",
+        "keywords": [
+          "해수 담수화"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
         "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "락샤드위프 행정부 · 이름의 뜻과 섬의 수",
+        "url": "https://lakshadweep.gov.in/about-lakshadweep/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 행정부 · 환초와 섬별 사용 언어",
+        "url": "https://lakshadweep.gov.in/islands/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 중앙지하수위원회 · 락샤드위프의 산호초와 석호 지형",
+        "url": "https://www.cgwb.gov.in/cgwbpnm/public/uploads/documents/1748245077470836166file.pdf#page=29",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 행정부 · 코치와 아가티, 카바라티를 잇는 교통",
+        "url": "https://lakshadweep.gov.in/how-to-reach/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 행정부 · 카바라티와 직할지의 말라얄람어 표기",
+        "url": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2022/11/2022112878.pdf#page=6",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 행정부 · 카바라티와 17세기 우즈라 모스크",
+        "url": "https://lakshadweep.gov.in/islands/kavaratti/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 우즈라 모스크의 경사진 지붕과 실내 조각",
+        "url": "https://www.incredibleindia.gov.in/en/lakshadweep/kavaratti/ujra-mosque",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "랭귀지 사이언스 프레스 · 디베히어의 분포와 미니코이 방언",
+        "url": "https://langsci-press.org/catalog/view/261/2759/1922-1#page=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "몰디브 국립대학교 학술지 · 표준 디베히어와 말리쿠 방언의 어휘 비교",
+        "url": "https://mnjr.mnu.edu.mv/journal/article/view/196",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 행정부 · 미니코이섬 마을의 조직과 공동 자산",
+        "url": "https://lakshadweep.gov.in/islands/minicoy/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 관광 안내 · 미니코이섬의 춤과 경주용 배",
+        "url": "https://lakshadweep.gov.in/tourist-place/minicoy/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 환경산림기후변화부 · 석호의 미끼용 어류와 다랑어 어업",
+        "url": "https://moef.gov.in/uploads/2017/08/Lakshadweep.pdf#page=219",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 수산국 · 가다랑어 외줄낚시와 가공",
+        "url": "https://lakshadweep.gov.in/departments/fisheries-2/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 국립식품기술연구소 · 가다랑어를 익히고 훈연해 만드는 마스민",
+        "url": "https://niftem-t.ac.in/olapp/pmfme/upload/mt_presentation_fish.pdf#page=74",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 중앙플랜테이션작물연구소 · 코코넛 섬유를 꼬아 실을 만드는 전통",
+        "url": "https://cpcri.gov.in/filemgr/webfs/publication/Coconut_Enterprises_in_Lakshadweep.pdf#page=178",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "락샤드위프 행정부 · 체틀라트섬의 섬유 산업과 수공예",
+        "url": "https://lakshadweep.gov.in/islands/chetlat/",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 과학기술부 · 2005년 카바라티 해수 담수화 시설 가동",
+        "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=9439",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 지구과학부 · 저온 열 방식 해수 담수화의 원리",
+        "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=113572",
+        "accessed": "2026-12-24"
       }
     ],
     "emblem": {
@@ -1224,7 +1681,66 @@
   },
   {
     "id": "IN-AN",
+    "names": {
+      "bn": "আন্দামান ও নিকোবর দ্বীপপুঞ্জ"
+    },
     "capital": "스리 비자야 푸람 / Sri Vijaya Puram",
+    "description": [
+      {
+        "text": "벵골만과 안다만해 사이로 섬들이 남북으로 길게 이어진다. 너비 약 150km의 10도 해협(Ten Degree Channel)을 경계로 북쪽은 안다만 제도, 남쪽은 니코바르 제도다.",
+        "keywords": [
+          "10도 해협"
+        ]
+      },
+      {
+        "text": "영국 식민지 시기 포트블레어는 인도 독립운동가들이 유배되던 곳이다. 2024년 인도 정부는 이 도시의 이름을 스리 비자야 푸람으로 바꿨다. 새 이름에는 독립운동의 승리를 기린다는 뜻을 담았다.",
+        "keywords": [
+          "포트블레어",
+          "스리 비자야 푸람"
+        ]
+      },
+      {
+        "text": "1906년에 완공된 셀룰러 감옥(Cellular Jail)은 중앙 감시탑에서 일곱 동이 바퀴살처럼 뻗어 나가는 구조였다. 수감자들이 서로 말을 주고받을 수 없도록 한 명씩 독방에 가뒀다. 감옥의 이름도 이 독방(cell)에서 왔다.",
+        "keywords": [
+          "셀룰러 감옥"
+        ]
+      },
+      {
+        "text": "인도 분할 이후 동벵골을 떠난 피란민 가족들이 1949년부터 안다만 제도에 정착했다. 2011년 인구조사에서 두 제도를 통틀어 모어로 가장 많이 꼽힌 언어는 벵골어였다. 타밀어와 텔루구어가 그 뒤를 이었다.",
+        "keywords": [
+          "동벵골",
+          "벵골어"
+        ]
+      },
+      {
+        "text": "센티널족이 사는 북센티널섬과 그 주변 바다는 원주민 보호구역이다. 인도 정부는 외부 사회와 거리를 두고 살아가는 이들의 생활 방식을 존중해 섬 주민과 접촉하려는 탐사를 중단했다.",
+        "keywords": [
+          "북센티널섬",
+          "원주민 보호구역"
+        ]
+      },
+      {
+        "text": "니코바르족 마을에서는 여러 세대가 모인 확대가족 투헷(Tuhet)이 생활의 기본 단위다. 가족들은 밭을 함께 일구고 코코넛을 기른다. 전통 가옥은 나무 기둥 위에 둥근 마루를 놓고 돔 모양의 지붕을 얹는다.",
+        "keywords": [
+          "투헷",
+          "전통 가옥"
+        ]
+      },
+      {
+        "text": "안다만해의 배런섬은 활화산의 꼭대기가 수면 위로 드러난 섬이다. 큰 분화로 지름 약 2km의 움푹 팬 지형인 칼데라가 생겼고, 그 안에 다시 화산이 솟았다. 용암이 칼데라 서쪽의 열린 틈으로 흘러 바다까지 닿은 적도 있다.",
+        "keywords": [
+          "배런섬",
+          "칼데라"
+        ]
+      },
+      {
+        "text": "그레이트니코바르섬 남동부의 갈라테아 국립공원 해안에는 장수거북이 알을 낳으러 온다. 섬 남단의 인디라곶은 인도 최남단이다. 2004년 12월 26일 인도양 지진과 쓰나미로 이 일대 지반이 내려앉아 등대 아래쪽이 바닷물에 잠겼다.",
+        "keywords": [
+          "장수거북",
+          "인디라곶"
+        ]
+      }
+    ],
     "sources": [
       {
         "title": "인도 주·연방직할지의 행정·입법 주도 목록",
@@ -1235,6 +1751,86 @@
         "title": "안다만 니코바르 행정부: 주도 명칭",
         "url": "https://andamannicobar.gov.in/about",
         "accessed": "2026-11-15"
+      },
+      {
+        "title": "안다만 니코바르 재난관리국 · 두 제도를 가르는 해협과 인도 최남단",
+        "url": "https://ddm.andamannicobar.gov.in/docs/UT%20Profile.pdf#page=1",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 내무부 · 2024년 포트블레어 개칭 발표",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2054647&lang=2&reg=3",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 공보국 벵골어판 · 안다만 니코바르 제도와 행정 중심지 명칭",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2054941&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 관광부 · 포트블레어의 유배지 역사와 셀룰러 감옥 구조",
+        "url": "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands/sri-vijaya-puram/explore-the-fascinating-colonial-heritage-of-andamans",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "안다만 니코바르 관광국 · 셀룰러 감옥의 독방과 독립운동가 수감 기록",
+        "url": "https://tourism.andamannicobar.gov.in/userpages/admin/docuploads/1762838283_Museums.pdf#page=2",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 내무부 1954~1955년 연례보고서 · 동벵골 피란민의 안다만 정착",
+        "url": "https://mha.gov.in/files/annual_reports_documents/REPORT_1954_55_12022021.pdf#page=27",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 인구조사국 · 안다만 니코바르 제도의 2011년 모어 분포",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/10192/study-description",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 내무부 · 센티널족의 생활 방식과 북센티널섬 보호구역",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1562728&lang=2&reg=48",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "안다만 니코바르 보건국 · 북센티널섬 접촉 중단 방침",
+        "url": "https://dhs.andamannicobar.gov.in/TribalHealth.aspx",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 환경산림기후변화부 · 니코바르족의 확대가족과 마을 조직",
+        "url": "https://moef.gov.in/uploads/2017/08/Andaman-and-Nicobar.pdf#page=27",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 농업연구위원회 · 니코바르족의 공동 경작과 투헷 농원",
+        "url": "https://icar.gov.in/en/node/5289",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "안다만 니코바르 행정부 관광 소식지 · 기둥 위에 지은 니코바르 가옥",
+        "url": "https://andamannicobar.gov.in/admin-pannel/newsletterupload/67-67-Tourism%20Newsletter_compressed.pdf#page=11",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "스미스소니언 세계화산프로그램 · 배런섬 칼데라와 용암의 흐름",
+        "url": "https://volcano.si.edu/volcano.cfm?vn=260010&vtab=GeneralInfo",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "안다만 니코바르 관광국 · 그레이트니코바르섬 갈라테아 국립공원의 장수거북 산란지",
+        "url": "https://tourism.andamannicobar.gov.in/nature_details.php?data=6XDn2FJogP7UOX5c3tbh1yNUQWdjqdNZ2_EDacZkrL1SpmsoR-2RAd-f",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "안다만 니코바르 재난관리국 · 2004년 지진과 쓰나미의 영향",
+        "url": "https://ddm.andamannicobar.gov.in/earthquake",
+        "accessed": "2026-12-24"
+      },
+      {
+        "title": "인도 등대항로표지국 · 인디라곶 등대의 위치와 침수 기록",
+        "url": "https://dgll.gov.in/DGLL-light-house-location/about-portblair/indira-point-lighthouse",
+        "accessed": "2026-12-24"
       }
     ],
     "capitalNote": "옛 이름은 포트블레어(Port Blair)다.",
