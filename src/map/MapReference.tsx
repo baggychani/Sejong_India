@@ -7,11 +7,16 @@ import states from "../../data/content/states.json" with { type: "json" };
 import { details, instituteList } from "./indiaModel";
 import { DetailCard, seasonMarks } from "./details";
 import { ReligionReference } from "../pages/ReligionReference";
+import { quizGuide } from "./quiz";
 
 /** Always in the HTML, including when the map's selected panel changes. */
 export function MapReference() {
   return <details className="map-reference" id="map-reference">
     <summary>지도 정보 전체 보기</summary>
+    <section>
+      <h2>지도 퀴즈</h2>
+      {quizGuide.map(line => <p key={line}>{line}</p>)}
+    </section>
     <section aria-labelledby="institute-reference-title">
       <h2 id="institute-reference-title">세종학당 {instituteList.length}곳</h2>
       {instituteList.map(institute => <details key={institute.id} id={`institute-${institute.id}`}>

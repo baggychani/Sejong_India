@@ -6,8 +6,8 @@ import { Icon } from "../site/Icon";
 import { MapView } from "../map/MapView";
 import { DetailCard } from "../map/details";
 import { MapReference } from "../map/MapReference";
-import { QuizPanel, quizMapState, type QuizRun } from "../map/QuizPanel";
-import { makeQuiz } from "../map/quiz";
+import { QuizPanel, quizMapState } from "../map/QuizPanel";
+import { answerQuestion, makeQuiz, missedQuestions, nextQuestion, startQuiz, type QuizRun } from "../map/quiz";
 import {
   adminShapes,
   cityPoints,
@@ -28,7 +28,7 @@ import {
 } from "../map/indiaModel";
 
 const quizNames = new Map(quizRegions.map(region => [region.id, region.name]));
-const newQuiz = (): QuizRun => ({ questions: makeQuiz(quizRegions), picks: [], index: 0 });
+const newQuiz = () => startQuiz(makeQuiz(quizRegions));
 type Directory = "institutes" | "states" | "territories";
 const directories = {
   states: { title: "주", rows: stateRows },
@@ -37,6 +37,7 @@ const directories = {
 
 export function MapPage() {
   const [quiz, setQuiz] = useState<QuizRun | null>(null);
+  const quizButton = useRef<HTMLButtonElement>(null);
   const [visible, setVisible] = useState(
     () => new Set(mapConfig.layers.filter((layer) => layer.visible).map((layer) => layer.id)),
   );
@@ -108,12 +109,22 @@ export function MapPage() {
   }
 
   const selected = selectedId ? details.get(selectedId) : undefined;
-  // 한 문제에 답은 한 번만 받는다.
-  const answer = (id: string) => setQuiz(run => run && !run.picks[run.index] ? { ...run, picks: [...run.picks, id] } : run);
+  const answer = (id: string) => setQuiz(run => run && answerQuestion(run, id));
+  function closeQuiz() {
+    setQuiz(null);
+    requestAnimationFrame(() => quizButton.current?.focus({ preventScroll: true }));
+  }
 
   return (
     <>
-    <div className={quiz ? "map-page is-quiz" : "map-page"}>
+    <div className={quiz ? "map-page is-quiz" : "map-page"} onKeyDown={event => {
+      if (!quiz || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
+      if (event.key === "Escape") closeQuiz();
+      const question = quiz.questions[quiz.index];
+      if (question?.kind === "name" && /^[1-4]$/.test(event.key)) {
+        answer(question.choices[Number(event.key) - 1]);
+      }
+    }}>
       <MapView
         fit={fitGeometry}
         country={countryGeometryOnly}
@@ -129,9 +140,10 @@ export function MapPage() {
           setStateSelectionEnabled(!selectingStates);
         }}
         quiz={quiz ? quizMapState(quiz, quizNames, answer) : undefined}
-        onToggleQuiz={() => {
-          if (!quiz) clearPlace();
-          setQuiz(quiz ? null : newQuiz());
+        quizButton={quizButton}
+        onStartQuiz={() => {
+          if (selectedId) clearPlace();
+          setQuiz(newQuiz());
         }}
         selectedId={quiz ? null : selectedId}
         callouts={quiz || !selectedId ? [] : partCallouts.get(selectedId) ?? []}
@@ -147,12 +159,13 @@ export function MapPage() {
         }))}
         onToggleLayer={toggle}
       />
-      <aside ref={panel} className="detail" aria-label="장소 정보">
+      <aside ref={panel} className="detail" aria-label={quiz ? "지도 퀴즈" : "장소 정보"}>
         {quiz ? (
           <QuizPanel run={quiz} names={quizNames} onPick={answer}
-            onNext={() => setQuiz(run => run && { ...run, index: run.index + 1 })}
+            onNext={() => setQuiz(run => run && nextQuestion(run))}
             onRestart={() => setQuiz(newQuiz())}
-            onClose={() => setQuiz(null)}
+            onRetry={() => setQuiz(startQuiz(missedQuestions(quiz)))}
+            onClose={closeQuiz}
             onOpenPlace={(id) => { setQuiz(null); openPlace(id); }} />
         ) : selected ? (
           <>

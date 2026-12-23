@@ -11,6 +11,33 @@ const NAME_QUESTIONS = 5;
 const CHOICES = 4;
 const NEARBY = 7;
 
+export const quizGuide = [
+  `주와 연방직할지 중 서로 다른 ${QUIZ_LENGTH}곳을 출제합니다. 처음 ${NAME_QUESTIONS}문제는 지도에 표시된 지역의 이름을 보기 ${CHOICES}개 중에서 고르고, 다음 ${QUIZ_LENGTH - NAME_QUESTIONS}문제는 이름을 보고 지도에서 위치를 찾습니다.`,
+  "숫자 키 1~4로 보기를 선택할 수 있습니다. 위치를 고를 때는 작은 지역의 원을 누르거나 Tab 키로 지역을 이동한 뒤 Enter 키로 선택합니다.",
+  "○는 정답, ×는 오답입니다. 결과에서 틀린 문제만 다시 풀거나 지역 이름을 눌러 상세 정보를 볼 수 있습니다.",
+];
+
+export type QuizRun = { questions: QuizQuestion[]; picks: string[]; index: number };
+
+export function startQuiz(questions: QuizQuestion[]): QuizRun {
+  return { questions, picks: [], index: 0 };
+}
+
+export function answerQuestion(run: QuizRun, id: string): QuizRun {
+  const current = run.questions[run.index];
+  if (!current || run.picks.length !== run.index) return run;
+  if (current.kind === "name" && !current.choices.includes(id)) return run;
+  return { ...run, picks: [...run.picks, id] };
+}
+
+export function nextQuestion(run: QuizRun): QuizRun {
+  return run.picks.length > run.index ? { ...run, index: run.index + 1 } : run;
+}
+
+export function missedQuestions(run: QuizRun) {
+  return run.questions.filter((question, index) => index < run.picks.length && question.id !== run.picks[index]);
+}
+
 function shuffled<T>(items: readonly T[], random: () => number) {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i--) {

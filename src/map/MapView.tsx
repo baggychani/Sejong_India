@@ -1,10 +1,13 @@
-import { useEffect, useMemo, useRef, useState, type SyntheticEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type Ref, type SyntheticEvent } from "react";
 import { geoConicEqualArea, geoGraticule10, geoPath } from "d3-geo";
 import { select } from "d3-selection";
 import { zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
-import type { MapLabel, MapPoint, MapViewProps } from "./types";
+import type { MapLabel, MapPoint, MapShape, MapViewProps } from "./types";
 import type { PartCallout } from "./indiaModel";
+import { positionLabels, positionSpots } from "./quizLayout";
+import quizIcon from "../assets/quiz.webp";
 import "../styles/map.css";
+import "../styles/map-quiz.css";
 
 type LayerControl = {
   id: string;
@@ -19,10 +22,7 @@ export type QuizMapState = {
   /** 지도에서 한 곳을 눌러 답할 차례인지. */
   pickable: boolean;
   marks: Record<string, "correct" | "wrong">;
-  /** 답한 뒤 지도 위에 적을 이름. */
-  labels: Record<string, string>;
-  /** 좁은 화면에서 지도 위에 띄울 문제. */
-  prompt: string;
+  names: ReadonlyMap<string, string>;
   onPick: (id: string) => void;
 };
 
@@ -32,7 +32,8 @@ type Props = MapViewProps & {
   selectingStates: boolean;
   onToggleStateSelection: () => void;
   quiz?: QuizMapState;
-  onToggleQuiz: () => void;
+  quizButton: Ref<HTMLButtonElement>;
+  onStartQuiz: () => void;
   callouts?: PartCallout[];
 };
 
@@ -53,7 +54,8 @@ export function MapView({
   selectingStates,
   onToggleStateSelection,
   quiz,
-  onToggleQuiz,
+  quizButton,
+  onStartQuiz,
   callouts = [],
 }: Props) {
   const locked = Boolean(quiz);
@@ -111,6 +113,7 @@ export function MapView({
     select(svg).call(behavior.transform, zoomIdentity);
   }, [size.width, size.height]);
 
+  const compactQuiz = locked && size.height < 540;
   const geographic = useMemo(() => {
     if (size.width < 20 || size.height < 20) return null;
     const next = geoConicEqualArea()
@@ -118,36 +121,47 @@ export function MapView({
       .rotate([-projectionOptions.centerLon, 0]);
     next.fitExtent(
       [
-        [size.width < 500 ? 22 : 44, 35],
-        [size.width - (size.width < 500 ? 22 : 44), size.height - 54],
+        [size.width < 500 ? 22 : 44, compactQuiz ? 15 : 35],
+        [size.width - (size.width < 500 ? 22 : 44), size.height - (compactQuiz ? 23 : 54)],
       ],
       fit,
     );
     return next;
   }, [
     fit,
+    compactQuiz,
     projectionOptions.centerLon,
     projectionOptions.parallels,
     size.height,
     size.width,
   ]);
 
-  const draw = useMemo(
-    () => (geographic ? geoPath(geographic) : null),
-    [geographic],
-  );
+  // 경로는 투영이 바뀔 때만 다시 계산한다. 채점·문제 전환·확대는 같은 경로를 쓴다.
+  const paths = useMemo(() => {
+    if (!geographic) return null;
+    const draw = geoPath(geographic);
+    const project = (shape: MapShape) => ({ ...shape, d: draw(shape.geometry) ?? undefined });
+    return {
+      draw, country: draw(country) ?? undefined, grid: draw(geoGraticule10()) ?? undefined,
+      neighbors: neighbors.map(project), boundaries: boundaries.map(project),
+      areas: areas.map(project), lines: lines.map(project),
+    };
+  }, [geographic, country, neighbors, boundaries, areas, lines]);
 
   // 화면에서 너무 작거나 흩어져 누르기 어려운 곳은 퀴즈에서 동그라미로도 표시한다.
   const compact = size.width < 500;
-  const quizSpots = useMemo(() => {
-    if (!draw) return [];
-    return boundaries.map(shape => {
+  const quizLayout = useMemo(() => {
+    if (!paths || !locked) return { spots: [], pins: [] };
+    const { draw } = paths;
+    const spots = boundaries.map(shape => {
       const [[left, top], [right, bottom]] = draw.bounds(shape.geometry);
       const area = draw.area(shape.geometry);
       const [x, y] = draw.centroid(shape.geometry);
-      return { id: shape.id, x, y, small: area < (compact ? 110 : 220) || area / Math.max(1, (right - left) * (bottom - top)) < 0.12 };
+      return { id: shape.id, x, y, small: area < 220 || area / Math.max(1, (right - left) * (bottom - top)) < 0.12 };
     });
-  }, [boundaries, draw, compact]);
+    return { spots, pins: positionSpots(spots, size) };
+  }, [boundaries, paths, locked, size]);
+  const labels = quiz ? positionLabels(quizLayout.spots.filter(s => quiz.marks[s.id]), quiz.names, size) : [];
   const quizClass = (id: string) => !quiz ? "" : quiz.marks[id] ? ` is-${quiz.marks[id]}` : quiz.askedId === id ? " is-asked" : "";
   const pick = quiz?.pickable ? (event: SyntheticEvent, id: string) => { event.stopPropagation(); quiz.onPick(id); } : undefined;
 
@@ -171,7 +185,7 @@ export function MapView({
   }
 
   const scale = transform.k || 1;
-  const visiblePoints = points.filter((point) => visibleLayers.has(point.layer));
+  const visiblePoints = quiz ? [] : points.filter((point) => visibleLayers.has(point.layer));
   const orderedPoints = [
     ...visiblePoints.filter((point) => point.id !== selectedId),
     ...visiblePoints.filter((point) => point.id === selectedId),
@@ -183,6 +197,8 @@ export function MapView({
         ref={svgRef}
         role="group"
         aria-label="인도 지도"
+        tabIndex={pick ? -1 : undefined}
+        aria-describedby={pick ? "quiz-prompt" : undefined}
         className={quiz ? `quiz-mode${quiz.pickable ? " is-pickable" : ""}` : selectingStates ? "selecting-states" : undefined}
         onClick={(event) => {
           if (quiz) return;
@@ -191,62 +207,81 @@ export function MapView({
           onSelect(null);
         }}
       >
-        {draw && geographic ? (
+        {paths && geographic ? (
           <g transform={transform.toString()}>
-            {neighbors.map((shape) => (
+            {paths.neighbors.map((shape) => (
               <path
                 key={shape.id}
                 className={shape.className}
-                d={draw(shape.geometry) ?? undefined}
+                d={shape.d}
               />
             ))}
-            <path className="map-country" d={draw(country) ?? undefined} />
-            <path className="map-grid" d={draw(geoGraticule10()) ?? undefined} />
-            {boundaries
+            <path className="map-country" d={paths.country} />
+            <path className="map-grid" d={paths.grid} />
+            {paths.boundaries
               .filter((shape) => quiz || visibleLayers.has(shape.layer))
               .map((shape) => (
                 <path
                   key={shape.id}
                   className={quiz ? `${shape.className}${quizClass(shape.id)}` : `${shape.className}${shape.id === selectedId ? " selected" : ""}`}
-                  d={draw(shape.geometry) ?? undefined}
+                  d={shape.d}
+                  role={pick ? "button" : undefined}
+                  tabIndex={pick ? 0 : undefined}
+                  aria-label={pick ? quiz?.names.get(shape.id) : undefined}
+                  onKeyDown={pick && (event => {
+                    if (!event.repeat && (event.key === "Enter" || event.key === " ")) {
+                      event.preventDefault();
+                      pick(event, shape.id);
+                    }
+                  })}
                   onClick={quiz ? pick && ((event) => pick(event, shape.id)) : selectingStates ? (event) => choose(event, shape.id) : undefined}
                 />
               ))}
-            {areas
+            {paths.areas
               .filter((shape) => !quiz && visibleLayers.has(shape.layer))
               .map((shape) => (
                 <path
                   key={shape.id}
                   className={`${shape.className}${shape.id === selectedId ? " selected" : ""}`}
-                  d={draw(shape.geometry) ?? undefined}
+                  d={shape.d}
                   onClick={(event) => choose(event, shape.id)}
                 />
               ))}
-            <path className="country-outline" d={draw(country) ?? undefined} />
-            {quiz && quizSpots.filter(spot => spot.small).map(spot => (
-              <g key={spot.id} className={`quiz-spot${quizClass(spot.id)}`} transform={`translate(${spot.x} ${spot.y})`}
-                onClick={pick && ((event) => pick(event, spot.id))}>
-                <circle className="quiz-spot-hit" r={compact ? 13 : 17} />
-                <circle className="quiz-spot-ring" r={compact ? 10 : 12} />
-                <circle className="quiz-spot-dot" r={compact ? 4.5 : 6} />
+            <path className="country-outline" d={paths.country} />
+            {quiz?.pickable && quizLayout.pins.map(spot => (
+              <g key={spot.id} className="quiz-spot" aria-hidden="true" onClick={event => pick?.(event, spot.id)}>
+                <line x1={spot.cx} y1={spot.cy} x2={spot.x} y2={spot.y} />
+                <circle cx={spot.x} cy={spot.y} r="12" fill="transparent" />
+                <circle cx={spot.x} cy={spot.y} className="quiz-spot-dot" r={compact ? 5 : 6} />
               </g>
             ))}
-            {quiz && quizSpots.filter(spot => quiz.labels[spot.id]).map(spot => (
-              <text key={spot.id} className={`quiz-label${quizClass(spot.id)}`} x={spot.x} y={spot.y - (spot.small ? 16 : 0)} textAnchor="middle" dy="0.32em">
-                {quiz.marks[spot.id] === "correct" ? "○ " : quiz.marks[spot.id] === "wrong" ? "✕ " : ""}{quiz.labels[spot.id]}
-              </text>
+            {quiz?.askedId && quizLayout.spots.filter(spot => spot.id === quiz.askedId && spot.small).map(spot => (
+              <g key={spot.id} className="quiz-spot is-asked" transform={`translate(${spot.x} ${spot.y})`}>
+                <circle className="quiz-spot-ring" r="11" />
+                <circle className="quiz-spot-dot" r="6" />
+              </g>
             ))}
-            {lines
+            {quiz && <g className="quiz-labels">
+              {labels.map(({ id, cx, cy, x, y }) => <g key={id} className={quizClass(id)}>
+                <line x1={cx} y1={cy} x2={x} y2={y} />
+                <circle cx={cx} cy={cy} r="3" />
+              </g>)}
+              {labels.map(({ id, x, y, width }) => <g key={id} className={quizClass(id)} transform={`translate(${x} ${y})`}>
+                <rect x={-width / 2} y="-11" width={width} height="22" rx="7" />
+                <text textAnchor="middle" dy="0.35em">{quiz.marks[id] === "correct" ? "○ " : "× "}{quiz.names.get(id)}</text>
+              </g>)}
+            </g>}
+            {paths.lines
               .filter((shape) => !quiz && visibleLayers.has(shape.layer))
               .map((shape) => (
                 <g key={shape.id} onClick={(event) => choose(event, shape.id)}>
                   <path
                     className="map-river-hit"
-                    d={draw(shape.geometry) ?? undefined}
+                    d={shape.d}
                   />
                   <path
                     className={`${shape.className}${shape.id === selectedId ? " selected" : ""}`}
-                    d={draw(shape.geometry) ?? undefined}
+                    d={shape.d}
                   />
                 </g>
               ))}
@@ -336,8 +371,10 @@ export function MapView({
       </svg>
       <a className="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a>
       <div className="map-controls">
-        {!quiz && <button className="quiz-toggle" type="button" onClick={onToggleQuiz}><span>퀴즈 풀기</span></button>}
-        {quiz?.prompt && <p className="quiz-chip" aria-hidden="true">{quiz.prompt}</p>}
+        {!quiz && <button ref={quizButton} className="quiz-toggle" type="button" onClick={onStartQuiz}>
+          <img src={quizIcon} alt="" width="34" height="34" />
+          퀴즈 풀기
+        </button>}
         {!quiz && <div className="map-toolbar">
           <div className="map-layers" role="group" aria-label="지도 레이어">
             {layers.map((layer) => (
