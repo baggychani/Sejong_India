@@ -1,13 +1,25 @@
 import { Link } from "react-router";
 import { contents, siteTitle } from "../site/sections";
 import { usePageTitle } from "../site/title";
-import { Icon } from "../site/Icon";
 import { geoConicEqualArea, geoPath } from "d3-geo";
 import type { GeoGeometryObjects } from "d3-geo";
 import country from "../../data/processed/india-country.json";
 import institutes from "../../data/content/institutes.json";
 import indiaGate from "../assets/india-gate.webp";
 import ksifLogo from "../assets/ksif-logo.png";
+import autoRickshaw from "../assets/menu/auto-rickshaw.webp";
+import speechBubbles from "../assets/menu/speech-bubbles.webp";
+import microphone from "../assets/menu/microphone.webp";
+import lessonPlan from "../assets/menu/lesson-plan.webp";
+import books from "../assets/menu/books.webp";
+
+const menuIcons = {
+  map: autoRickshaw,
+  learn: speechBubbles,
+  study: microphone,
+  lessons: lessonPlan,
+  library: books,
+};
 
 const countryGeometryOnly = country.features[0].geometry as GeoGeometryObjects;
 const projection = geoConicEqualArea().parallels([15, 32]).rotate([-82.5, 0])
@@ -35,7 +47,7 @@ export function HomePage() {
       <nav className="toc" aria-label="메뉴">
         {contents.map((item) => (
           <Link key={item.id} to={item.path}>
-            {item.id === "learn" ? <span className="icon hindi-icon" aria-hidden="true" /> : <Icon name={item.id} />}
+            <img src={menuIcons[item.id]} alt="" width="38" height="38" />
             <strong>{item.title}{item.id === "map" && <> <span lang="hi">भारत</span></>}</strong>
           </Link>
         ))}

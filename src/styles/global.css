@@ -168,14 +168,11 @@ h1 {
 .home-india { width: 55%; height: 84%; }
 .home-gate { width: 45%; height: auto; transform: translateY(6%); filter: drop-shadow(0 6px 5px #174b392b); }
 .toc { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
-.toc a { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 84px; padding: 12px; border: 1px solid var(--line); background: white; color: var(--ink); text-decoration: none; border-radius: 12px; }
+.toc a { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 84px; padding: 8px 5px; border: 1px solid var(--line); background: white; color: var(--ink); text-decoration: none; border-radius: 12px; }
 .toc strong { font-size: 17px; word-break: keep-all; }
 .toc [lang="hi"] { font-size: .9em; font-weight: 500; }
-.toc .icon { flex: none; color: var(--accent); }
-.toc .icon:first-child { width: 24px; height: 24px; }
-.toc .hindi-icon { display: block; width: 24px; height: 24px; background: currentColor; mask: url("../assets/hindi-icon.png") center / contain no-repeat; }
+.toc img { flex: none; filter: drop-shadow(0 1px 1px #2e332b19); }
 .toc a:first-child { background: var(--accent); border-color: var(--accent); color: white; }
-.toc a:first-child .icon { color: white; }
 .toc a:hover { box-shadow: 0 3px 10px #173e3218; border-color: #6c9585; }
 :focus-visible { outline: 3px solid #197f9e; outline-offset: 3px; }
 @media (max-width: 720px) {
@@ -184,6 +181,7 @@ h1 {
   .site-header nav a { padding: 7px 1.1vw; white-space: nowrap; }
   .home { padding: 42px 18px; }
   .toc { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .toc img { width: 34px; height: 34px; }
   .toc a:first-child { grid-column: 1 / -1; }
   .home-cover { min-height: 230px; }
 }
@@ -194,7 +192,6 @@ h1 {
   .site-header nav a { padding: 5px clamp(4px, 1.4vw, 10px); }
   .toc a { min-height: 78px; padding: 8px; gap: 7px; }
   .toc strong { font-size: 15px; }
-  .toc .icon:first-child { width: 21px; height: 21px; }
   .home-cover { padding: 24px 18px; min-height: 210px; }
   .home-cover h1 { font-size: clamp(31px, 8vw, 44px); }
 }

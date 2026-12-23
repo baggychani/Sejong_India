@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { parse } from "parse5";
-import { resolveMovedRoute } from "../src/site/sections.ts";
+import { contents, resolveMovedRoute } from "../src/site/sections.ts";
 import { readablePage } from "./readable-html.mjs";
 
 const base = new URL("https://baggychani.github.io/Sejong_India/");
@@ -67,9 +67,22 @@ export function verifyRoutes(outDir) {
     assert(html.includes(`data-render-path="${current}"`), `missing static legacy content: ${old}`);
   }
   assert.equal(resolveMovedRoute("/hindi/example"), "/learn/hindi/example", "legacy Hindi article paths must migrate too");
-  const home = readablePage(read(join(outDir, "index.html")), base.href);
-  assert(home.includes("언어 학습") && home.includes("/learn"), "home must link to the learning hub");
-  assert(read(join(outDir, "index.html")).includes('class="icon hindi-icon"'), "home must retain the original Hindi glyph icon");
+  const home = read(join(outDir, "index.html"));
+  const homeText = readablePage(home, base.href);
+  const menu = nodes(parse(home)).find(node => node.tagName === "nav" && attribute(node, "class") === "toc");
+  assert(menu, "missing home menu");
+  const menuLinks = nodes(menu).filter(node => node.tagName === "a");
+  const icons = new Set();
+  for (const { path, title } of contents) {
+    const url = new URL(path.slice(1), base);
+    const link = menuLinks.find(node => attribute(node, "href") === url.pathname);
+    assert(link && homeText.includes(title) && homeText.includes(url.href), `missing readable menu link: ${title}`);
+    const image = nodes(link).find(node => node.tagName === "img");
+    const src = attribute(image, "src");
+    assert(src && attribute(image, "alt") === "", `missing decorative menu icon: ${title}`);
+    assert(!icons.has(src), `duplicate menu icon: ${title}`);
+    icons.add(src);
+  }
   const learning = readablePage(read(join(outDir, "learn/index.html")), base.href);
   const learningNodes = nodes(parse(read(join(outDir, "learn/index.html"))));
   const learningNav = learningNodes.find(node => node.tagName === "nav" && attribute(node, "aria-label") === "언어 학습");
