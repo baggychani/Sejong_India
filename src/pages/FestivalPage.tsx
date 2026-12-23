@@ -18,6 +18,12 @@ const ticks = Array.from({ length: days }, (_, i) => {
   const deg = i * 360 / days;
   return "M" + polar(deg, 225) + "L" + polar(deg, 231);
 }).join("");
+const doubleRing = festivals.some(item => item.inner);
+const compactScale = doubleRing ? compactDial.scale : 1;
+const wideScale = doubleRing ? wideDial.scale : 1;
+function radius(layout: typeof compactDial, item: Festival) {
+  return doubleRing ? (item.inner ? layout.inner : layout.outer) : layout.radius;
+}
 
 function Dial({ current }: { current: Festival }) {
   const petal = useId();
@@ -33,13 +39,21 @@ function Dial({ current }: { current: Festival }) {
       {Array.from({ length: 24 }, (_, i) => <use key={i} href={"#" + petal} transform={"rotate(" + i * 15 + ")"} />)}
     </g>
     <g strokeOpacity=".42">
-      <circle r="197" /><circle r="222"/><circle r="234"/><circle r="273" strokeDasharray="1 6" strokeWidth="2"/>
+      <circle r="197" /><circle r="222"/><circle r="234"/>
+      <g strokeDasharray="1 6" strokeWidth="2">
+        {doubleRing ? <>
+          <circle className="dial-compact" r={compactDial.inner / compactScale} />
+          <circle className="dial-compact" r={compactDial.outer / compactScale} />
+          <circle className="dial-wide" r={wideDial.inner / wideScale} />
+          <circle className="dial-wide" r={wideDial.outer / wideScale} />
+        </> : <circle r="273"/>}
+      </g>
     </g>
     <path d={ticks} strokeOpacity=".7" />
     {festivals.map(item => {
       const [x, y] = polar(item.degrees, 229);
-      const [endX, endY] = polar(item.slot ?? item.degrees, compactDial.radius);
-      const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, wideDial.radius);
+      const [endX, endY] = polar(item.slot ?? item.degrees, radius(compactDial, item) / compactScale);
+      const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, radius(wideDial, item) / wideScale);
       return <g key={item.id} strokeWidth={item === current ? 2.5 : 1.5}>
         {item.slot !== null && <>
           <path className="dial-compact" d={`M${x} ${y}L${endX} ${endY}`} />
@@ -66,8 +80,8 @@ const overflow = festivals.filter(item => item.slot === null);
 
 function Wheel({ current, choose }: { current: Festival; choose: (item: Festival) => void }) {
   function option(item: Festival) {
-    const [x, y] = polar(item.slot ?? item.degrees, compactDial.radius * 100 / 640);
-    const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, wideDial.radius * 100 / 640);
+    const [x, y] = polar(item.slot ?? item.degrees, radius(compactDial, item) * 100 / 640);
+    const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, radius(wideDial, item) * 100 / 640);
     const label = item.ko + " · " + item.native + " · " + item.when;
     return <button className={item.slot === null ? "festival-extra" : "festival-stop"} type="button" key={item.id}
       style={item.slot === null ? undefined : {
@@ -84,7 +98,8 @@ function Wheel({ current, choose }: { current: Festival; choose: (item: Festival
     </button>;
   }
   return <div className="festival-calendar">
-    <div className="festival-wheel">
+    <div className="festival-wheel" data-rings={doubleRing ? 2 : 1}
+      style={{ "--compact-scale": compactScale, "--wide-scale": wideScale } as CSSProperties}>
       <Dial current={current} />
       <div className="festival-needle" aria-hidden="true" style={{ transform: "rotate(" + current.degrees + "deg)" }} />
       <div className="festival-sparks" key={"sparks-" + current.id} aria-hidden="true">

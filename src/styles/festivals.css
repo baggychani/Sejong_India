@@ -30,6 +30,12 @@
 .festival-page[data-current=buddha] { --wash: 198 64 103; }
 .festival-page[data-current=eid] { --wash: 11 146 178; }
 .festival-page[data-current=onam] { --wash: 224 128 44; }
+.festival-page[data-current=ramnavami] { --wash: 219 119 41; }
+.festival-page[data-current=goodfriday] { --wash: 124 71 183; }
+.festival-page[data-current=muharram] { --wash: 163 36 70; }
+.festival-page[data-current=milad] { --wash: 1 148 114; }
+.festival-page[data-current=janmashtami] { --wash: 34 104 193; }
+.festival-page[data-current=dussehra] { --wash: 218 57 32; }
 .festival-page::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(1px 1px at 21% 40%, #fff8da70, transparent),
@@ -156,6 +162,24 @@
   pointer-events: none; mix-blend-mode: screen;
 }
 .festival-monogram { font-size: 7cqw; }
+/* Only the engraved face shrinks for a second ring. Keep the miniature,
+   month labels and touch targets large enough to use on a phone. */
+.festival-wheel[data-rings="2"] :is(.festival-engraving, .festival-needle, .festival-sparks, .festival-model) {
+  --scale: var(--compact-scale);
+  --size: calc(100% * var(--scale));
+  inset: 0; margin: auto;
+  width: var(--size); height: var(--size);
+}
+.festival-wheel[data-rings="2"] .festival-engraving { overflow: visible; }
+.festival-wheel[data-rings="2"] .festival-engraving text { font-size: 28px; }
+.festival-wheel[data-rings="2"] .festival-stop { width: 12%; }
+.festival-wheel[data-rings="2"] .festival-model { --size: calc(50% * var(--scale)); }
+@container (min-width: 352px) {
+  .festival-wheel[data-rings="2"] :is(.festival-engraving, .festival-needle, .festival-sparks, .festival-model) {
+    --scale: var(--wide-scale);
+  }
+  .festival-wheel[data-rings="2"] .festival-engraving text { font-size: 24px; }
+}
 .festival-sparks { position: absolute; inset: 0; pointer-events: none; }
 .festival-sparks i {
   position: absolute; width: 3px; height: 3px; background: #ffc261;
@@ -206,7 +230,7 @@
 .festival-facts dt { flex: none; width: 86px; font-size: 13px; color: var(--soft); }
 .festival-facts dd { margin: 0; }
 .festival-location { display: grid; gap: 4px; }
-.festival-location bdi { font-size: 15px; color: #e1d5bb; margin-left: 6px; }
+.festival-location bdi { display: inline-block; font-size: 15px; color: #e1d5bb; margin-left: 6px; }
 .festival-locator { position: absolute; width: 88px; height: auto; right: 2px; top: 12px; color: var(--gold); }
 .festival-location:hover svg { color: #fff3d4; }
 .festival-tradition, .festival-facts small { display: inline-block; margin-left: 9px; color: var(--soft); font-size: 13px; }

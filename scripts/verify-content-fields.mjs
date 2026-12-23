@@ -5,7 +5,7 @@ import { parse, serializeOuter } from "parse5";
 import { readablePage } from "./readable-html.mjs";
 import { geoContains } from "d3-geo";
 import adminData from "../src/map/adminData.ts";
-import { arrangeDial, compactDial, wideDial } from "../src/site/festivalDial.ts";
+import { arrangeDial, compactDial, layoutDial, wideDial } from "../src/site/festivalDial.ts";
 
 const data = name => JSON.parse(readFileSync(`data/content/${name}.json`, "utf8"));
 const normalize = value => String(value).replace(/\s+/g, " ").trim();
@@ -226,6 +226,25 @@ export function verifyContentFields(outDir) {
   }
   const dense = arrange(Array.from({ length: 45 }, (_, i) => i * 8));
   assert.deepEqual(dense.filter(slot => slot !== null), Array.from({ length: 12 }, (_, i) => 15 + 30 * i));
+  // A shared date and consecutive days must be individually selectable even
+  // when one ring runs out of room. The calendar order stays chronological.
+  const shared = [14, 25, 62, 78, 83, 88, 91, 119, 145, 174, 223, 234, 234, 243, 253, 271, 287, 288, 307, 323, 353];
+  const layout = angles => layoutDial(angles, angles.map(a => Math.floor(a / 30) * 30 + 15));
+  const placed = layout(shared);
+  assert.equal(placed.length, shared.length);
+  assert(placed.every(({ slot }, i) => slot !== null && Math.abs(slot - shared[i]) <= 16));
+  assert.notEqual(placed[11].inner, placed[12].inner);
+  for (const [dial, width, minimum] of [[compactDial, 290, 48], [wideDial, 352, 52]]) {
+    const positions = placed.map(({ inner, slot, wideSlot }) => {
+      const angle = (dial === compactDial ? slot : wideSlot) * Math.PI / 180;
+      const radius = (inner ? dial.inner : dial.outer) * width / 640;
+      return [radius * Math.sin(angle), radius * Math.cos(angle)];
+    });
+    for (const [i, [x, y]] of positions.entries()) for (const [u, v] of positions.slice(i + 1)) {
+      assert(Math.hypot(x - u, y - v) >= minimum, "two-ring festival targets overlap");
+    }
+  }
+  assert.deepEqual(layout(Array.from({ length: 45 }, (_, i) => i * 8)).map(item => item.slot), dense);
   const byFestival = new Map(buttons.map(node => [attr(node, "data-festival"), node]));
   for (const group of [ring, extra]) {
     const ids = group.map(node => attr(node, "data-festival"));

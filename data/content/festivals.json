@@ -198,6 +198,52 @@
     ]
   },
   {
+    "id": "ramnavami",
+    "ko": "라마 나바미",
+    "native": "राम नवमी",
+    "en": "Ram Navami",
+    "languageId": "hindi",
+    "date": "2026-03-26",
+    "theme": "라마의 탄생",
+    "stateId": "IN-UP",
+    "place": "아요디아",
+    "placeNative": "अयोध्या",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "서사시 『라마야나』의 주인공 라마가 태어난 날을 기린다. 힌두교에서는 라마를 비슈누의 일곱 번째 화신으로 여긴다.",
+    "scenes": [
+      {
+        "label": "강가에서",
+        "text": "라마의 탄생지로 전해지는 아요디아에서는 순례자들이 사라유강(सरयू)에서 몸을 씻고 사원으로 향한다."
+      },
+      {
+        "label": "정오의 빛",
+        "text": "라마 사원에서는 정오에 한 줄기 햇빛이 어린 라마 신상의 이마에 닿는다. 이 의식을 수리야 틸라크(सूर्य तिलक)라고 한다."
+      },
+      {
+        "label": "공물 56가지",
+        "text": "빛이 머물다 지나가면 꽃으로 장식한 사원 안에서 라마에게 56가지 음식을 올린다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "note": "2026년 아요디아 라마 사원의 주요 의식은 3월 27일",
+    "sources": [
+      {
+        "title": "인도 공영방송 · 2026년 아요디아 사원의 의식과 날짜",
+        "url": "https://newsonair.gov.in/ram-navami-celebrations-begin-in-ayodhya-with-devotees-gathering-in-large-numbers/"
+      },
+      {
+        "title": "마하라슈트라주 관광국 · 라마 나바미의 유래",
+        "url": "https://maharashtratourism.gov.in/festivals/ram-navami/"
+      },
+      {
+        "title": "인도 통신부 · 2026년 델리 공휴일표",
+        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
+      }
+    ]
+  },
+  {
     "id": "mahavir",
     "ko": "마하비르 탄생일",
     "native": "महावीर जयंती",
@@ -243,6 +289,51 @@
       {
         "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
         "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "goodfriday",
+    "ko": "성금요일",
+    "native": "गुड फ्राइडे",
+    "en": "Good Friday",
+    "languageId": "hindi",
+    "date": "2026-04-03",
+    "theme": "예수의 수난",
+    "stateId": "IN-DL",
+    "place": "뉴델리",
+    "placeNative": "नई दिल्ली",
+    "religionIds": [
+      "christian"
+    ],
+    "summary": "부활절 직전 금요일, 예수가 십자가에 못 박혀 세상을 떠난 일을 기린다. 델리의 성당과 교회에서는 찬송과 침묵의 기도가 이어진다.",
+    "scenes": [
+      {
+        "label": "금식과 금육",
+        "text": "델리 가톨릭 신자들은 나이에 따라 고기를 먹지 않는 금육과 식사량을 줄이는 금식을 지킨다."
+      },
+      {
+        "label": "십자가 경배",
+        "text": "뉴델리 예수성심대성당에서는 조명을 낮춘 가운데 신자들이 십자가 앞에 무릎을 꿇거나 고개를 숙인다."
+      },
+      {
+        "label": "세 시간",
+        "text": "뉴델리의 리뎀션 대성당에서는 정오부터 오후 3시까지 예수가 십자가 위에서 겪은 마지막 세 시간을 묵상한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "트리뷴 · 2026년 델리의 성금요일 예배",
+        "url": "https://www.tribuneindia.com/news/delhi/in-quiet-reflection-delhi-marks-good-friday-with-prayer-and-pause/"
+      },
+      {
+        "title": "델리 가톨릭 대교구 · 사순 시기 금식과 금육 지침",
+        "url": "https://www.archdiocesedelhi.org/lenten.pdf#page=1"
+      },
+      {
+        "title": "인도 통신부 · 2026년 델리 공휴일표",
+        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
       }
     ]
   },
@@ -330,6 +421,56 @@
       {
         "title": "인도 정부 · 2026년 델리 휴일 변경 공지",
         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2264081&lang=2&reg=48"
+      }
+    ]
+  },
+  {
+    "id": "muharram",
+    "ko": "무하람",
+    "native": "محرم",
+    "en": "Muharram",
+    "languageId": "urdu",
+    "date": "2026-06-26",
+    "theme": "카르발라의 기억",
+    "stateId": "IN-UP",
+    "place": "러크나우",
+    "placeNative": "لکھنؤ",
+    "religionIds": [
+      "islam"
+    ],
+    "tradition": "러크나우의 시아파 전통",
+    "summary": "무하람은 이슬람력 첫 달이다. 열흘째인 아슈라(عاشورا)에 시아파 신자들은 예언자 무함마드의 외손자 후사인과 동료들을 추모한다. 이들은 680년 카르발라 전투에서 숨졌다.",
+    "scenes": [
+      {
+        "label": "타지야",
+        "text": "러크나우의 장인들은 대나무 틀에 종이를 겹겹이 붙여 후사인의 묘소를 본뜬 타지야(تعزیہ)를 만든다."
+      },
+      {
+        "label": "맨발 행렬",
+        "text": "검은 옷을 입은 추모객들이 맨발로 타지야를 따라 걷는다. 북소리에 맞춰 가슴을 두드리며 슬픔을 표현하기도 한다."
+      },
+      {
+        "label": "행렬의 끝",
+        "text": "길가에서는 행렬을 따라 걷는 이들에게 물과 우유를 건넨다. 탈카토라에 다다르면 타지야를 땅에 묻는다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 공영방송 DD 뉴스 · 무하람과 아슈라의 유래",
+        "url": "https://ddnews.gov.in/the-sacrifice-of-hazrat-imam-hussain-reflects-his-commitment-to-religion-pm-modi/"
+      },
+      {
+        "title": "힌두스탄 타임스 · 러크나우의 타지야 장인들",
+        "url": "https://www.hindustantimes.com/lucknow/lucknow-tazia-makers-give-finishing-touches-to-their-work-as-moharram-approaches/story-5dT1qBopxV69FxpP0U3IwO.html"
+      },
+      {
+        "title": "힌두스탄 타임스 · 러크나우의 아슈라 행렬과 타지야 매장",
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/10th-moharram-thousands-take-part-in-ashura-procession-in-u-p-capital-101660066388318.html"
+      },
+      {
+        "title": "인도 통신부 · 2026년 델리 공휴일표",
+        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
       }
     ]
   },
@@ -422,6 +563,100 @@
       {
         "title": "주정부 관보 · 2026년 관공서 공휴일표",
         "url": "https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "milad",
+    "ko": "무함마드 탄생일",
+    "native": "عید میلاد النبی",
+    "en": "Eid Milad-un-Nabi",
+    "languageId": "urdu",
+    "date": "2026-08-26",
+    "theme": "예언자를 기리는 날",
+    "stateId": "IN-DL",
+    "place": "자마 마스지드",
+    "placeNative": "جامع مسجد",
+    "religionIds": [
+      "islam"
+    ],
+    "summary": "이슬람력 셋째 달, 예언자 무함마드의 탄생을 기념하는 날이다. 델리에서는 밤이 되면 모스크와 골목, 집집마다 매단 등불이 거리를 밝힌다.",
+    "scenes": [
+      {
+        "label": "찬시 낭송",
+        "text": "사람들이 모여 무함마드의 삶과 가르침을 이야기하고, 예언자를 기리는 시 나트(نعت)를 소리 내어 읊는다."
+      },
+      {
+        "label": "거리 행렬",
+        "text": "델리 도심을 지나는 큰 행렬의 종착지는 올드 델리의 모스크 자마 마스지드(جامع مسجد)다."
+      },
+      {
+        "label": "공동 식사",
+        "text": "모스크와 지역 회관에 이웃들이 함께 먹을 음식이 차려진다. 가족과 친구들은 서로 축하 인사를 건네고 선물을 나눈다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 무함마드 탄생일의 찬시와 공동 식사",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-e-milad"
+      },
+      {
+        "title": "인도 공영방송 · 델리 도심에서 자마 마스지드로 가는 행렬",
+        "url": "https://newsonair.gov.in/eid-e-milad-un-nabi-celebrated-across-india/"
+      },
+      {
+        "title": "인도 통신부 · 2026년 델리 공휴일표",
+        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
+      }
+    ]
+  },
+  {
+    "id": "janmashtami",
+    "ko": "크리슈나 잔마슈타미",
+    "native": "कृष्ण जन्माष्टमी",
+    "en": "Krishna Janmashtami",
+    "languageId": "hindi",
+    "date": "2026-09-04",
+    "theme": "크리슈나의 탄생",
+    "stateId": "IN-UP",
+    "place": "마투라",
+    "placeNative": "मथुरा",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "크리슈나의 탄생지로 전해지는 마투라에서는 밤이 깊을수록 사원이 붐빈다. 신자들이 기다리는 순간은 크리슈나가 태어났다고 하는 자정이다.",
+    "scenes": [
+      {
+        "label": "자정의 소리",
+        "text": "다 함께 찬가를 부르다가 자정이 되면 사원의 종을 울리고 소라 껍데기로 만든 나팔을 분다."
+      },
+      {
+        "label": "아기 요람",
+        "text": "아기 크리슈나 신상을 씻기고 새 옷을 입혀 요람에 눕힌다. 금식하던 사람들은 단 음식을 나눠 먹는다."
+      },
+      {
+        "label": "버터 도둑",
+        "text": "마하라슈트라의 다히 한디(दही हांडी)는 어린 크리슈나가 버터를 훔쳐 먹었다는 이야기에서 유래했다. 서로의 어깨를 딛고 올라가 높이 매단 항아리를 깬다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 마투라의 자정 의식과 소라 나팔",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/krishnotsav-2026"
+      },
+      {
+        "title": "인도 관광부 · 잔마슈타미의 요람과 금식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/janmashtami"
+      },
+      {
+        "title": "마하라슈트라주 관광국 · 다히 한디와 버터 도둑 이야기",
+        "url": "https://maharashtratourism.gov.in/festivals/dahi-handi/"
+      },
+      {
+        "title": "인도 통신부 · 2026년 델리 공휴일표",
+        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
       }
     ]
   },
@@ -570,6 +805,59 @@
       {
         "title": "서벵골 주정부 · 2026년 공휴일표",
         "url": "https://wb.gov.in/pdf/Holiday-2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "dussehra",
+    "ko": "두세라",
+    "native": "दशहरा",
+    "en": "Dussehra",
+    "languageId": "hindi",
+    "date": "2026-10-20",
+    "theme": "라마의 승리",
+    "stateId": "IN-DL",
+    "place": "람릴라 마이단",
+    "placeNative": "रामलीला मैदान",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "서사시 『라마야나』에서 라마가 아내 시타를 납치한 마왕 라바나를 물리친 일을 기린다. 델리의 광장에는 머리가 열 개 달린 라바나 인형이 선다.",
+    "scenes": [
+      {
+        "label": "야외극",
+        "text": "동네마다 배우들이 노래와 춤, 대사로 라마의 모험을 들려준다. 며칠에 걸쳐 이어지는 이 연극을 람릴라(रामलीला)라고 한다."
+      },
+      {
+        "label": "불타는 인형",
+        "text": "라마와 라바나의 마지막 싸움이 끝나면 거대한 라바나 인형에 불을 붙인다. 델리의 람릴라 마이단에서는 불꽃놀이도 펼쳐진다."
+      },
+      {
+        "label": "벵골에서는",
+        "text": "콜카타에서는 이 무렵 두르가 푸자(দুর্গাপূজা)가 막을 내린다. 친정을 찾은 여신을 배웅하며 흙으로 빚은 여신상을 강물에 담근다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "델리 관광청 · 두세라와 라바나 인형 태우기",
+        "url": "https://delhitourism.gov.in/dt/festivals/dussehra.html"
+      },
+      {
+        "title": "유네스코 · 라마야나를 무대에 올리는 람릴라",
+        "url": "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110"
+      },
+      {
+        "title": "유네스코 · 콜카타의 두르가 푸자",
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
+      },
+      {
+        "title": "인도 공연예술아카데미 · 두르가의 귀향과 신상 제작",
+        "url": "https://sangeetnatak.gov.in/public/uploads/events/16478869101774.pdf"
+      },
+      {
+        "title": "인도 통신부 · 2026년 델리 공휴일표",
+        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
       }
     ]
   },

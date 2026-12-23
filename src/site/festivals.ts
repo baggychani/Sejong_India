@@ -5,7 +5,7 @@ import { religionGroups, religionPageByGroup, religionPages } from "./religions"
 import states from "../../data/content/states.json" with { type: "json" };
 import country from "../../data/processed/india-country.json";
 import admin from "../map/adminData";
-import { arrangeDial, compactDial, wideDial } from "./festivalDial";
+import { layoutDial } from "./festivalDial";
 
 const pictures = import.meta.glob<string>("../assets/festivals/*.webp", { eager: true, import: "default" });
 const geometry = country.features[0].geometry as GeoGeometryObjects;
@@ -28,11 +28,7 @@ export const months = Array.from({ length: 12 }, (_, i) => {
 const ordered = [...entries].sort((a, b) => a.date.localeCompare(b.date));
 const dates = ordered.map(item => angle(Date.parse(item.date) + day / 2));
 const centres = ordered.map(item => months[new Date(item.date).getUTCMonth()].middle);
-// Compact screens use a slightly larger orbit to keep the 40px touch targets apart.
-const slots = arrangeDial(dates, centres, compactDial.gap);
-// With more space the same touch targets need fewer degrees. Keep the same
-// events on the ring at both sizes so keyboard order and focus stay stable.
-const wideSlots = slots.includes(null) ? slots : arrangeDial(dates, centres, wideDial.gap);
+const slots = layoutDial(dates, centres);
 
 // Some census groups, including Christians, have no dedicated article yet.
 function festivalReligion(id: string) {
@@ -55,7 +51,7 @@ export const festivals = ordered.map((item, index) => {
   const when = year + "년 " + (date.getUTCMonth() + 1) + "월 " + date.getUTCDate() + "일";
   return {
     ...item, when, weekday: "일월화수목금토"[date.getUTCDay()] + "요일",
-    degrees: dates[index], slot: slots[index], wideSlot: wideSlots[index],
+    degrees: dates[index], ...slots[index],
     language, regionNative,
     religions: item.religionIds.map(festivalReligion),
     region: region.properties.name_ko, shape: draw(shape) ?? "", center: draw.centroid(shape),
