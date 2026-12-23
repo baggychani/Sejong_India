@@ -5,6 +5,7 @@ import { parse, serializeOuter } from "parse5";
 import { readablePage } from "./readable-html.mjs";
 import { geoContains } from "d3-geo";
 import adminData from "../src/map/adminData.ts";
+import { arrangeDial } from "../src/site/festivalDial.ts";
 
 const data = name => JSON.parse(readFileSync(`data/content/${name}.json`, "utf8"));
 const normalize = value => String(value).replace(/\s+/g, " ").trim();
@@ -172,7 +173,46 @@ export function verifyContentFields(outDir) {
   assert(dates.length && new Set(dates.map(item => item.id)).size === dates.length);
   assert.equal(new Set(dates.map(item => item.date.slice(0, 4))).size, 1, "each dial covers one year");
   const buttons = rendered.filter(node => attr(node, "data-festival"));
-  assert.deepEqual(buttons.map(node => attr(node, "data-festival")), dates.map(item => item.id));
+  assert(!rendered.some(node => ["festival-turn", "festival-bar", "festival-nav"].includes(attr(node, "class"))));
+  assert(!attr(rendered.find(node => attr(node, "class") === "festival-model"), "title"));
+  // Check the actual CSS positions in addition to exercising clustered dates
+  // on either side of New Year and the overflow layout with larger datasets.
+  const ring = buttons.filter(button => attr(button, "class") === "festival-stop");
+  const extra = buttons.filter(button => attr(button, "class") === "festival-extra");
+  assert(ring.length && ring.length + extra.length === dates.length);
+  assert.equal(Boolean(extra.length), rendered.some(node => attr(node, "class") === "festival-grid"));
+  const centres = ring.map(button => {
+    const values = [...attr(button, "style").matchAll(/(?:left|top):([.\d]+)%/g)].map(match => Number(match[1]));
+    assert.equal(values.length, 2);
+    return values;
+  });
+  for (const [i, [x, y]] of centres.entries()) for (const [u, v] of centres.slice(i + 1)) {
+    assert(Math.hypot(x - u, y - v) * 2.9 >= 48, "dial buttons overlap on a 290px calendar");
+  }
+  const arrange = angles => arrangeDial(angles, angles.map(a => Math.floor(a / 30) * 30 + 15));
+  for (const angles of [[14, 25, 130], [1, 63, 357], [50, 50], [25, 40, 54, 270]]) {
+    const slots = arrange(angles);
+    assert(slots.every(slot => slot !== null));
+    for (let i = 0; i < slots.length; i++) {
+      const gap = (slots[(i + 1) % slots.length] - slots[i] + 360) % 360;
+      assert(gap >= 23, "dial wrap or cluster overlaps");
+    }
+  }
+  for (let day = 0; day < 365; day++) {
+    const a = (day + .5) * 360 / 365;
+    const [left, right] = arrange([a, a]);
+    assert(left !== null && right !== null && Math.abs(right - left - 23) < 1e-6);
+  }
+  assert.deepEqual(arrange([12, 150, 305]), [12, 150, 305]);
+  assert.deepEqual(arrange([1, 2, 3, 4, 201]), [null, null, null, 15, 195]);
+  const dense = arrange(Array.from({ length: 45 }, (_, i) => i * 8));
+  assert.deepEqual(dense.filter(slot => slot !== null), Array.from({ length: 12 }, (_, i) => 15 + 30 * i));
+  const byFestival = new Map(buttons.map(node => [attr(node, "data-festival"), node]));
+  for (const group of [ring, extra]) {
+    const ids = group.map(node => attr(node, "data-festival"));
+    assert.deepEqual(ids, dates.filter(item => ids.includes(item.id)).map(item => item.id));
+  }
+  assert.equal(byFestival.size, dates.length);
   assert.equal(buttons.filter(node => attr(node, "aria-pressed") === "true").length, 1);
   const current = rendered.find(node => attr(node, "data-current"));
   const stories = rendered.filter(node => attr(node, "class") === "festival-story");
@@ -180,11 +220,11 @@ export function verifyContentFields(outDir) {
   const staticRecords = allNodes(parse(festivalHtml, { scriptingEnabled: false }));
   const faiths = data("religion-pages");
   const assets = readdirSync(join(outDir, "assets"));
-  for (const [i, item] of dates.entries()) {
+  for (const item of dates) {
     const id = "festival-" + item.id;
     const record = festival(id);
     const parts = allNodes(staticRecords.find(node => attr(node, "id") === id));
-    const button = buttons[i];
+    const button = byFestival.get(item.id);
     assert.equal(button.tagName, "button");
     assert.equal(attr(button, "aria-controls"), "festival-selection");
     assert.equal(attr(button, "aria-pressed"), String(item.id === attr(current, "data-current")));
@@ -201,7 +241,21 @@ export function verifyContentFields(outDir) {
     assert(regionNative, id + ": missing name for region in " + language.ko);
     record.expect(regionNative);
     assert.equal(Boolean(item.place), Boolean(item.placeNative), id + ": include the local place name");
-    assert(item.sources.length && item.religionIds.length);
+    assert(item.sources.length);
+    if (item.theme === "국가 기념일") {
+      assert.deepEqual(item.religionIds, [], id + ": civic holidays should not imply a religious affiliation");
+      assert(!record.text.includes("/bharat/religions/"));
+    } else assert(item.religionIds.length, id + ": missing religious background");
+    const sceneList = parts.find(node => attr(node, "class") === "festival-scenes");
+    assert(item.scenes.length && sceneList?.tagName === "dl", id + ": missing festival scenes");
+    const scenes = allNodes(sceneList).filter(node => node.tagName === "div");
+    assert.equal(scenes.length, item.scenes.length);
+    for (const [j, scene] of item.scenes.entries()) {
+      assert(scene.label && scene.text);
+      assert.deepEqual(allNodes(scenes[j]).filter(node => node.nodeName === "#text").map(node => node.value),
+        [scene.label, scene.text], id + ": scene out of order or missing");
+      record.expect(scene.label + " " + scene.text);
+    }
     for (const text of [item.native, regionNative, item.placeNative].filter(Boolean)) {
       assert(parts.some(node => attr(node, "lang") === language.tag && node.childNodes.some(n => n.value === text)),
         id + ": missing local script with correct language: " + text);

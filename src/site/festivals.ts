@@ -5,6 +5,7 @@ import religions from "../../data/content/religion-pages.json";
 import states from "../../data/content/states.json" with { type: "json" };
 import country from "../../data/processed/india-country.json";
 import admin from "../map/adminData";
+import { arrangeDial } from "./festivalDial";
 
 const pictures = import.meta.glob<string>("../assets/festivals/*.webp", { eager: true, import: "default" });
 const geometry = country.features[0].geometry as GeoGeometryObjects;
@@ -24,7 +25,11 @@ export const months = Array.from({ length: 12 }, (_, i) => {
   return { start, middle: (start + end) / 2 };
 });
 
-export const festivals = [...entries].sort((a, b) => a.date.localeCompare(b.date)).map(item => {
+const ordered = [...entries].sort((a, b) => a.date.localeCompare(b.date));
+const dates = ordered.map(item => angle(Date.parse(item.date) + day / 2));
+const slots = arrangeDial(dates, ordered.map(item => months[new Date(item.date).getUTCMonth()].middle));
+
+export const festivals = ordered.map((item, index) => {
   const date = new Date(item.date);
   const region = admin.features.find(feature => feature.properties.iso_3166_2 === item.stateId)!;
   const language = languages.find(entry => entry.id === item.languageId)!;
@@ -36,7 +41,7 @@ export const festivals = [...entries].sort((a, b) => a.date.localeCompare(b.date
   const when = year + "년 " + (date.getUTCMonth() + 1) + "월 " + date.getUTCDate() + "일";
   return {
     ...item, when, weekday: "일월화수목금토"[date.getUTCDay()] + "요일",
-    degrees: angle(date.valueOf() + day / 2),
+    degrees: dates[index], slot: slots[index],
     language, regionNative,
     religions: item.religionIds.map(id => religions.find(religion => religion.id === id)!),
     region: region.properties.name_ko, shape: draw(shape) ?? "", center: draw.centroid(shape),

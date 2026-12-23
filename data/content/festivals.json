@@ -12,9 +12,31 @@
       "hinduism"
     ],
     "tradition": "타밀 농경 문화",
-    "summary": "햅쌀이 항아리 밖으로 끓어 넘치면 풍요가 찾아온다고 믿는다. 나흘 동안 태양과 농사를 도운 소에게 감사를 전한다.",
-    "holiday": "첸나이 중앙정부 행정기관",
+    "summary": "타밀 지역에서 나흘간 열리는 수확제다. 곡식을 익게 한 태양과 농사를 도운 소에게 고마움을 전한다.",
+    "scenes": [
+      {
+        "label": "집 앞에서",
+        "text": "쌀가루로 콜람(கோலம்) 무늬를 그리고 갓 수확한 사탕수수와 햅쌀을 놓는다."
+      },
+      {
+        "label": "둘째 날",
+        "text": "항아리에 햅쌀과 우유를 넣어 끓인다. 우유가 넘치면 함께 ‘퐁갈로 퐁갈(பொங்கலோ பொங்கல்)!’을 외치며 풍요를 빈다."
+      },
+      {
+        "label": "셋째 날",
+        "text": "마투 퐁갈(மாட்டுப் பொங்கல்)에는 소를 씻기고 뿔을 색칠한 뒤 꽃목걸이를 걸어 준다."
+      }
+    ],
+    "holiday": "첸나이 중앙정부 행정기관 휴무",
     "sources": [
+      {
+        "title": "인도 해안경비대 · 퐁갈의 농가 풍습",
+        "url": "https://indiancoastguard.gov.in/sites/default/files/201801090825535323078URMI2011.pdf#page=79"
+      },
+      {
+        "title": "인도 관광부 · 퐁갈의 나흘",
+        "url": "https://www.utsav.gov.in/public/view-event/pongal-festival-every-year-1"
+      },
       {
         "title": "인도 정부 · 퐁갈의 의미와 풍습",
         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1599384&lang=2&reg=48"
@@ -26,6 +48,49 @@
       {
         "title": "첸나이 중앙정부 기관 · 2026년 공휴일표",
         "url": "https://mepz.gov.in/wp-content/uploads/2026/01/Holidays_List_2026.pdf"
+      }
+    ]
+  },
+  {
+    "id": "republic",
+    "ko": "공화국의 날",
+    "native": "गणतंत्र दिवस",
+    "en": "Republic Day",
+    "languageId": "hindi",
+    "date": "2026-01-26",
+    "theme": "국가 기념일",
+    "stateId": "IN-DL",
+    "place": "뉴델리",
+    "placeNative": "नई दिल्ली",
+    "religionIds": [],
+    "summary": "1950년 1월 26일, 인도 헌법이 발효되고 인도가 공화국이 된 날을 기념한다. 영국에서 독립한 날은 1947년 8월 15일이다.",
+    "scenes": [
+      {
+        "label": "기념식",
+        "text": "뉴델리의 카르타비아 파트(कर्तव्य पथ)에서 대통령이 주재하는 기념식과 열병식이 열린다."
+      },
+      {
+        "label": "거리 행진",
+        "text": "군악대와 장병들이 행진한다. 각 주와 연방직할지는 지역의 역사와 문화를 대형 행진 차량 위에 재현한다."
+      },
+      {
+        "label": "학교와 마을",
+        "text": "전국 곳곳에서 삼색기를 게양하고 학생들이 행진과 문화 공연에 참여한다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 국방부 · 헌법 시행과 공화국의 날",
+        "url": "https://www.rashtraparv.mod.gov.in/index.php/about-rashtraparv"
+      },
+      {
+        "title": "인도 정부 · 제77회 공화국의 날 기념식",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218369&lang=1&reg=1"
+      },
+      {
+        "title": "인도 중앙정부 · 2026년 공휴일 지침",
+        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
       }
     ]
   },
@@ -44,8 +109,22 @@
       "hinduism"
     ],
     "tradition": "크리슈나 전승",
-    "summary": "서로에게 색가루와 물을 뿌리며 봄을 맞는다. 브린다반에서는 신자들 머리 위로 꽃잎이 쏟아지는 홀리도 열린다.",
-    "holiday": "델리 중앙정부 행정기관",
+    "summary": "겨울을 보내고 봄을 맞는 명절이다. 크리슈나와 라다의 이야기가 전해지는 브라지 일대에서는 마을마다 놀이가 다르다.",
+    "scenes": [
+      {
+        "label": "전날 밤",
+        "text": "홀리카 다한(होलिका दहन)이라 부르는 모닥불을 피우고 이웃과 둘러서서 기도한다."
+      },
+      {
+        "label": "이튿날",
+        "text": "친구의 볼에 굴랄(गुलाल)이라는 색가루를 묻히고 피치카리(पिचकारी)로 색물을 쏜다."
+      },
+      {
+        "label": "브린다반",
+        "text": "사원에서는 신자들 머리 위로 꽃잎을 한꺼번에 뿌리는 ‘꽃의 홀리’도 열린다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
     "sources": [
       {
         "title": "인도 관광부 · 홀리",
@@ -75,8 +154,22 @@
     "religionIds": [
       "buddhism"
     ],
-    "summary": "보름달이 뜨는 날, 부처의 탄생과 깨달음, 열반을 함께 기린다. 사원에서는 무상함을 상징하는 꽃과 지혜를 뜻하는 등을 바친다.",
-    "holiday": "델리 중앙정부 행정기관",
+    "summary": "부처의 탄생과 깨달음, 열반을 함께 기리는 보름날이다. 보드가야는 부처가 보리수 아래에서 깨달음을 얻었다고 전해지는 곳이다.",
+    "scenes": [
+      {
+        "label": "새벽 공양",
+        "text": "사원에 꽃과 등불을 바친다. 시드는 꽃은 무상함을, 어둠을 밝히는 등은 지혜를 뜻한다."
+      },
+      {
+        "label": "독경",
+        "text": "승려들이 경전을 소리 내어 읽고 신자들은 명상하며 부처의 가르침을 되새긴다."
+      },
+      {
+        "label": "관불",
+        "text": "일부 지역에서는 마음을 씻는다는 뜻으로 불상에 물이나 우유를 붓는다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
     "sources": [
       {
         "title": "인도 관광부 · 비하르의 붓다 푸르니마",
@@ -102,10 +195,28 @@
     "religionIds": [
       "islam"
     ],
-    "summary": "예언자 이브라힘의 믿음을 기린다. 델리에서는 아침 일찍 자마 마스지드에 모여 함께 예배를 드리고 축하 인사를 나눈다.",
-    "holiday": "델리 중앙정부 행정기관",
+    "summary": "신의 뜻에 따라 아들을 바치려던 이브라힘이 대신 양을 바쳤다는 전승을 기린다. 인도에서는 바크리드(بقرعید)라고도 한다.",
+    "scenes": [
+      {
+        "label": "아침 예배",
+        "text": "델리에서는 새 옷을 차려입은 사람들이 자마 마스지드 등에 모여 함께 예배를 드린다."
+      },
+      {
+        "label": "희생 의례",
+        "text": "쿠르바니(قربانی)를 지내는 가정에서는 이브라힘의 헌신을 기억하며 염소나 양을 바친다."
+      },
+      {
+        "label": "고기 나눔",
+        "text": "고기를 세 몫으로 나눠 한 몫은 가족과 먹고, 나머지는 친지와 형편이 어려운 이웃에게 전한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
     "note": "달 관측에 따라 5월 27일에서 변경",
     "sources": [
+      {
+        "title": "인도 관광부 · 희생제와 나눔",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-adha"
+      },
       {
         "title": "인도 공영방송 · 델리의 희생제 예배",
         "url": "https://newsonair.gov.in/eid-ul-azha-celebrated-with-religious-fervour-and-due-reverence-across-country-2/"
@@ -129,10 +240,28 @@
       "hinduism"
     ],
     "tradition": "여러 종교가 함께 기념",
-    "summary": "해마다 백성을 찾아온다는 마하발리 왕을 맞으려고 집 앞에 꽃잎으로 푸칼람(പൂക്കളം)이라는 무늬를 만든다.",
-    "holiday": "케랄람 주정부 관공서",
+    "summary": "케랄라에서 열흘간 이어지는 수확제다. 모두가 평등하게 살던 시절의 왕 마하발리가 해마다 백성을 보러 돌아온다고 전해진다.",
+    "scenes": [
+      {
+        "label": "꽃 장식",
+        "text": "집 앞에 꽃잎으로 푸칼람(പൂക്കളം)이라는 무늬를 만든다. 날이 갈수록 색과 모양이 다채로워진다."
+      },
+      {
+        "label": "잔칫상",
+        "text": "사디야(സദ്യ) 때는 넓은 바나나 잎을 접시 삼아 밥과 여러 가지 채소 반찬을 차린다."
+      },
+      {
+        "label": "후식",
+        "text": "쌀이나 렌틸콩 등을 달게 끓인 파야삼(പായസം)을 두세 종류씩 내기도 한다."
+      }
+    ],
+    "holiday": "케랄람 주정부 관공서 휴무",
     "note": "티루오남(തിരുവോണം) 당일 기준",
     "sources": [
+      {
+        "title": "케랄람 관광청 · 오남의 잔칫상",
+        "url": "https://www.keralatourism.org/onam/ona-sadya/sadya"
+      },
       {
         "title": "케랄람 관광청 · 마하발리 전승과 오남",
         "url": "https://www.keralatourism.org/onam/history/mahabali-legend"
@@ -144,6 +273,103 @@
       {
         "title": "주정부 관보 · 2026년 관공서 공휴일표",
         "url": "https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ganesha",
+    "ko": "가네샤 차투르티",
+    "native": "गणेश चतुर्थी",
+    "en": "Ganesh Chaturthi",
+    "languageId": "marathi",
+    "date": "2026-09-14",
+    "theme": "가네샤 탄생제",
+    "stateId": "IN-MH",
+    "place": "뭄바이",
+    "placeNative": "मुंबई",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "마라티 문화권",
+    "summary": "코끼리 머리를 한 신 가네샤의 탄생을 기린다. 힌두교도들은 새 일을 시작할 때 가네샤가 앞길을 가로막는 장애물을 치워 준다고 믿는다.",
+    "scenes": [
+      {
+        "label": "맞이",
+        "text": "뭄바이에서는 집과 동네 제단에 흙으로 빚은 가네샤상을 모시고 매일 찬가를 부른다."
+      },
+      {
+        "label": "공물",
+        "text": "쌀가루 반죽에 코코넛과 비정제 설탕을 넣고 뾰족하게 빚어 찐 모다크(मोदक)를 바친다."
+      },
+      {
+        "label": "배웅",
+        "text": "신상을 메고 행진하며 내년에 다시 와 달라고 외친다. 신상을 물에 담가 보내는 의식이 비사르잔(विसर्जन)이다."
+      }
+    ],
+    "holiday": "마하라슈트라주 지정 공휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 가네샤와 뭄바이의 축제",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+      },
+      {
+        "title": "마하라슈트라 관광청 · 가네샤 차투르티의 의례와 음식",
+        "url": "https://maharashtratourism.gov.in/festivals/ganesh-chaturthi/"
+      },
+      {
+        "title": "마하라슈트라 주정부 관보 · 2026년 공휴일표",
+        "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Whats%20New/Public%20Holidays%202026.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "durga",
+    "ko": "두르가 푸자",
+    "native": "দুর্গাপূজা",
+    "en": "Durga Puja",
+    "languageId": "bengali",
+    "date": "2026-10-19",
+    "theme": "여신의 귀향",
+    "stateId": "IN-WB",
+    "place": "콜카타",
+    "placeNative": "কলকাতা",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "벵골 문화권",
+    "summary": "벵골에서는 악마를 무찌른 여신 두르가를 해마다 네 자녀와 함께 친정을 찾는 딸로도 맞이한다.",
+    "scenes": [
+      {
+        "label": "눈 그리기",
+        "text": "장인들이 강가의 흙으로 여신상을 빚는다. 눈동자를 그려 넣어 신상에 생명을 불어넣는 의식을 치른다."
+      },
+      {
+        "label": "판달 순례",
+        "text": "다크(ঢাক)라는 북소리가 울리면 사람들은 동네마다 다르게 꾸민 임시 예배당 판달(প্যান্ডেল)을 찾아다닌다."
+      },
+      {
+        "label": "마지막 날",
+        "text": "열흘째에는 여신상을 강으로 옮겨 물에 담근다. 신상을 빚었던 흙이 다시 강으로 돌아간다."
+      }
+    ],
+    "holiday": "서벵골주 지정 공휴일",
+    "note": "마하슈타미(মহাষ্টমী) 기준 · 20일과 21일도 공휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 두르가 푸자",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/durga-puja"
+      },
+      {
+        "title": "유네스코 · 콜카타의 두르가 푸자",
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
+      },
+      {
+        "title": "인도 공연예술아카데미 · 두르가의 귀향과 신상 제작",
+        "url": "https://sangeetnatak.gov.in/public/uploads/events/16478869101774.pdf"
+      },
+      {
+        "title": "서벵골 주정부 · 2026년 공휴일표",
+        "url": "https://wb.gov.in/pdf/Holiday-2026.pdf"
       }
     ]
   },
@@ -162,9 +388,27 @@
       "hinduism",
       "jainism"
     ],
-    "summary": "아요디아에서는 라마의 귀환을 기리며 강가에 수많은 등잔을 밝힌다. 자이나교에서는 이날 마하비라의 열반을 기린다.",
-    "holiday": "델리 중앙정부 행정기관",
+    "summary": "집과 거리를 밝히는 닷새간의 빛의 축제다. 아요디아에서는 라마의 귀환을, 자이나교에서는 마하비라의 열반을 기린다.",
+    "scenes": [
+      {
+        "label": "집 앞에서",
+        "text": "집을 깨끗이 청소하고 문 앞 바닥에 색색의 가루로 랑골리(रंगोली) 무늬를 그린다."
+      },
+      {
+        "label": "해가 지면",
+        "text": "흙으로 빚은 등잔 디야(दीया)에 불을 켠다. 아요디아에서는 사라유강 계단을 따라 등불을 늘어놓는다."
+      },
+      {
+        "label": "가족과 이웃",
+        "text": "풍요의 여신 락슈미(लक्ष्मी)에게 기도하는 가정도 있다. 친지들과 달콤한 과자와 선물을 주고받는다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
     "sources": [
+      {
+        "title": "마하라슈트라 관광청 · 디왈리의 전통과 음식",
+        "url": "https://maharashtratourism.gov.in/festivals/diwali/"
+      },
       {
         "title": "인도 관광부 · 아요디아의 등불 축제",
         "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ayodhya-deepotsav-20260"

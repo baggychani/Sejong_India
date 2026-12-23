@@ -30,7 +30,8 @@ const jsonContracts = {
     stateId: technical("대표 지역을 지도에 연결하는 키다. 행정구역의 현재 이름과 링크는 축제별로 검사한다."),
     religionIds: [technical("종교 상세 페이지 연결 키다. 해당 종교명과 링크는 축제별로 검사한다.")],
     place: publicValue(), placeNative: publicValue(),
-    summary: publicValue(), tradition: publicValue(), holiday: publicValue(), note: publicValue(),
+    summary: publicValue(), scenes: [{ label: publicValue(), text: publicValue() }],
+    tradition: publicValue(), holiday: publicValue(), note: publicValue(),
     sources: [{ title: publicValue(), url: publicValue() }],
   } },
   religions: { targets: () => [["bharat/religions", "religion-reference"], ["bharat/map", "religion-reference"]], schema: {

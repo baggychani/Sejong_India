@@ -18,7 +18,7 @@ const ticks = Array.from({ length: days }, (_, i) => {
   return "M" + polar(deg, 225) + "L" + polar(deg, 231);
 }).join("");
 
-function Dial() {
+function Dial({ current }: { current: Festival }) {
   const petal = useId();
   return <svg className="festival-engraving" aria-hidden="true" viewBox="-320 -320 640 640" fill="none" stroke="currentColor">
     <defs>
@@ -35,6 +35,14 @@ function Dial() {
       <circle r="197" /><circle r="222"/><circle r="234"/><circle r="273" strokeDasharray="1 6" strokeWidth="2"/>
     </g>
     <path d={ticks} strokeOpacity=".7" />
+    {festivals.map(item => {
+      const [x, y] = polar(item.degrees, 229);
+      const [endX, endY] = polar(item.slot ?? item.degrees, 273);
+      return <g key={item.id} strokeWidth={item === current ? 2.5 : 1.5}>
+        {item.slot !== null && <path d={`M${x} ${y}L${endX} ${endY}`} />}
+        <circle cx={x} cy={y} r={item === current ? 4.6 : 3.2} fill="currentColor" stroke="#1c1423" />
+      </g>;
+    })}
     {months.map(({ start, middle }, i) => {
       const [x, y] = polar(middle, 210);
       return <g key={i}>
@@ -48,32 +56,42 @@ function Dial() {
   </svg>;
 }
 
+const onDial = festivals.filter(item => item.slot !== null);
+const overflow = festivals.filter(item => item.slot === null);
+
 function Wheel({ current, choose }: { current: Festival; choose: (item: Festival) => void }) {
-  return <div className="festival-wheel" role="group" aria-label="월별 축제 선택">
-    <Dial />
-    <div className="festival-needle" aria-hidden="true" style={{ transform: "rotate(" + current.degrees + "deg)" }} />
-    <div className="festival-sparks" key={current.id} aria-hidden="true">
-      {Array.from({ length: 28 }, (_, i) => {
-        const [x, y] = polar(137.5 * i, 20 + (i % 5) * 2.4);
-        return <i key={i} style={{ left: 50 + x + "%", top: 50 + y + "%", animationDelay: i % 7 * .21 + "s" }} />;
-      })}
+  function option(item: Festival) {
+    const [x, y] = polar(item.slot ?? item.degrees, 42.65);
+    const label = item.ko + " · " + item.native + " · " + item.when;
+    return <button className={item.slot === null ? "festival-extra" : "festival-stop"} type="button" key={item.id}
+      style={item.slot === null ? undefined : { left: 50 + x + "%", top: 50 + y + "%" }}
+      aria-pressed={item === current} aria-label={label} aria-controls="festival-selection"
+      onClick={() => choose(item)} data-festival={item.id}>
+      {item.poster ? <img src={item.poster} alt="" width="80" height="80" draggable="false"/> : item.slot === null ? null : item.ko}
+      <span aria-hidden="true" className={item.slot === null ? "festival-caption" : x > 0 ? "festival-tip to-left" : "festival-tip"}>
+        {item.slot === null && <time dateTime={item.date}>{item.date.slice(5).replace("-", ".")}</time>}
+        {item.ko} <bdi lang={item.language.tag}>{item.native}</bdi>
+      </span>
+    </button>;
+  }
+  return <div className="festival-calendar">
+    <div className="festival-wheel">
+      <Dial current={current} />
+      <div className="festival-needle" aria-hidden="true" style={{ transform: "rotate(" + current.degrees + "deg)" }} />
+      <div className="festival-sparks" key={"sparks-" + current.id} aria-hidden="true">
+        {Array.from({ length: 28 }, (_, i) => {
+          const [x, y] = polar(137.5 * i, 20 + (i % 5) * 2.4);
+          return <i key={i} style={{ left: 50 + x + "%", top: 50 + y + "%", animationDelay: i % 7 * .21 + "s" }} />;
+        })}
+      </div>
+      {current.poster && current.spin
+        ? <FestivalModel key={current.id} name={current.ko} poster={current.poster} spin={current.spin} />
+        : <span className="festival-monogram" lang={current.language.tag}>{current.native}</span>}
+      <div className="festival-orbit" role="group" aria-label="월별 축제 선택">{onDial.map(option)}</div>
     </div>
-    {festivals.map(item => {
-      const [x, y] = polar(item.degrees, 42.65);
-      const label = item.ko + " · " + item.native + " · " + item.when;
-      return <button className="festival-stop" type="button" key={item.id}
-        style={{ left: 50 + x + "%", top: 50 + y + "%" }}
-        aria-pressed={item === current} aria-label={label} aria-controls="festival-selection"
-        onClick={() => choose(item)} data-festival={item.id}>
-        {item.poster ? <img src={item.poster} alt="" width="80" height="80" draggable="false"/> : item.ko}
-        <span aria-hidden="true" className={x > 0 ? "festival-tip to-left" : "festival-tip"}>
-          {item.ko} <bdi lang={item.language.tag}>{item.native}</bdi>
-        </span>
-      </button>;
-    })}
-    {current.poster && current.spin
-      ? <FestivalModel key={current.id} name={current.ko} poster={current.poster} spin={current.spin} />
-      : <span className="festival-monogram" lang={current.language.tag}>{current.native}</span>}
+    {overflow.length > 0 && <div className="festival-grid" role="group" aria-label="같은 달의 다른 축제">
+      {overflow.map(option)}
+    </div>}
   </div>;
 }
 
@@ -96,7 +114,7 @@ function FestivalStory({ item }: { item: Festival }) {
     <header>
       <p className="festival-date"><time dateTime={item.date}>{item.when} {item.weekday}</time>
         <span aria-hidden="true" />{item.theme}</p>
-      <h2>{item.ko}</h2>
+      <h1>{item.ko}</h1>
       <div className="festival-names">
         <bdi lang={item.language.tag}>{item.native}</bdi>
         <Link to={"/bharat/languages/" + item.languageId}>{item.language.ko}</Link>
@@ -104,13 +122,18 @@ function FestivalStory({ item }: { item: Festival }) {
       </div>
     </header>
     <p className="festival-storyline">{item.summary}</p>
+    <dl className="festival-scenes">
+      {item.scenes.map(scene => <div key={scene.label}>
+        <dt>{scene.label}</dt><dd>{scene.text}</dd>
+      </div>)}
+    </dl>
     <dl className="festival-facts">
       <div><dt>대표 지역</dt><dd><Location item={item} /></dd></div>
-      <div><dt>종교·문화</dt><dd>
+      {item.religions.length > 0 && <div><dt>종교·문화</dt><dd>
         {item.religions.map((religion, i) => <Fragment key={religion.id}>{i > 0 && " · "}
           <Link to={"/bharat/religions/" + religion.id}>{religion.ko}</Link></Fragment>)}
         {item.tradition && <span className="festival-tradition">{item.tradition}</span>}
-      </dd></div>
+      </dd></div>}
       <div><dt>공휴일</dt><dd><span>{item.holiday}</span>{item.note && <small>{item.note}</small>}</dd></div>
     </dl>
     <details className="festival-sources">
@@ -121,8 +144,6 @@ function FestivalStory({ item }: { item: Festival }) {
     </details>
   </article>;
 }
-
-const number = (value: number) => String(value).padStart(2, "0");
 
 export function FestivalPage() {
   usePageTitle("축제 · " + siteTitle);
@@ -141,14 +162,6 @@ export function FestivalPage() {
       }
     }}>
     <div className="festival-stage">
-      <div className="festival-bar">
-        <h1><Icon name="map"/> 인도의 축제</h1>
-        <div className="festival-nav">
-          <button type="button" aria-label="이전 축제" onClick={() => step(-1)}><Icon name="arrow" /></button>
-          <span aria-hidden="true">{number(index + 1)} <span>/ {number(festivals.length)}</span></span>
-          <button type="button" aria-label="다음 축제" onClick={() => step(1)}><Icon name="arrow" /></button>
-        </div>
-      </div>
       <Wheel current={current} choose={choose} />
       <div className="festival-selection" id="festival-selection" aria-live="polite">
         <FestivalStory item={current} key={current.id} />

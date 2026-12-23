@@ -1,0 +1,35 @@
+// At the narrowest (290px) dial, 23° leaves ~49px between centres for
+// a 40px target, including its selection ring. Dates arrive in year order.
+const gap = 23;
+const epsilon = 1e-8;
+
+export function arrangeDial(angles: number[], monthCentres: number[]): (number | null)[] {
+  // Pack from both directions, wrapping at New Year. Taking the midpoint
+  // preserves the gap and shares the displacement between neighbours.
+  const n = angles.length;
+  const at = (i: number) => angles[(i + n) % n] + 360 * Math.floor(i / n);
+  if (n * gap <= 360) {
+    const positions = angles.map((angle, i) => {
+      let low = angle;
+      let high = angle;
+      for (let j = 1; j < n; j++) {
+        low = Math.max(low, at(i - j) + j * gap);
+        high = Math.min(high, at(i + j) - j * gap);
+      }
+      return (low + high) / 2;
+    });
+    if (positions.every((a, i) => Math.abs(a - angles[i]) <= gap / 2 + epsilon)) return positions;
+  }
+
+  // In a crowded year, retain one marker per occupied month. Choose the
+  // closest event to the month centre to keep its connector as short as possible.
+  // Other events stay in date order below the dial. Day ticks never move.
+  const closest = new Map<number, number>();
+  monthCentres.forEach((centre, i) => {
+    const prev = closest.get(centre);
+    if (prev === undefined || Math.abs(angles[i] - centre) < Math.abs(angles[prev] - centre)) {
+      closest.set(centre, i);
+    }
+  });
+  return monthCentres.map((centre, i) => closest.get(centre) === i ? centre : null);
+}

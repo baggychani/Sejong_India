@@ -64,10 +64,9 @@ export function FestivalModel({ name, poster, spin }: { name: string; poster: st
   }
 
   const drawing = loaded === "ready" && frame !== 0;
-  const hint = loaded === "failed" ? "다시 시도" : playing ? "일시 정지" : "360°";
   return <button className="festival-model" type="button"
+    aria-busy={loaded === "loading"}
     aria-label={name + (playing ? " 회전 멈추기" : " 돌려 보기")}
-    title="누르거나 좌우로 끌어 돌려 보기 · 방향키로 각도 조절"
     onPointerEnter={event => { if (event.pointerType === "mouse") prepare(); }}
     onPointerDown={event => {
       if (!event.isPrimary || event.button !== 0) return;
@@ -96,11 +95,5 @@ export function FestivalModel({ name, poster, spin }: { name: string; poster: st
     }}>
     <img src={poster} alt="" width="768" height="768" draggable="false" hidden={drawing} />
     <canvas ref={canvas} hidden={!drawing} width={size} height={size} />
-    <span className="festival-turn" aria-hidden="true">
-      <svg viewBox="0 0 28 16" width="27" height="16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M10 12C-4 10 1 3 14 3s18 7 4 9m3-4-4 4 5 2"/>
-      </svg>
-      {loaded === "loading" ? "···" : hint}
-    </span>
   </button>;
 }
