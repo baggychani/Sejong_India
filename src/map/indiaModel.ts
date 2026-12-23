@@ -211,7 +211,8 @@ const adminDetails: DetailRecord[] = admin.features.flatMap((feature) => {
       id,
       eyebrow: kind,
       title: ko,
-      subtitle: [en, hi, content.names?.ta, content.names?.ml, content.names?.kn].filter(Boolean).join(" · "),
+      // 힌디어와 마라티어처럼 주 이름의 표기가 같을 때는 한 번만 보여 준다.
+      subtitle: [...new Set([en, hi, content.names?.ta, content.names?.ml, content.names?.kn, content.names?.te, content.names?.mr])].filter(Boolean).join(" · "),
       description: content.description,
       facts: [
         { label: kind === "주" ? "주도" : "행정 중심지", value: content.capital, note: content.capitalNote },

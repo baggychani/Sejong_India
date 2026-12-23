@@ -59,6 +59,14 @@ export function verifyContentFields(outDir) {
     }
     for (const city of state.majorCities ?? []) record.expect(city);
     const node = nodes.find(node => attr(node, "id") === `state-${state.id}`);
+    if (state.names) {
+      const subtitle = allNodes(node).find(child => attr(child, "class") === "detail-subtitle");
+      const names = subtitle.childNodes.map(child => child.value ?? "").join("").split(" · ");
+      assert.equal(new Set(names).size, names.length, `${state.id}: repeated spelling in subtitle`);
+      for (const [language, name] of Object.entries(state.names)) {
+        if (language !== "ko") assert(names.includes(name), `${state.id}: missing ${language} name in subtitle`);
+      }
+    }
     const labels = allNodes(node).filter(node => node.tagName === "dt").map(node => allNodes(node).filter(child => child.nodeName === "#text").map(child => child.value).join(""));
     assert(["주도", "행정 중심지"].includes(labels[0]), `${state.id}: capital must precede mother tongues`);
     assert.equal(labels.includes("주요도시"), Boolean(state.majorCities?.length), `${state.id}: major cities must be conditional`);
@@ -88,10 +96,18 @@ export function verifyContentFields(outDir) {
         record.expect(item.text);
         const itemText = allNodes(items[index]).filter(child => child.nodeName === "#text").map(child => child.value).join("");
         assert.equal(itemText, item.text, `${state.id}: bullet text must preserve the complete source paragraph`);
-        const keywords = allNodes(items[index]).filter(child => child.tagName === "strong" && attr(child, "class") === "description-keyword");
-        for (const keyword of item.keywords ?? []) {
+        const keywords = item.keywords ?? [];
+        assert(keywords.length >= 1 && keywords.length <= 2, `${state.id}: use one or two keywords per paragraph`);
+        assert.equal(new Set(keywords).size, keywords.length, `${state.id}: duplicate keyword`);
+        const marks = allNodes(items[index]).filter(child => child.tagName === "strong" && attr(child, "class") === "description-keyword");
+        assert.equal(marks.length, keywords.length, `${state.id}: emphasize each keyword only once`);
+        for (const keyword of keywords) {
           assert(keyword && item.text.includes(keyword), `${state.id}: keyword must occur in its paragraph`);
-          assert(keywords.some(child => child.childNodes.map(text => text.value ?? "").join("") === keyword), `${state.id}: missing keyword emphasis: ${keyword}`);
+          const mark = marks.find(child => child.childNodes.map(text => text.value ?? "").join("") === keyword);
+          assert(mark, `${state.id}: missing keyword emphasis: ${keyword}`);
+          const before = items[index].childNodes.slice(0, items[index].childNodes.indexOf(mark));
+          const prefix = before.flatMap(allNodes).filter(child => child.nodeName === "#text").map(child => child.value).join("");
+          assert.equal(prefix.length, item.text.indexOf(keyword), `${state.id}: emphasize the first occurrence of ${keyword}`);
         }
       });
       const siblings = description.parentNode.childNodes.filter(child => child.tagName);

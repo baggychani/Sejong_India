@@ -24,9 +24,12 @@ function operatorName(value: string) {
 function descriptionText(text: string, keywords: string[] = []) {
   if (!keywords.length) return text;
   const pattern = new RegExp(`(${keywords.map(word => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "g");
-  return text.split(pattern).map((part, index) => index % 2
-    ? <strong className="description-keyword" key={index}>{part}</strong>
-    : part);
+  const seen = new Set<string>();
+  return text.split(pattern).map((part, index) => {
+    if (index % 2 === 0 || seen.has(part) || seen.size >= 2) return part;
+    seen.add(part);
+    return <strong className="description-keyword" key={index}>{part}</strong>;
+  });
 }
 
 /** 계절에 따라 옮기는 주도의 표식. 뜻은 툴팁·접근성 이름과 비시각 읽기 경로의 범례로 제공한다. */
