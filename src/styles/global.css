@@ -1,5 +1,6 @@
 :root {
   color-scheme: light;
+  scrollbar-gutter: stable;
   --paper: #fbfaf6;
   --paper-raised: #ffffff;
   --ink: #242f2d;
@@ -11,6 +12,12 @@
   font-family: Pretendard, "Malgun Gothic", "Apple SD Gothic Neo", "Nirmala UI", sans-serif;
   color: var(--ink);
   background: var(--paper);
+}
+
+@supports not (scrollbar-gutter: stable) {
+  :root {
+    overflow-y: scroll;
+  }
 }
 
 * {
