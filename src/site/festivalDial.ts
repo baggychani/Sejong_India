@@ -32,10 +32,12 @@ function pack(angles: number[], gap: number) {
 
 export function arrangeDial(angles: number[], monthCentres: number[], gap = 23): (number | null)[] {
   const positions = pack(angles, gap);
-  if (positions) return positions;
-  // In a crowded year, retain one marker per occupied month. Choose the
-  // closest event to the month centre to keep its connector as short as possible.
-  // Other events stay in date order below the dial. Day ticks never move.
+  return positions ?? monthSlots(angles, monthCentres);
+}
+
+// In a crowded calendar each month opens its own list. Start with the
+// miniature nearest the middle of that month. Day ticks never move.
+function monthSlots(angles: number[], monthCentres: number[]) {
   const closest = new Map<number, number>();
   monthCentres.forEach((centre, i) => {
     const prev = closest.get(centre);
@@ -44,6 +46,29 @@ export function arrangeDial(angles: number[], monthCentres: number[], gap = 23):
     }
   });
   return monthCentres.map((centre, i) => closest.get(centre) === i ? centre : null);
+}
+
+// Project each civil date onto the same month/day scale. A future edition
+// belongs in its actual month, with its own year and weekday in the list.
+export function calendarDial(dates: string[]) {
+  const years = new Set(dates.map(date => Number(date.slice(0, 4))));
+  const year = [...years].find(y => new Date(Date.UTC(y, 1, 29)).getUTCDate() === 29) ?? Number(dates[0].slice(0, 4));
+  const jan = Date.UTC(year, 0, 1);
+  const span = Date.UTC(year + 1, 0, 1) - jan;
+  const day = 86400000;
+  const angle = (time: number) => 360 * (time - jan) / span;
+  const months = Array.from({ length: 12 }, (_, i) => {
+    const start = angle(Date.UTC(year, i, 1));
+    const end = angle(Date.UTC(year, i + 1, 1));
+    return { start, middle: (start + end) / 2 };
+  });
+  const monthNumbers = dates.map(date => Number(date.slice(5, 7)) - 1);
+  const degrees = dates.map((date, i) =>
+    angle(Date.UTC(year, monthNumbers[i], Number(date.slice(8))) + day / 2));
+  const centres = monthNumbers.map(i => months[i].middle);
+  const slots = years.size === 1 ? layoutDial(degrees, centres)
+    : monthSlots(degrees, centres).map(slot => ({ slot, wideSlot: slot, inner: false }));
+  return { days: span / day, months, degrees, slots, monthNumbers };
 }
 
 export function layoutDial(angles: number[], monthCentres: number[]) {

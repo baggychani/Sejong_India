@@ -5,7 +5,7 @@ import { parse, serializeOuter } from "parse5";
 import { readablePage } from "./readable-html.mjs";
 import { geoContains } from "d3-geo";
 import adminData from "../src/map/adminData.ts";
-import { arrangeDial, compactDial, layoutDial, wideDial } from "../src/site/festivalDial.ts";
+import { arrangeDial, calendarDial, compactDial, layoutDial, wideDial } from "../src/site/festivalDial.ts";
 
 const data = name => JSON.parse(readFileSync(`data/content/${name}.json`, "utf8"));
 const normalize = value => String(value).replace(/\s+/g, " ").trim();
@@ -183,16 +183,48 @@ export function verifyContentFields(outDir) {
   const rendered = allNodes(parse(festivalHtml));
   const dates = data("festivals").sort((a, b) => a.date.localeCompare(b.date));
   assert(dates.length && new Set(dates.map(item => item.id)).size === dates.length);
-  assert.equal(new Set(dates.map(item => item.date.slice(0, 4))).size, 1, "each dial covers one year");
+  const calendar = calendarDial(dates.map(item => item.date));
+  const grouped = calendar.slots.some(item => item.slot === null);
+  const leap = calendarDial(["2026-01-29", "2027-01-29", "2028-02-29", "2028-12-31"]);
+  assert.equal(leap.days, 366);
+  assert.equal(leap.degrees[0], leap.degrees[1]);
+  assert(leap.slots[1].slot === null && leap.degrees[2] < leap.months[2].start);
+  for (const [i, angle] of calendar.degrees.entries()) {
+    const month = new Date(dates[i].date).getUTCMonth();
+    assert(angle >= calendar.months[month].start && angle < (calendar.months[month + 1]?.start ?? 360));
+  }
   const buttons = rendered.filter(node => attr(node, "data-festival"));
   assert(!rendered.some(node => ["festival-turn", "festival-bar", "festival-nav"].includes(attr(node, "class"))));
   assert(!attr(rendered.find(node => attr(node, "class") === "festival-model"), "title"));
   // Check the actual CSS positions in addition to exercising clustered dates
   // on either side of New Year and the overflow layout with larger datasets.
-  const ring = buttons.filter(button => attr(button, "class") === "festival-stop");
+  const ring = rendered.filter(button => attr(button, "class") === "festival-stop");
   const extra = buttons.filter(button => attr(button, "class") === "festival-extra");
-  assert(ring.length && ring.length + extra.length === dates.length);
-  assert.equal(Boolean(extra.length), rendered.some(node => attr(node, "class") === "festival-grid"));
+  const panels = rendered.filter(node => attr(node, "class") === "festival-month-dialog");
+  assert(!rendered.some(node => attr(node, "class") === "festival-grid"));
+  assert(ring.length && ring.length - panels.length + extra.length === dates.length);
+  assert.equal(ring.filter(button => attr(button, "data-active") === "true").length, 1);
+  assert.equal(ring.length, grouped ? new Set(calendar.monthNumbers).size : dates.length);
+  assert.equal(Boolean(panels.length), grouped);
+  for (const trigger of ring) {
+    const month = Number(attr(trigger, "data-month"));
+    const members = dates.filter(item => Number(item.date.slice(5, 7)) === month);
+    assert(members.length);
+    if (!grouped || members.length === 1) {
+      assert(members.some(item => item.id === attr(trigger, "data-festival")));
+      continue;
+    }
+    const panel = panels.find(node => attr(node, "id") === attr(trigger, "aria-controls"));
+    assert(panel?.tagName === "dialog" && attr(trigger, "aria-haspopup") === "dialog");
+    assert.equal(attr(panel, "open"), undefined);
+    const choices = allNodes(panel).filter(node => attr(node, "data-festival"));
+    assert.deepEqual(choices.map(node => attr(node, "data-festival")), members.map(item => item.id));
+    assert.deepEqual(allNodes(panel).filter(node => node.tagName === "time").map(node => attr(node, "datetime")),
+      members.map(item => item.date));
+    const count = allNodes(trigger).find(node => attr(node, "class") === "festival-total");
+    assert.equal(Number(count.childNodes[0].value), members.length);
+    assert.equal(attr(trigger, "data-active"), String(choices.some(node => attr(node, "aria-pressed") === "true")));
+  }
   const centres = ring.map(button => {
     const values = [...attr(button, "style").matchAll(/(?:left|top):([.\d]+)%/g)].map(match => Number(match[1]));
     assert.equal(values.length, 2);
@@ -246,7 +278,7 @@ export function verifyContentFields(outDir) {
   }
   assert.deepEqual(layout(Array.from({ length: 45 }, (_, i) => i * 8)).map(item => item.slot), dense);
   const byFestival = new Map(buttons.map(node => [attr(node, "data-festival"), node]));
-  for (const group of [ring, extra]) {
+  for (const group of [ring.filter(node => attr(node, "data-festival")), ...panels.map(panel => allNodes(panel).filter(node => attr(node, "data-festival")))]) {
     const ids = group.map(node => attr(node, "data-festival"));
     assert.deepEqual(ids, dates.filter(item => ids.includes(item.id)).map(item => item.id));
   }
@@ -281,9 +313,13 @@ export function verifyContentFields(outDir) {
     record.expect(regionNative);
     assert.equal(Boolean(item.place), Boolean(item.placeNative), id + ": include the local place name");
     assert(item.sources.length);
-    if (item.theme === "국가 기념일") {
+    if (item.theme === "국가 기념일" || ["외교가의 봄", "망고의 계절", "우르두어의 축제"].includes(item.theme)) {
       assert.deepEqual(item.religionIds, [], id + ": civic holidays should not imply a religious affiliation");
       assert(!record.text.includes("/bharat/religions/"));
+      if (item.theme !== "국가 기념일") {
+        assert(item.tradition, id + ": missing cultural background");
+        record.expect(item.tradition);
+      }
     } else assert(item.religionIds.length, id + ": missing religious background");
     const sceneList = parts.find(node => attr(node, "class") === "festival-scenes");
     assert(item.scenes.length && sceneList?.tagName === "dl", id + ": missing festival scenes");

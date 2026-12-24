@@ -15,6 +15,17 @@
   display: grid;
   align-items: center;
 }
+.festival-page[data-current=lohri] { --wash: 203 73 19; }
+.festival-page[data-current=basant] { --wash: 185 132 22; }
+.festival-page[data-current=tulip] { --wash: 177 39 105; }
+.festival-page[data-current=phool] { --wash: 206 39 103; }
+.festival-page[data-current=fateh] { --wash: 47 95 199; }
+.festival-page[data-current=vaisakhi] { --wash: 187 96 25; }
+.festival-page[data-current=mango] { --wash: 174 131 18; }
+.festival-page[data-current=rakhi] { --wash: 173 49 147; }
+.festival-page[data-current=karwa] { --wash: 178 35 67; }
+.festival-page[data-current=chhath] { --wash: 217 93 35; }
+.festival-page[data-current=rekhta] { --wash: 24 131 141; }
 .festival-page[data-current=christmas] { --wash: 170 38 74; }
 .festival-page[data-current=nanak] { --wash: 14 99 185; }
 .festival-page[data-current=mahavir] { --wash: 157 65 125; }
@@ -92,21 +103,55 @@
   .dial-compact { display: none; }
   .dial-wide { display: inline; }
 }
-.festival-grid {
-  display: grid; gap: 10px; margin-top: 12px;
-  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+.festival-total {
+  position: absolute; right: -4%; bottom: -4%; min-width: 18px; width: 33%;
+  aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
+  box-shadow: 0 0 0 2px #181529; background: #ffda91; color: #29182a;
+  font-weight: 700; font-size: clamp(11px, 2.3cqw, 15px); line-height: 1;
+}
+.festival-month-dialog .festival-month-panel {
+  width: min(424px, 100%); display: flex; flex-direction: column; overflow: hidden;
+  transform-origin: calc(50% + var(--from-x)) calc(50% + var(--from-y));
+}
+.festival-choices {
+  position: relative; padding: 0 14px 14px; overflow: auto; overscroll-behavior: contain;
+  scrollbar-gutter: stable; scrollbar-color: #b09567 transparent; scrollbar-width: thin;
+}
+.festival-month-panel header {
+  flex: none; display: flex; align-items: center;
+  justify-content: space-between; padding: 14px 22px 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.festival-month-panel h2 { margin: 0; color: var(--gold); font-size: 21px; font-weight: 500; }
+.festival-month-panel h2::before { content: "✦"; margin-right: 10px; font-size: 17px; }
+.festival-month-panel header button {
+  border: 1px solid var(--rule); border-radius: 50%; width: 40px; height: 40px; display: grid; place-items: center;
 }
 .festival-page .festival-extra {
-  display: flex; gap: 9px; align-items: center; text-align: left;
-  min-height: 56px; padding: 6px 9px; font-size: 14px; line-height: 1.5;
-  border: 1px solid var(--rule); border-radius: 10px;
+  width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center; gap: 12px; text-align: left; border-radius: 12px;
+  padding: 9px 12px; margin-top: 5px;
 }
-.festival-extra img { width: 42px; height: 42px; }
-.festival-extra:hover { border-color: var(--gold); }
-.festival-extra[aria-pressed=true] { box-shadow: inset 0 0 0 2px var(--gold); background: #463139; }
-.festival-caption { word-break: keep-all; overflow-wrap: anywhere; }
-.festival-caption time { color: var(--soft); margin-right: 6px; font-size: 12px; }
-.festival-caption bdi { display: block; color: var(--gold); font-size: 16px; }
+.festival-extra img { width: clamp(42px, 14vw, 62px); height: auto; filter: drop-shadow(0 4px 5px #0004); }
+.festival-month-panel button:hover, .festival-extra:focus-visible { background: #ffffff0d; }
+.festival-month-panel button:focus-visible { outline-offset: -2px; }
+.festival-extra[aria-pressed=true] { box-shadow: inset 0 0 0 1px var(--gold); background: #ffd47c16; }
+.festival-extra[aria-pressed=true] .festival-caption::before { content: "✓ "; color: var(--gold); }
+.festival-caption { word-break: keep-all; overflow-wrap: anywhere; font-size: 17px; line-height: 1.4; }
+.festival-caption bdi { display: block; color: var(--gold); font-size: 17px; line-height: 1.6; }
+.festival-extra time { font-size: 17px; text-align: right; line-height: 1.55; }
+.festival-extra time span { display: block; font-size: 12px; color: var(--soft); }
+@media (max-width: 465px) {
+  .festival-choices { padding-inline: 9px; scrollbar-gutter: auto; }
+  .festival-month-panel header { padding-inline: 16px; }
+  .festival-page .festival-extra { gap: 9px; padding-inline: 7px; }
+  .festival-caption, .festival-caption bdi { font-size: 15px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .festival-month-dialog[open] .festival-month-panel { animation: festival-unfold .26s cubic-bezier(.2,.73,.29,1); }
+  .festival-month-dialog[open] .festival-extra { animation: festival-appear .35s ease-out both; }
+}
+@keyframes festival-unfold { from { opacity: 0; transform: scale(.7); } }
 .festival-stop {
   position: absolute; width: 12.4%; min-width: 40px; aspect-ratio: 1;
   transform: translate(-50%, -50%); border-radius: 50%; display: grid; place-items: center;
@@ -120,11 +165,11 @@
   display: block; width: 89%; height: auto; position: relative; pointer-events: none;
   transition: transform .3s; filter: drop-shadow(0 2px 2px #0f061c66);
 }
-.festival-stop[aria-pressed=true]::before {
+.festival-stop[data-active=true]::before {
   background: #6b482e; border-color: var(--gold);
   box-shadow: 0 0 0 3px #271a26, 0 0 0 4px var(--gold), 0 0 27px #efb35375;
 }
-.festival-stop[aria-pressed=true]::after {
+.festival-stop[data-active=true]::after {
   content: ""; position: absolute; top: -10px; left: calc(50% - 5px); width: 10px; height: 10px;
   background: var(--gold); border: 2px solid #302031; transform: rotate(45deg); box-sizing: border-box;
 }
@@ -136,14 +181,14 @@
 .festival-tip.to-left { left: auto; right: 112%; }
 .festival-tip bdi { color: var(--gold); margin-left: 6px; font-size: 16px; }
 .festival-stop:is(:hover,:focus-visible) { z-index: 2; }
-.festival-stop[aria-pressed=false]:focus-visible .festival-tip { display: block; }
+.festival-stop:is([data-active=false],[aria-haspopup]):focus-visible .festival-tip { display: block; }
 @media (hover:hover) {
-  .festival-stop[aria-pressed=false]:hover .festival-tip { display: block; }
+  .festival-stop:is([data-active=false],[aria-haspopup]):hover .festival-tip { display: block; }
   .festival-stop:hover::before { border-color: var(--gold); transform: scale(1.06); }
   .festival-stop:hover img { transform: translateY(-5%) scale(1.12); }
 }
 .festival-model, .festival-monogram {
-  position: absolute; inset: 24%; width: 52%; height: 52%; display: grid;
+  position: absolute; inset: 25.5%; width: 49%; height: 49%; display: grid;
   place-items: center; touch-action: pan-y; border-radius: 50%;
   user-select: none; -webkit-user-select: none;
 }
@@ -243,17 +288,17 @@
 .festival-sources:hover { color: var(--gold); }
 /* Keep the document's scrollbar and viewport geometry untouched. The native
    modal covers the viewport and contains wheel and touch scrolling. */
-.festival-source-dialog {
+:is(.festival-source-dialog, .festival-month-dialog) {
   color: var(--text); color-scheme: dark; background: none; border: 0;
   position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
   margin: 0; padding: 24px 16px; overflow: auto; overscroll-behavior: contain;
 }
-.festival-source-dialog[open] { display: flex; }
-.festival-source-dialog::backdrop { background: #040619aa; backdrop-filter: blur(7px); }
-.festival-source-panel {
-  width: min(490px, 100%); margin: auto; max-height: 100%; overflow: auto; overscroll-behavior: contain;
+:is(.festival-source-dialog, .festival-month-dialog)[open] { display: flex; }
+:is(.festival-source-dialog, .festival-month-dialog)::backdrop { background: #040619aa; backdrop-filter: blur(7px); }
+.festival-source-panel { width: min(490px, 100%); padding: 0 26px 12px; }
+:is(.festival-source-panel, .festival-month-panel) {
+  margin: auto; max-height: 100%; overflow: auto; overscroll-behavior: contain;
   border: 1px solid #f2cb855e; border-radius: 22px; box-shadow: 0 22px 90px #030514a8;
-  padding: 0 26px 12px;
   background: radial-gradient(ellipse at 3% 0%, rgb(var(--wash) / .32), transparent 60%),
     linear-gradient(125deg, #20213b, #12152a 85%);
 }
@@ -328,7 +373,7 @@
   .festival-stage { grid-template-columns: 1fr; width: min(100%, 555px); padding: 23px 20px 34px; grid-template-rows: auto auto; }
   .festival-calendar { grid-area: 1/1; width: min(100%, 47svh); min-width: min(100%, 348px); }
   /* The outermost buttons sit near the edge of the small dial. */
-  .festival-stop[aria-pressed=true]::after { top: -7px; width: 8px; height: 8px; left: calc(50% - 4px); }
+  .festival-stop[data-active=true]::after { top: -7px; width: 8px; height: 8px; left: calc(50% - 4px); }
   .festival-selection { grid-area: 2/1; padding-top: 14px; }
   .festival-scenes div { grid-template-columns: 5.8em 1fr; }
   .festival-scenes dt { padding-left: .95em; }

@@ -4627,6 +4627,9 @@
   },
   {
     "id": "IN-DL",
+    "names": {
+      "pa": "ਦਿੱਲੀ"
+    },
     "capital": "뉴델리 / New Delhi",
     "sources": [
       {

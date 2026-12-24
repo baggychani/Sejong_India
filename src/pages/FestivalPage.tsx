@@ -51,13 +51,15 @@ function Dial({ current }: { current: Festival }) {
     </g>
     <path d={ticks} strokeOpacity=".7" />
     {festivals.map(item => {
+      const linked = grouped && current.month === item.month ? current : item;
       const [x, y] = polar(item.degrees, 229);
+      const [startX, startY] = polar(linked.degrees, 229);
       const [endX, endY] = polar(item.slot ?? item.degrees, radius(compactDial, item) / compactScale);
       const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, radius(wideDial, item) / wideScale);
       return <g key={item.id} strokeWidth={item === current ? 2.5 : 1.5}>
         {item.slot !== null && <>
-          <path className="dial-compact" d={`M${x} ${y}L${endX} ${endY}`} />
-          <path className="dial-wide" d={`M${x} ${y}L${wideX} ${wideY}`} />
+          <path className="dial-compact" d={`M${startX} ${startY}L${endX} ${endY}`} />
+          <path className="dial-wide" d={`M${startX} ${startY}L${wideX} ${wideY}`} />
         </>}
         <circle cx={x} cy={y} r={item === current ? 4.6 : 3.2} fill="currentColor" stroke="#1c1423" />
       </g>;
@@ -75,28 +77,95 @@ function Dial({ current }: { current: Festival }) {
   </svg>;
 }
 
-const onDial = festivals.filter(item => item.slot !== null);
-const overflow = festivals.filter(item => item.slot === null);
+const grouped = festivals.some(item => item.slot === null);
+const stops = festivals.filter(item => item.slot !== null).map(marker => ({
+  marker, options: grouped ? festivals.filter(item => item.month === marker.month) : [marker],
+}));
 
-function Wheel({ current, choose }: { current: Festival; choose: (item: Festival) => void }) {
-  function option(item: Festival) {
-    const [x, y] = polar(item.slot ?? item.degrees, radius(compactDial, item) * 100 / 640);
-    const [wideX, wideY] = polar(item.wideSlot ?? item.degrees, radius(wideDial, item) * 100 / 640);
-    const label = item.ko + " · " + item.native + " · " + item.when;
-    return <button className={item.slot === null ? "festival-extra" : "festival-stop"} type="button" key={item.id}
-      style={item.slot === null ? undefined : {
+type Selection = { current: Festival; choose: (item: Festival) => void };
+function label(item: Festival) {
+  return item.ko + " · " + item.native + " · " + item.when;
+}
+
+function CalendarStop({ marker, options, current, choose }: Selection & typeof stops[number]) {
+  const modal = useRef<HTMLDialogElement>(null);
+  const multiple = options.length > 1;
+  const year = options[0].date.slice(0, 4);
+  const sameYear = options.every(item => item.date.startsWith(year));
+  const active = options.includes(current);
+  const cover = active ? current : marker;
+  const month = marker.month + 1 + "월";
+  const id = "festival-month-" + (marker.month + 1);
+  const [x, y] = polar(marker.slot!, radius(compactDial, marker) * 100 / 640);
+  const [wideX, wideY] = polar(marker.wideSlot!, radius(wideDial, marker) * 100 / 640);
+
+  function open(button: HTMLButtonElement) {
+    if (!multiple) return choose(marker);
+    const dialog = modal.current!;
+    const rect = button.getBoundingClientRect();
+    dialog.style.setProperty("--from-x", rect.left + rect.width / 2 - window.innerWidth / 2 + "px");
+    dialog.style.setProperty("--from-y", rect.top + rect.height / 2 - window.innerHeight / 2 + "px");
+    dialog.showModal();
+    const focused = dialog.querySelector<HTMLButtonElement>(active ? '[aria-pressed="true"]' : ".festival-extra");
+    focused?.focus({ preventScroll: true });
+    if (focused) {
+      const list = focused.parentElement!;
+      list.scrollTop = focused.offsetTop - (list.clientHeight - focused.offsetHeight) / 2;
+    }
+  }
+
+  return <>
+    <button className="festival-stop" type="button"
+      style={{
         "--left": 50 + x + "%", "--top": 50 + y + "%",
         "--wide-x": 50 + wideX + "%", "--wide-y": 50 + wideY + "%",
       } as CSSProperties}
-      aria-pressed={item === current} aria-label={label} aria-controls="festival-selection"
-      onClick={() => choose(item)} data-festival={item.id}>
-      {item.poster ? <img src={item.poster} alt="" width="80" height="80" draggable="false"/> : item.slot === null ? null : item.ko}
-      <span aria-hidden="true" className={item.slot === null ? "festival-caption" : x > 0 ? "festival-tip to-left" : "festival-tip"}>
-        {item.slot === null && <time dateTime={item.date}>{item.date.slice(5).replace("-", ".")}</time>}
-        {item.ko} <bdi lang={item.language.tag}>{item.native}</bdi>
+      data-festival={multiple ? undefined : marker.id} data-month={marker.month + 1}
+      data-active={active} aria-pressed={multiple ? undefined : active}
+      aria-haspopup={multiple ? "dialog" : undefined}
+      aria-controls={multiple ? id : "festival-selection"}
+      aria-label={multiple ? month + " 축제 " + options.length + "개" + (active ? " · 선택됨 " + label(current) : "") : label(marker)}
+      onClick={event => open(event.currentTarget)}>
+      <img src={cover.poster} alt="" width="80" height="80" draggable="false"/>
+      {multiple && <span className="festival-total" style={x < 0 ? { left: "-4%", right: "auto" } : undefined} aria-hidden="true">{options.length}</span>}
+      <span aria-hidden="true" className={x > 0 ? "festival-tip to-left" : "festival-tip"}>
+        {multiple ? month + " 축제 " + options.length + "개" : <>{marker.ko} <bdi lang={marker.language.tag}>{marker.native}</bdi></>}
       </span>
-    </button>;
-  }
+    </button>
+    {multiple && <dialog className="festival-month-dialog" ref={modal} id={id} aria-labelledby={id + "-title"}
+      onClick={event => {
+        if (event.currentTarget === event.target) event.currentTarget.close();
+      }}
+      onKeyDown={event => {
+        event.stopPropagation();
+        const keys = ["ArrowUp", "ArrowLeft", "ArrowDown", "ArrowRight"];
+        if (!keys.includes(event.key)) return;
+        event.preventDefault();
+        const buttons = [...event.currentTarget.querySelectorAll<HTMLButtonElement>(".festival-extra")];
+        const at = buttons.findIndex(node => node === document.activeElement);
+        const shift = keys.indexOf(event.key) < 2 ? -1 : 1;
+        buttons[at < 0 ? 0 : (at + shift + buttons.length) % buttons.length].focus();
+      }}>
+      <div className="festival-month-panel">
+        <header>
+          <h2 id={id + "-title"}>{sameYear && year + "년 "}{month}의 축제</h2>
+          <button type="button" aria-label="목록 닫기" onClick={() => modal.current?.close()}><Icon name="close" /></button>
+        </header>
+        <div className="festival-choices">
+          {options.map(item => <button key={item.id} className="festival-extra" type="button"
+            data-festival={item.id} aria-pressed={item === current} aria-label={label(item)} aria-controls="festival-selection"
+            onClick={() => { modal.current?.close(); choose(item); }}>
+            <img src={item.poster} alt="" width="64" height="64" draggable="false"/>
+            <span className="festival-caption">{item.ko}<bdi lang={item.language.tag}>{item.native}</bdi></span>
+            <time dateTime={item.date}><span>{sameYear ? item.weekday : item.date.slice(0, 4) + "년"}</span>{Number(item.date.slice(8))}일</time>
+          </button>)}
+        </div>
+      </div>
+    </dialog>}
+  </>;
+}
+
+function Wheel({ current, choose }: Selection) {
   return <div className="festival-calendar">
     <div className="festival-wheel" data-rings={doubleRing ? 2 : 1}
       style={{ "--compact-scale": compactScale, "--wide-scale": wideScale } as CSSProperties}>
@@ -111,11 +180,10 @@ function Wheel({ current, choose }: { current: Festival; choose: (item: Festival
       {current.poster && current.spin
         ? <FestivalModel key={current.id} name={current.ko} poster={current.poster} spin={current.spin} />
         : <span className="festival-monogram" lang={current.language.tag}>{current.native}</span>}
-      <div className="festival-orbit" role="group" aria-label="월별 축제 선택">{onDial.map(option)}</div>
+      <div className="festival-orbit" role="group" aria-label="월별 축제 선택">
+        {stops.map(stop => <CalendarStop key={stop.marker.id} {...stop} current={current} choose={choose} />)}
+      </div>
     </div>
-    {overflow.length > 0 && <div className="festival-grid" role="group" aria-label="같은 달의 다른 축제">
-      {overflow.map(option)}
-    </div>}
   </div>;
 }
 
@@ -196,10 +264,11 @@ function FestivalStory({ item }: { item: Festival }) {
     </dl>
     <dl className="festival-facts">
       <div><dt>대표 지역</dt><dd><Location item={item} /></dd></div>
-      {item.religions.length > 0 && <div><dt>종교·문화</dt><dd>
+      {(item.religions.length > 0 || item.tradition) && <div><dt>종교·문화</dt><dd>
         {item.religions.map((religion, i) => <Fragment key={religion.id}>{i > 0 && " · "}
           {religion.href ? <Link to={religion.href}>{religion.ko}</Link> : religion.ko}</Fragment>)}
-        {item.tradition && <span className="festival-tradition">{item.tradition}</span>}
+        {item.tradition && (item.religions.length
+          ? <span className="festival-tradition">{item.tradition}</span> : item.tradition)}
       </dd></div>}
       <div><dt>공휴일</dt><dd><span>{item.holiday}</span>{item.note && <small>{item.note}</small>}</dd></div>
     </dl>
@@ -231,7 +300,7 @@ export function FestivalPage() {
     </div>
     <noscript>
       <section className="festival-reference">
-        <p>원형 달력에는 1월부터 12월까지 시계 방향으로 축제를 배치했습니다. 날짜는 각 항목에 적힌 기관의 공휴일 기준이며, 지도에는 축제와 관련된 대표 지역을 표시했습니다.</p>
+        <p>원형 달력에는 1월부터 12월까지 시계 방향으로 축제를 배치했습니다. 날짜는 해당 연도의 공휴일이나 행사 일정 기준이며, 지도에는 대표 지역을 표시했습니다. 선택 휴일은 직원이 지정된 목록에서 골라 쉬는 날입니다.</p>
         {festivals.filter(item => item !== current).map(item => <FestivalStory key={item.id} item={item} />)}
       </section>
     </noscript>
