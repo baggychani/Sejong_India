@@ -257,8 +257,22 @@
     "locationNote": "재단 목록의 도로와 우편번호에 점을 찍었다. 5번지 출입구는 확인하지 못했다. CMR 레이크사이드 캠퍼스와는 다른 곳이다.",
     "homepage": null,
     "label": { "dx": -12, "dy": -12, "anchor": "end", "leader": true },
+    "description": [
+      {
+        "text": "CMR대학교는 2013년 벵갈루루에 설립된 사립 종합대학이다. 대학이 공개한 학부 교과목 목록에는 컴퓨터공학 계열의 한국어 1~3단계와 디자인 전공의 한국어 과목이 실려 있다.",
+        "keywords": ["사립 종합대학", "한국어 1~3단계"]
+      },
+      {
+        "text": "벵갈루루 세종학당은 CMR대학교와 주인도한국문화원이 함께 운영한다. 이 문화원은 주인도 대한민국대사관의 문화·홍보 업무를 맡는 기관으로, 뉴델리에서는 세종학당을 직접 운영한다.",
+        "keywords": ["주인도한국문화원", "뉴델리"]
+      }
+    ],
     "sources": [
-      { "title": "세종학당재단 학당 목록", "url": "https://www.ksif.or.kr/ste/ksf/hkd/ajaxLocalHakdangList_v2.do", "accessed": "2026-11-13" }
+      { "title": "세종학당재단 · 벵갈루루와 뉴델리 세종학당의 유형과 운영기관", "url": "https://www.ksif.or.kr/ste/ksf/hkd/ajaxLocalHakdangList_v2.do", "accessed": "2026-12-24" },
+      { "title": "CMR대학교 · 대학의 설립 배경과 교육 분야", "url": "https://cmr.edu.in/about-cmru/", "accessed": "2026-12-24" },
+      { "title": "인도 대학보조금위원회 · 카르나타카주 사립대학으로서 CMR대학교의 지위", "url": "https://cmr.edu.in/wp-content/uploads/2025/02/Status-of-CMRU-UGC.pdf#page=1", "accessed": "2026-12-24" },
+      { "title": "CMR대학교 · 컴퓨터공학 계열과 디자인 학사과정의 한국어 교과목(5·39쪽)", "url": "https://cmr.edu.in/wp-content/themes/cmr_university/naac/criteria1/consolidated-number-of-courses-offered-by-the-institution.pdf#page=5", "accessed": "2026-12-24" },
+      { "title": "주인도한국문화원 · 주인도 대한민국대사관의 문화·홍보 업무", "url": "https://india.korean-culture.org/en/1274/board/414/read/137681", "accessed": "2026-12-24" }
     ]
   },
   {
