@@ -15,6 +15,13 @@
   display: grid;
   align-items: center;
 }
+@supports (scrollbar-gutter: stable) {
+  .festival-page {
+    width: 100vw;
+    overflow: hidden;
+    scrollbar-gutter: stable;
+  }
+}
 .festival-page[data-current=lohri] { --wash: 203 73 19; }
 .festival-page[data-current=basant] { --wash: 185 132 22; }
 .festival-page[data-current=tulip] { --wash: 177 39 105; }

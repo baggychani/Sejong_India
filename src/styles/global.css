@@ -1,6 +1,5 @@
 :root {
   color-scheme: light;
-  scrollbar-gutter: stable;
   --paper: #fbfaf6;
   --paper-raised: #ffffff;
   --ink: #242f2d;
@@ -37,6 +36,43 @@ a {
 
 .site {
   min-height: 100vh;
+}
+
+#root {
+  container-type: inline-size;
+}
+
+@supports (scrollbar-gutter: stable) {
+  /* Keep the document scrollable and clip only the part behind its scrollbar. */
+  #root {
+    overflow-x: clip;
+  }
+
+  /* The empty column measures the native gutter (zero for overlay scrollbars).
+     Reserve it for content, leaving full-width backgrounds free to reach the edge. */
+  .site {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    width: 100vw;
+  }
+
+  .site::after {
+    content: "";
+    grid-area: 1 / 2;
+    height: 0;
+    overflow: hidden;
+    scrollbar-gutter: stable;
+  }
+
+  .site-header, .site-main {
+    grid-column: 1;
+  }
+
+  .site-header, .india-navigation {
+    width: 100vw;
+    overflow: hidden;
+    scrollbar-gutter: stable;
+  }
 }
 
 .text-button {
@@ -229,6 +265,13 @@ h1 {
 .india-section { position: relative; }
 .india-section.is-collapsed { --india-nav-height: 0px; }
 .india-navigation[hidden] { display: none; }
+@media (max-width: 414px) {
+  .india-section .india-navigation {
+    padding-right: 64px;
+    justify-content: space-between;
+    gap: 0;
+  }
+}
 .india-nav-toggle {
   position: absolute; top: 5px; right: 14px; z-index: 3; width: 38px; height: 34px;
   display: grid; place-items: center; border: 1px solid var(--line); border-radius: 9px;

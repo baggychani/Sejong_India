@@ -90,6 +90,8 @@ const hindi = readablePage(read("bharat/languages/hindi/index.html"), siteUrl);
 for (const word of ["힌디어", "हिन्दी", "Hindi"]) assert(hindi.includes(word));
 const catalog = JSON.parse(readFileSync("data/content/languages.json", "utf8"));
 const languages = readablePage(read("bharat/languages/index.html"), siteUrl);
+assert.equal(languages.split("\n").find(line => line.startsWith("## ")), `## 전체 ${catalog.length}개`,
+  "default language list must start with its group heading and current count");
 for (const language of catalog) {
   assert(languages.includes(language.ko), `missing language: ${language.ko}`);
   assert(languages.includes(`/bharat/languages/${language.id}`), `missing language link: ${language.id}`);

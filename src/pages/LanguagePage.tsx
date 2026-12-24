@@ -40,7 +40,7 @@ export default function LanguagePage() {
   for (const language of languages) {
     if (mode === "constitution" && !language.scheduled) continue;
     if (mode === "classical" && !language.classical) continue;
-    const label = mode === "family" ? families[language.family] : source?.heading ?? "";
+    const label = mode === "family" ? families[language.family] : source?.heading ?? "전체";
     if (!groups.has(label)) groups.set(label, []);
     groups.get(label)!.push(language);
   }
@@ -53,12 +53,12 @@ export default function LanguagePage() {
       </div>
     </header>
     {[...groups].map(([label, entries]) => <section className="language-group" key={label}>
-      {label && <div className="language-group-heading">
-        <h2>{label} <small>{entries.length}{source && "개"}</small></h2>
+      <div className="language-group-heading">
+        <h2>{label} <small>{entries.length}개</small></h2>
         {source && <a href={source.href} target="_blank" rel="noreferrer" aria-label={source.title} title={source.title}>
           <Icon name="link" />
         </a>}
-      </div>}
+      </div>
       <div className="language-grid">
         {entries.map(l => <Link key={l.id} className="language-card" data-family={l.family} to={`/bharat/languages/${l.id}${query}`}>
           {interestLanguageIds.has(l.id) && <span aria-label="관심 언어" role="img" title="관심 언어" className={l.id === "tamil" ? "language-bookmark is-tamil" : "language-bookmark"}>★</span>}
