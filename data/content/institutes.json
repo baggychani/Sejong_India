@@ -16,9 +16,27 @@
     "locationNote": "공식 주소는 라지파트 나가르 4구역 링로드 25A다. 건물 좌표는 확인하지 못했다. 점은 그 구역의 위치이고, 출입구 좌표가 아니다.",
     "homepage": "https://india.korean-culture.org/",
     "label": { "dx": 14, "dy": 16, "anchor": "start", "leader": true },
+    "description": [
+      {
+        "text": "이 학당을 운영하는 주인도한국문화원은 2012년 12월 뉴델리에 문을 열었다. 인도 중등학교에도 한국어 강사와 교재를 지원해 왔다.",
+        "keywords": ["한국어 강사와 교재"]
+      },
+      {
+        "text": "2027년 1학기 초급반 모집 공고에 따르면 평일반과 주말반 모두 주 2회 대면 수업을 한다. 수업 매개어는 영어다.",
+        "keywords": ["주 2회", "영어"]
+      },
+      {
+        "text": "이곳에서 공부한 오베로이 싱 아만딥은 한국어 통역사가 됐다. 2024년에는 세종학당 한국어 말하기 대회에서 대상을 받았다.",
+        "keywords": ["한국어 통역사", "말하기 대회"]
+      }
+    ],
     "sources": [
       { "title": "세종학당재단 학당 목록", "url": "https://www.ksif.or.kr/ste/ksf/hkd/ajaxLocalHakdangList_v2.do", "accessed": "2026-11-13" },
-      { "title": "주인도한국문화원 채용 안내의 주소", "url": "https://india.korean-culture.org/en/1274/board/414/read/116086", "accessed": "2026-11-13" }
+      { "title": "주인도한국문화원 채용 안내의 주소", "url": "https://india.korean-culture.org/en/1274/board/414/read/116086", "accessed": "2026-11-13" },
+      { "title": "문화체육관광부 · 2012년 12월 뉴델리 한국문화원 개원", "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=12486", "accessed": "2026-12-24" },
+      { "title": "주인도한국문화원 · 인도 중등학교 한국어 강사와 교재 지원", "url": "https://india.korean-culture.org/ko/1271/board/127/read/122545", "accessed": "2026-12-24" },
+      { "title": "주인도한국문화원 · 2027년 1학기 초급 한국어 강좌 수업 일정과 매개어", "url": "https://india.korean-culture.org/ko/1697/board/397/read/151159", "accessed": "2026-12-24" },
+      { "title": "세종학당재단 · 2024년 한국어 말하기 대회 대상 수상자 오베로이 싱 아만딥 인터뷰", "url": "https://www.ksif.or.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000071&nttId=9220000006550&pageIndex=1", "accessed": "2026-12-24" }
     ]
   },
   {
