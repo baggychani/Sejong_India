@@ -5,7 +5,7 @@
     "native": "ਲੋਹੜੀ",
     "en": "Lohri",
     "languageId": "punjabi",
-    "date": "2026-01-13",
+    "date": "2027-01-14",
     "theme": "한겨울의 모닥불",
     "stateId": "IN-DL",
     "place": "뉴델리",
@@ -31,9 +31,10 @@
       }
     ],
     "holiday": "델리 중앙정부 지정 공휴일 아님",
+    "note": "날짜는 드리크 판창의 델리 지역 달력 기준",
     "sources": [
       {
-        "title": "델리 관광청 · 로흐리의 날짜와 펀자브 풍습",
+        "title": "델리 관광청 · 펀자브의 모닥불 풍습",
         "url": "https://delhitourism.gov.in/dt/festivals/lohri.html"
       },
       {
@@ -41,8 +42,12 @@
         "url": "https://www.tribuneindia.com/news/delhi/bonfires-beats-and-belonging-capital-embraces-lohri-warmth-amid-chill/"
       },
       {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
+        "title": "드리크 판창 · 2027년 델리의 로흐리",
+        "url": "https://www.drikpanchang.com/calendars/indian/sikh-festivals/lohri/lohri-date-time.html?geoname-id=1273294&year=2027"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
       }
     ]
   },
@@ -52,7 +57,7 @@
     "native": "பொங்கல்",
     "en": "Pongal",
     "languageId": "tamil",
-    "date": "2026-01-15",
+    "date": "2027-01-15",
     "theme": "수확의 명절",
     "stateId": "IN-TN",
     "religionIds": [
@@ -74,7 +79,8 @@
         "text": "마투 퐁갈(மாட்டுப் பொங்கல்)에는 소를 씻기고 뿔을 색칠한 뒤 꽃목걸이를 걸어 준다."
       }
     ],
-    "holiday": "첸나이 중앙정부 행정기관 휴무",
+    "holiday": "타밀나두 주정부 관공서 휴무",
+    "note": "델리 중앙정부 직원에게는 선택 휴일",
     "sources": [
       {
         "title": "인도 해안경비대 · 퐁갈의 농가 풍습",
@@ -93,59 +99,12 @@
         "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/mamallapuram"
       },
       {
-        "title": "첸나이 중앙정부 기관 · 2026년 공휴일표",
-        "url": "https://mepz.gov.in/wp-content/uploads/2026/01/Holidays_List_2026.pdf"
-      }
-    ]
-  },
-  {
-    "id": "basant",
-    "ko": "바산트 판차미",
-    "native": "बसंत पंचमी",
-    "en": "Basant Panchami",
-    "languageId": "hindi",
-    "date": "2026-01-23",
-    "theme": "노란빛 봄맞이",
-    "stateId": "IN-DL",
-    "place": "니자무딘 아울리야 성묘",
-    "placeNative": "निज़ामुद्दीन औलिया दरगाह",
-    "religionIds": [
-      "hinduism",
-      "islam"
-    ],
-    "tradition": "수피 전통",
-    "summary": "북인도에 노란 겨자꽃이 필 무렵 봄을 맞는 날이다. 힌두교의 여신을 기리는 풍습과 델리의 수피 성인에게 꽃을 바치는 전통이 같은 날 이어진다.",
-    "scenes": [
-      {
-        "label": "학문의 여신",
-        "text": "힌두교 신자들은 지식과 음악의 여신 사라스와티(सरस्वती)를 기린다. 여신이 손에 든 현악기가 비나(वीणा)다."
+        "title": "타밀나두 주정부 관보 · 2027년 퐁갈 휴무일",
+        "url": "https://stationeryprinting.tn.gov.in/extraordinary/2026/437_Ex_II_1_2026.pdf#page=1"
       },
       {
-        "label": "꽃을 들고",
-        "text": "델리의 니자무딘 골목은 겨자꽃과 메리골드를 들고 성묘로 향하는 사람들로 붐빈다. 노란 옷을 입고 봄을 맞는 이들이다."
-      },
-      {
-        "label": "봄의 노래",
-        "text": "성묘 안에서는 가수들이 수피 신앙을 노래하는 카왈리(क़व्वाली)를 부른다. 이곳의 봄맞이를 수피 바산트(सूफ़ी बसंत)라고 한다."
-      }
-    ],
-    "holiday": "델리 중앙정부 직원의 선택 휴일",
-    "sources": [
-      {
-        "title": "인디언 익스프레스 · 니자무딘의 2026년 수피 바산트",
-        "url": "https://indianexpress.com/article/cities/delhi/a-sea-of-yellow-marks-basant-panchami-celebrations-at-nizamuddin-auliya-dargah-10491648/"
-      },
-      {
-        "title": "비하르주 정부 · 바산트 판차미와 사라스와티",
-        "url": "https://biharfoundation.bihar.gov.in/know-your-bihar/art-culture/festivals"
-      },
-      {
-        "title": "인도 관광부 · 전통 현악기 비나",
-        "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/amaravati/bobbili-veena"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=5"
       }
     ]
   },
@@ -155,7 +114,7 @@
     "native": "गणतंत्र दिवस",
     "en": "Republic Day",
     "languageId": "hindi",
-    "date": "2026-01-26",
+    "date": "2027-01-26",
     "theme": "국가 기념일",
     "stateId": "IN-DL",
     "place": "뉴델리",
@@ -187,1323 +146,8 @@
         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218369&lang=1&reg=1"
       },
       {
-        "title": "인도 중앙정부 · 2026년 공휴일 지침",
-        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
-      }
-    ]
-  },
-  {
-    "id": "tulip",
-    "ko": "뉴델리 튤립 축제",
-    "native": "ट्यूलिप उत्सव",
-    "en": "New Delhi Tulip Festival",
-    "languageId": "hindi",
-    "date": "2026-02-23",
-    "theme": "외교가의 봄",
-    "stateId": "IN-DL",
-    "place": "차나키야푸리 샨티 파트",
-    "placeNative": "चाणक्यपुरी · शांति पथ",
-    "religionIds": [],
-    "tradition": "뉴델리 시의회 주최 원예 축제",
-    "summary": "뉴델리의 짧은 봄, 각국 대사관이 모여 있는 샨티 파트 양쪽에 튤립이 핀다. 뉴델리 시의회가 거리를 꽃밭으로 꾸미고 산책과 전시를 마련한다.",
-    "scenes": [
-      {
-        "label": "꽃길 산책",
-        "text": "빨강과 노랑, 흰색과 보라색 꽃이 띠를 이룬 길을 걷는다. 한 송이에 두 색이 섞인 튤립도 찾아볼 수 있다."
-      },
-      {
-        "label": "야외 전시",
-        "text": "품종마다 어떻게 생겼는지 비교하고 튤립의 역사와 샨티 파트 주변의 역사적 건축물도 함께 살펴본다."
-      },
-      {
-        "label": "집으로",
-        "text": "샨티 파트 잔디밭과 로디 가든 등지에서는 집에서 키울 수 있는 화분에 심은 튤립도 판매한다."
-      }
-    ],
-    "holiday": "델리 중앙정부 지정 공휴일 아님",
-    "note": "2026년 개막일 기준 · 개화 시기에 따라 일정 변동",
-    "sources": [
-      {
-        "title": "인디언 익스프레스 · 제4회 튤립 축제 개막",
-        "url": "https://indianexpress.com/article/cities/delhi/ndmc-tulip-festival-shanti-path-diplomatic-enclave-10547613/"
-      },
-      {
-        "title": "트리뷴 · 튤립 산책과 전시, 화분 판매",
-        "url": "https://www.tribuneindia.com/news/delhi/riot-of-spring-colour-as-tulip-festival-begins-at-shanti-path-lawn/"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "holi",
-    "ko": "홀리",
-    "native": "होली",
-    "en": "Holi",
-    "languageId": "hindi",
-    "date": "2026-03-04",
-    "theme": "색의 축제",
-    "stateId": "IN-UP",
-    "place": "브린다반",
-    "placeNative": "वृन्दावन",
-    "religionIds": [
-      "hinduism"
-    ],
-    "tradition": "크리슈나 전승",
-    "summary": "겨울을 보내고 봄을 맞는 명절이다. 크리슈나와 라다의 이야기가 전해지는 브라지 일대에서는 마을마다 놀이가 다르다.",
-    "scenes": [
-      {
-        "label": "전날 밤",
-        "text": "홀리카 다한(होलिका दहन)이라 부르는 모닥불을 피우고 이웃과 둘러서서 기도한다."
-      },
-      {
-        "label": "이튿날",
-        "text": "친구의 볼에 굴랄(गुलाल)이라는 색가루를 묻히고 피치카리(पिचकारी)로 색물을 쏜다."
-      },
-      {
-        "label": "브린다반",
-        "text": "사원에서는 신자들 머리 위로 꽃잎을 한꺼번에 뿌리는 ‘꽃의 홀리’도 열린다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 홀리",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/holi"
-      },
-      {
-        "title": "인도 관광부 · 브라지의 꽃잎 홀리",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 델리 공휴일표",
-        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
-      }
-    ]
-  },
-  {
-    "id": "phool",
-    "ko": "풀 왈롱 키 새르",
-    "native": "फूल वालों की सैर",
-    "en": "Phool Walon Ki Sair",
-    "languageId": "hindi",
-    "date": "2026-03-15",
-    "theme": "꽃장수들의 행렬",
-    "stateId": "IN-DL",
-    "place": "메흐라울리",
-    "placeNative": "महरौली",
-    "religionIds": [
-      "hinduism",
-      "islam"
-    ],
-    "tradition": "무굴 시대부터 이어진 델리의 전통",
-    "summary": "‘꽃장수들의 행렬’이라는 뜻이다. 남델리 메흐라울리에서 힌두교도와 무슬림이 함께 꽃을 엮어 두 종교의 성지에 바친다.",
-    "scenes": [
-      {
-        "label": "꽃부채",
-        "text": "꽃장수들이 여러 색의 꽃을 촘촘하게 엮어 커다란 부채 판카(पंखा)를 만들고 꽃줄을 늘어뜨린다."
-      },
-      {
-        "label": "행렬",
-        "text": "전통 관악기 셰나이(शहनाई) 소리를 따라 꽃부채와 꽃으로 엮은 덮개를 들고 거리를 걷는다."
-      },
-      {
-        "label": "두 성지",
-        "text": "수피 성인 바크티야르 카키의 성묘에는 꽃 덮개와 부채를, 요그마야 여신의 사원에는 꽃부채와 꽃양산을 바친다."
-      }
-    ],
-    "holiday": "3월 19일 오후 2시부터 델리 정부 산하 기관 휴무",
-    "note": "2026년 행사 기간 3월 15~21일 · 전년도 가을 행사 연기",
-    "sources": [
-      {
-        "title": "축제 주최 단체 · 꽃부채와 두 성지",
-        "url": "https://phoolwaalonkisair.com/"
-      },
-      {
-        "title": "델리 부지사실 · 메흐라울리의 꽃 행렬",
-        "url": "https://lg.delhi.gov.in/hi/node/8586"
-      },
-      {
-        "title": "트리뷴 · 2026년 행사와 오후 휴무",
-        "url": "https://www.tribuneindia.com/news/delhi/delhi-declares-half-day-holiday-for-phool-walon-ki-sair/"
-      },
-      {
-        "title": "인디언 익스프레스 · 가을 행사 연기와 3월 재개",
-        "url": "https://indianexpress.com/article/cities/delhi/phool-waalon-ki-sair-dda-permission-denied-10585432/"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "fitr",
-    "ko": "이드 알피트르",
-    "native": "عید الفطر",
-    "en": "Eid al-Fitr",
-    "languageId": "urdu",
-    "date": "2026-03-21",
-    "theme": "금식을 마치는 명절",
-    "stateId": "IN-DL",
-    "place": "자마 마스지드",
-    "placeNative": "جامع مسجد",
-    "religionIds": [
-      "islam"
-    ],
-    "summary": "이드 알피트르는 새벽부터 해 질 때까지 금식하는 라마단(رمضان)이 끝난 기쁨을 나누는 날이다. 이드 알아드하(عید الاضحیٰ)는 이브라힘의 헌신을 기리는 희생제다.",
-    "scenes": [
-      {
-        "label": "이웃과 나눔",
-        "text": "명절 예배 전에 형편이 어려운 이웃에게 먹을거리를 나눈다. 이를 자카트 알피트르(زکوٰۃ الفطر)라고 한다."
-      },
-      {
-        "label": "아침 예배",
-        "text": "델리의 자마 마스지드 등에서 함께 예배를 드리고 ‘이드 무바라크(عید مبارک)!’라고 명절 인사를 건넨다."
-      },
-      {
-        "label": "명절 음식",
-        "text": "우유에 가는 국수와 대추야자, 견과류를 넣어 끓인 시르 쿠르마(شیر خرما)를 가족과 손님에게 대접한다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 이드 알피트르의 나눔과 음식",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-fitr"
-      },
-      {
-        "title": "이슬라믹 릴리프 · 명절 예배 전의 기부",
-        "url": "https://islamic-relief.org/zakat/zakat-al-fitr/"
-      },
-      {
-        "title": "인도 공영방송 · 2026년 델리의 이드 예배",
-        "url": "https://newsonair.gov.in/eid-ul-fitr-celebrated-across-country-president-droupadi-murmu-extends-greetings/"
-      },
-      {
-        "title": "인디언 익스프레스 · 시르 쿠르마의 재료",
-        "url": "https://indianexpress.com/article/lifestyle/food-wine/5-types-seviyan-try-eid-al-fitr-9907126/"
-      },
-      {
-        "title": "인도 관광부 · 이드 알아드하와 희생의 의미",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-adha"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일표",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "ramnavami",
-    "ko": "라마 나바미",
-    "native": "राम नवमी",
-    "en": "Ram Navami",
-    "languageId": "hindi",
-    "date": "2026-03-26",
-    "theme": "라마의 탄생",
-    "stateId": "IN-UP",
-    "place": "아요디아",
-    "placeNative": "अयोध्या",
-    "religionIds": [
-      "hinduism"
-    ],
-    "summary": "서사시 『라마야나』의 주인공 라마가 태어난 날을 기린다. 힌두교에서는 라마를 비슈누의 일곱 번째 화신으로 여긴다.",
-    "scenes": [
-      {
-        "label": "강가에서",
-        "text": "라마의 탄생지로 전해지는 아요디아에서는 순례자들이 사라유강(सरयू)에서 몸을 씻고 사원으로 향한다."
-      },
-      {
-        "label": "정오의 빛",
-        "text": "라마 사원에서는 정오에 한 줄기 햇빛이 어린 라마 신상의 이마에 닿는다. 이 의식을 수리야 틸라크(सूर्य तिलक)라고 한다."
-      },
-      {
-        "label": "공물 56가지",
-        "text": "빛이 머물다 지나가면 꽃으로 장식한 사원 안에서 라마에게 56가지 음식을 올린다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "note": "2026년 아요디아 라마 사원의 주요 의식은 3월 27일",
-    "sources": [
-      {
-        "title": "인도 공영방송 · 2026년 아요디아 사원의 의식과 날짜",
-        "url": "https://newsonair.gov.in/ram-navami-celebrations-begin-in-ayodhya-with-devotees-gathering-in-large-numbers/"
-      },
-      {
-        "title": "마하라슈트라주 관광국 · 라마 나바미의 유래",
-        "url": "https://maharashtratourism.gov.in/festivals/ram-navami/"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일표",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "fateh",
-    "ko": "델리 파테 디와스",
-    "native": "ਦਿੱਲੀ ਫ਼ਤਹਿ ਦਿਵਸ",
-    "en": "Delhi Fateh Diwas",
-    "languageId": "punjabi",
-    "date": "2026-03-28",
-    "theme": "붉은 요새의 기억",
-    "stateId": "IN-DL",
-    "place": "붉은 요새",
-    "placeNative": "ਲਾਲ ਕਿਲ੍ਹਾ",
-    "religionIds": [
-      "sikhism"
-    ],
-    "tradition": "시크교 공동체의 역사 기념일",
-    "summary": "독립기념일에 인도 국기가 오르는 붉은 요새에는 시크교 공동체가 기억하는 또 하나의 역사가 있다. 1783년 시크교 군대가 델리에 입성한 일을 기념한다.",
-    "scenes": [
-      {
-        "label": "기념 행진",
-        "text": "시크교 신자들이 델리 입성을 기리는 파테 마르치(ਫ਼ਤਹਿ ਮਾਰਚ)에 참여해 함께 거리를 걷는다."
-      },
-      {
-        "label": "찬가",
-        "text": "붉은 요새 앞에 모여 시크교 경전의 구절에 곡을 붙인 구르바니 키르탄(ਗੁਰਬਾਣੀ ਕੀਰਤਨ)을 듣고 따라 부른다."
-      },
-      {
-        "label": "역사 이야기",
-        "text": "강연과 공연을 통해 바겔 싱(ਬਘੇਲ ਸਿੰਘ) 등 당시 군대를 이끈 인물과 델리의 시크교 사원들이 세워진 배경을 돌아본다."
-      }
-    ],
-    "holiday": "델리 중앙정부 지정 공휴일 아님",
-    "note": "2026년 기념행사 3월 28~29일",
-    "sources": [
-      {
-        "title": "델리 시크교 교육기관 · 제243회 기념행사",
-        "url": "https://sgtbimit.com/events/13/details"
-      },
-      {
-        "title": "트리뷴 · 1783년 델리 입성과 파테 행진",
-        "url": "https://www.tribuneindia.com/news/delhi/gurdwara-panel-holds-fateh-march-in-delhi-495897/"
-      },
-      {
-        "title": "펀자비 트리뷴 · 붉은 요새의 델리 파테 디와스",
-        "url": "https://www.punjabitribuneonline.com/news/delhi/delhi-victory-day-will-be-celebrated-today/"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "mahavir",
-    "ko": "마하비르 탄생일",
-    "native": "महावीर जयंती",
-    "en": "Mahavir Jayanti",
-    "languageId": "hindi",
-    "date": "2026-03-31",
-    "theme": "아힘사의 가르침",
-    "stateId": "IN-BR",
-    "place": "파트나",
-    "placeNative": "पटना",
-    "religionIds": [
-      "jainism"
-    ],
-    "summary": "자이나교에서 해탈의 길을 가르친 스승을 티르탕카라(तीर्थंकर)라고 한다. 이날은 그중 스물네 번째인 마하비르의 탄생을 기린다.",
-    "scenes": [
-      {
-        "label": "수레 행렬",
-        "text": "비하르주 파트나에서는 마하비르상을 수레에 모시고 거리를 행진한다. 이 행렬을 라트 야트라(रथ यात्रा)라고 한다."
-      },
-      {
-        "label": "사원에서",
-        "text": "신자들은 마하비르상을 씻기는 의식인 아비셰크(अभिषेक)를 치르고, 사원에서 명상하거나 이웃을 위한 기부에 참여한다."
-      },
-      {
-        "label": "손바닥의 뜻",
-        "text": "바퀴를 새긴 손바닥은 잠시 멈춰서 내 행동을 돌아보라는 표시다. 어떤 생명도 해치지 않는다는 가르침, 아힘사(अहिंसा)를 담았다."
-      }
-    ],
-    "holiday": "인도 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 파트나의 마하비르 탄생일",
-        "url": "https://utsav.gov.in/view-event/mahavir-jayanti"
-      },
-      {
-        "title": "인도 공영방송 · 마하비르의 삶과 가르침",
-        "url": "https://newsonair.gov.in/mahavir-jayanti-being-celebrated-across-country-today/"
-      },
-      {
-        "title": "자이나교 연구소 · 손바닥과 바퀴의 의미",
-        "url": "https://jainpedia.org/wp-content/uploads/2021/08/IOJ_Discover-Jainism-Book-110521.pdf#page=14"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
-        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf#page=4"
-      }
-    ]
-  },
-  {
-    "id": "goodfriday",
-    "ko": "성금요일",
-    "native": "गुड फ्राइडे",
-    "en": "Good Friday",
-    "languageId": "hindi",
-    "date": "2026-04-03",
-    "theme": "예수의 수난",
-    "stateId": "IN-DL",
-    "place": "뉴델리",
-    "placeNative": "नई दिल्ली",
-    "religionIds": [
-      "christian"
-    ],
-    "summary": "부활절 직전 금요일, 예수가 십자가에 못 박혀 세상을 떠난 일을 기린다. 델리의 성당과 교회에서는 찬송과 침묵의 기도가 이어진다.",
-    "scenes": [
-      {
-        "label": "금식과 금육",
-        "text": "델리 가톨릭 신자들은 나이에 따라 고기를 먹지 않는 금육과 식사량을 줄이는 금식을 지킨다."
-      },
-      {
-        "label": "십자가 경배",
-        "text": "뉴델리 예수성심대성당에서는 조명을 낮춘 가운데 신자들이 십자가 앞에 무릎을 꿇거나 고개를 숙인다."
-      },
-      {
-        "label": "세 시간",
-        "text": "뉴델리의 리뎀션 대성당에서는 정오부터 오후 3시까지 예수가 십자가 위에서 겪은 마지막 세 시간을 묵상한다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "트리뷴 · 2026년 델리의 성금요일 예배",
-        "url": "https://www.tribuneindia.com/news/delhi/in-quiet-reflection-delhi-marks-good-friday-with-prayer-and-pause/"
-      },
-      {
-        "title": "델리 가톨릭 대교구 · 사순 시기 금식과 금육 지침",
-        "url": "https://www.archdiocesedelhi.org/lenten.pdf#page=1"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일표",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "vaisakhi",
-    "ko": "바이사키",
-    "native": "ਵਿਸਾਖੀ",
-    "en": "Vaisakhi",
-    "languageId": "punjabi",
-    "date": "2026-04-14",
-    "theme": "펀자브의 봄 수확제",
-    "stateId": "IN-DL",
-    "place": "방글라 사히브 사원",
-    "placeNative": "ਗੁਰਦੁਆਰਾ ਬੰਗਲਾ ਸਾਹਿਬ",
-    "religionIds": [
-      "sikhism",
-      "hinduism"
-    ],
-    "tradition": "펀자브 문화권",
-    "summary": "펀자브에서 밀을 거두는 봄 명절 바이사키(बैसाखी)는 시크교에서 특별한 의미를 지닌다. 1699년 이날 구루 고빈드 싱이 신앙 공동체 칼사(ਖ਼ਾਲਸਾ)를 세웠다.",
-    "scenes": [
-      {
-        "label": "사원 방문",
-        "text": "델리에서는 가족과 함께 방글라 사히브 같은 구르드와라(ਗੁਰਦੁਆਰਾ)를 찾는다. 시크교 사원에서 기도하고 찬가를 듣는다."
-      },
-      {
-        "label": "공동 식사",
-        "text": "사원의 공동 식당 랑가르(ਲੰਗਰ)에서는 자원봉사자들이 음식을 만들고 방문객들이 한자리에 앉아 식사한다."
-      },
-      {
-        "label": "수확의 춤",
-        "text": "펀자브의 장터에서는 양쪽을 두드리는 북 돌(ਢੋਲ)이 울리면 양팔을 번쩍 들고 어깨를 들썩이는 방그라(ਭੰਗੜਾ) 춤판이 벌어진다."
-      }
-    ],
-    "holiday": "델리 중앙정부 직원의 선택 휴일",
-    "sources": [
-      {
-        "title": "인도 관광부 · 칼사의 탄생과 펀자브의 수확제",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/punjab/vaisakhi-mela-bathinda-april"
-      },
-      {
-        "title": "힌두스탄 타임스 · 델리의 방글라 사히브 방문 풍습",
-        "url": "https://www.hindustantimes.com/htcity/htcity-delhi-junction/baisakhi-special-singer-deep-money-s-festive-memories-include-kurta-turban-visit-to-gurdwarabangla-sahib-in-delh-101776144074350.html"
-      },
-      {
-        "title": "시크교 사원 관리위원회 · 구루 고빈드 싱과 칼사",
-        "url": "https://sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "buddha",
-    "ko": "붓다 푸르니마",
-    "native": "बुद्ध पूर्णिमा",
-    "en": "Buddha Purnima",
-    "languageId": "hindi",
-    "date": "2026-05-01",
-    "theme": "부처를 기리는 보름날",
-    "stateId": "IN-BR",
-    "place": "보드가야",
-    "placeNative": "बोधगया",
-    "religionIds": [
-      "buddhism"
-    ],
-    "summary": "부처의 탄생과 깨달음, 열반을 함께 기리는 보름날이다. 보드가야는 부처가 보리수 아래에서 깨달음을 얻었다고 전해지는 곳이다.",
-    "scenes": [
-      {
-        "label": "새벽 공양",
-        "text": "사원에 꽃과 등불을 바친다. 시드는 꽃은 무상함을, 어둠을 밝히는 등은 지혜를 뜻한다."
-      },
-      {
-        "label": "독경",
-        "text": "승려들이 경전을 소리 내어 읽고 신자들은 명상하며 부처의 가르침을 되새긴다."
-      },
-      {
-        "label": "관불",
-        "text": "일부 지역에서는 마음을 씻는다는 뜻으로 불상에 물이나 우유를 붓는다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 비하르의 붓다 푸르니마",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/bihar/buddha-purnima"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 델리 공휴일표",
-        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
-      }
-    ]
-  },
-  {
-    "id": "eid",
-    "ko": "이드 알아드하",
-    "native": "عید الاضحیٰ",
-    "en": "Eid al-Adha",
-    "languageId": "urdu",
-    "date": "2026-05-28",
-    "theme": "희생제",
-    "stateId": "IN-DL",
-    "place": "자마 마스지드",
-    "placeNative": "جامع مسجد",
-    "religionIds": [
-      "islam"
-    ],
-    "summary": "신의 뜻에 따라 아들을 바치려던 이브라힘이 대신 양을 바쳤다는 전승을 기린다. 인도에서는 바크리드(بقرعید)라고도 한다.",
-    "scenes": [
-      {
-        "label": "아침 예배",
-        "text": "델리에서는 새 옷을 차려입은 사람들이 자마 마스지드 등에 모여 함께 예배를 드린다."
-      },
-      {
-        "label": "희생 의례",
-        "text": "쿠르바니(قربانی)를 지내는 가정에서는 이브라힘의 헌신을 기억하며 염소나 양을 바친다."
-      },
-      {
-        "label": "고기 나눔",
-        "text": "고기를 세 몫으로 나눠 한 몫은 가족과 먹고, 나머지는 친지와 형편이 어려운 이웃에게 전한다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "note": "달 관측에 따라 5월 27일에서 변경",
-    "sources": [
-      {
-        "title": "인도 관광부 · 희생제와 나눔",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-adha"
-      },
-      {
-        "title": "인도 공영방송 · 델리의 희생제 예배",
-        "url": "https://newsonair.gov.in/eid-ul-azha-celebrated-with-religious-fervour-and-due-reverence-across-country-2/"
-      },
-      {
-        "title": "인도 정부 · 2026년 델리 휴일 변경 공지",
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2264081&lang=2&reg=48"
-      }
-    ]
-  },
-  {
-    "id": "muharram",
-    "ko": "무하람",
-    "native": "محرم",
-    "en": "Muharram",
-    "languageId": "urdu",
-    "date": "2026-06-26",
-    "theme": "카르발라의 기억",
-    "stateId": "IN-UP",
-    "place": "러크나우",
-    "placeNative": "لکھنؤ",
-    "religionIds": [
-      "islam"
-    ],
-    "tradition": "러크나우의 시아파 전통",
-    "summary": "무하람은 이슬람력 첫 달이다. 열흘째인 아슈라(عاشورا)에 시아파 신자들은 예언자 무함마드의 외손자 후사인과 동료들을 추모한다. 이들은 680년 카르발라 전투에서 숨졌다.",
-    "scenes": [
-      {
-        "label": "타지야",
-        "text": "러크나우의 장인들은 대나무 틀에 종이를 겹겹이 붙여 후사인의 묘소를 본뜬 타지야(تعزیہ)를 만든다."
-      },
-      {
-        "label": "맨발 행렬",
-        "text": "검은 옷을 입은 추모객들이 맨발로 타지야를 따라 걷는다. 북소리에 맞춰 가슴을 두드리며 슬픔을 표현하기도 한다."
-      },
-      {
-        "label": "행렬의 끝",
-        "text": "길가에서는 행렬을 따라 걷는 이들에게 물과 우유를 건넨다. 탈카토라에 다다르면 타지야를 땅에 묻는다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 공영방송 DD 뉴스 · 무하람과 아슈라의 유래",
-        "url": "https://ddnews.gov.in/the-sacrifice-of-hazrat-imam-hussain-reflects-his-commitment-to-religion-pm-modi/"
-      },
-      {
-        "title": "힌두스탄 타임스 · 러크나우의 타지야 장인들",
-        "url": "https://www.hindustantimes.com/lucknow/lucknow-tazia-makers-give-finishing-touches-to-their-work-as-moharram-approaches/story-5dT1qBopxV69FxpP0U3IwO.html"
-      },
-      {
-        "title": "힌두스탄 타임스 · 러크나우의 아슈라 행렬과 타지야 매장",
-        "url": "https://www.hindustantimes.com/cities/lucknow-news/10th-moharram-thousands-take-part-in-ashura-procession-in-u-p-capital-101660066388318.html"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일표",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "mango",
-    "ko": "델리 망고 축제",
-    "native": "आम महोत्सव",
-    "en": "Delhi Mango Festival",
-    "languageId": "hindi",
-    "date": "2026-07-03",
-    "theme": "망고의 계절",
-    "stateId": "IN-DL",
-    "place": "자낙푸리 딜리 하트",
-    "placeNative": "दिल्ली हाट जनकपुरी",
-    "religionIds": [],
-    "tradition": "델리 관광청 주최 식문화 축제",
-    "summary": "망고가 한창인 여름, 인도 곳곳의 농가에서 키운 망고가 서델리의 장터 딜리 하트에 모인다. 포도알만 한 것부터 파파야만 한 것까지 크기도 제각각이다.",
-    "scenes": [
-      {
-        "label": "품종 비교",
-        "text": "케사르(केसर), 암라팔리(आम्रपाली), 말리카(मल्लिका)처럼 이름이 다른 망고들을 나란히 놓고 색과 모양을 비교한다."
-      },
-      {
-        "label": "장터 구경",
-        "text": "잘 익은 생망고와 망고로 만든 가공식품을 사고, 집에서 직접 길러 볼 묘목도 고른다."
-      },
-      {
-        "label": "먹기 대회",
-        "text": "2026년 행사에는 망고를 얼마나 많이 먹을 수 있는지 겨루는 대회도 마련됐다."
-      }
-    ],
-    "holiday": "델리 중앙정부 지정 공휴일 아님",
-    "note": "제35회 행사 7월 3~5일",
-    "sources": [
-      {
-        "title": "DD 인디아 · 제35회 델리 망고 축제 개막",
-        "url": "https://ddindia.co.in/2026/07/delhi-cm-rekha-gupta-inaugurates-35th-mango-festival-says-fruit-reflects-indias-cultural-identity/"
-      },
-      {
-        "title": "힌두스탄 타임스 · 전시 품종과 행사 일정",
-        "url": "https://www.hindustantimes.com/genesis/delhi-cm-rekha-gupta-launches-ev-subsidy-portal-inaugurates-mango-festival-at-dilli-haat-101783261146239.html"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "independence",
-    "ko": "독립기념일",
-    "native": "स्वतंत्रता दिवस",
-    "en": "Independence Day",
-    "languageId": "hindi",
-    "date": "2026-08-15",
-    "theme": "국가 기념일",
-    "stateId": "IN-DL",
-    "place": "붉은 요새",
-    "placeNative": "लाल क़िला",
-    "religionIds": [],
-    "summary": "1947년 8월 15일, 인도가 영국의 식민 지배에서 벗어난 날을 기린다. 델리에서는 붉은 요새에 삼색기가 오르고 주택가 옥상마다 연이 날아오른다.",
-    "scenes": [
-      {
-        "label": "붉은 요새",
-        "text": "총리가 델리의 붉은 요새인 랄 킬라(लाल क़िला)에서 삼색기를 게양하고 국민에게 연설한다."
-      },
-      {
-        "label": "학교와 거리",
-        "text": "학교에서는 학생들이 애국가요를 부르고 공연을 펼친다. 집집마다 발코니에 작은 국기를 내건다."
-      },
-      {
-        "label": "하늘의 연",
-        "text": "색색의 연(पतंग)을 띄운 뒤 이웃과 연싸움을 벌인다. 서로 줄을 걸어 상대의 연줄을 끊으면 이긴다."
-      }
-    ],
-    "holiday": "인도 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 독립기념일의 역사와 기념식",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/independence-day"
-      },
-      {
-        "title": "델리 관광청 · 국기 게양과 연날리기",
-        "url": "https://delhitourism.gov.in/dt/festivals/independence_day.html"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
-        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf"
-      }
-    ]
-  },
-  {
-    "id": "onam",
-    "ko": "오남",
-    "native": "ഓണം",
-    "en": "Onam",
-    "languageId": "malayalam",
-    "date": "2026-08-26",
-    "theme": "꽃으로 맞는 수확제",
-    "stateId": "IN-KL",
-    "religionIds": [
-      "hinduism"
-    ],
-    "tradition": "여러 종교가 함께 기념",
-    "summary": "케랄라에서 열흘간 이어지는 수확제다. 모두가 평등하게 살던 시절의 왕 마하발리가 해마다 백성을 보러 돌아온다고 전해진다.",
-    "scenes": [
-      {
-        "label": "꽃 장식",
-        "text": "집 앞에 꽃잎으로 푸칼람(പൂക്കളം)이라는 무늬를 만든다. 날이 갈수록 색과 모양이 다채로워진다."
-      },
-      {
-        "label": "잔칫상",
-        "text": "사디야(സദ്യ) 때는 넓은 바나나 잎을 접시 삼아 밥과 여러 가지 채소 반찬을 차린다."
-      },
-      {
-        "label": "후식",
-        "text": "쌀이나 렌틸콩 등을 달게 끓인 파야삼(പായസം)을 두세 종류씩 내기도 한다."
-      }
-    ],
-    "holiday": "케랄람 주정부 관공서 휴무",
-    "note": "티루오남(തിരുവോണം) 당일 기준",
-    "sources": [
-      {
-        "title": "케랄람 관광청 · 오남의 잔칫상",
-        "url": "https://www.keralatourism.org/onam/ona-sadya/sadya"
-      },
-      {
-        "title": "케랄람 관광청 · 마하발리 전승과 오남",
-        "url": "https://www.keralatourism.org/onam/history/mahabali-legend"
-      },
-      {
-        "title": "케랄람 관광청 · 푸칼람",
-        "url": "https://www.keralatourism.org/onam/onam-rituals/ona-pookkalam"
-      },
-      {
-        "title": "주정부 관보 · 2026년 관공서 공휴일표",
-        "url": "https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf"
-      }
-    ]
-  },
-  {
-    "id": "milad",
-    "ko": "무함마드 탄생일",
-    "native": "عید میلاد النبی",
-    "en": "Eid Milad-un-Nabi",
-    "languageId": "urdu",
-    "date": "2026-08-26",
-    "theme": "예언자를 기리는 날",
-    "stateId": "IN-DL",
-    "place": "자마 마스지드",
-    "placeNative": "جامع مسجد",
-    "religionIds": [
-      "islam"
-    ],
-    "summary": "이슬람력 셋째 달, 예언자 무함마드의 탄생을 기념하는 날이다. 델리에서는 밤이 되면 모스크와 골목, 집집마다 매단 등불이 거리를 밝힌다.",
-    "scenes": [
-      {
-        "label": "찬시 낭송",
-        "text": "사람들이 모여 무함마드의 삶과 가르침을 이야기하고, 예언자를 기리는 시 나트(نعت)를 소리 내어 읊는다."
-      },
-      {
-        "label": "거리 행렬",
-        "text": "델리 도심을 지나는 큰 행렬의 종착지는 올드 델리의 모스크 자마 마스지드(جامع مسجد)다."
-      },
-      {
-        "label": "공동 식사",
-        "text": "모스크와 지역 회관에 이웃들이 함께 먹을 음식이 차려진다. 가족과 친구들은 서로 축하 인사를 건네고 선물을 나눈다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 무함마드 탄생일의 찬시와 공동 식사",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-e-milad"
-      },
-      {
-        "title": "인도 공영방송 · 델리 도심에서 자마 마스지드로 가는 행렬",
-        "url": "https://newsonair.gov.in/eid-e-milad-un-nabi-celebrated-across-india/"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일표",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "rakhi",
-    "ko": "락샤 반단",
-    "native": "रक्षा बंधन",
-    "en": "Raksha Bandhan",
-    "languageId": "hindi",
-    "date": "2026-08-28",
-    "theme": "남매의 유대",
-    "stateId": "IN-DL",
-    "place": "키나리 바자르",
-    "placeNative": "किनारी बाज़ार",
-    "religionIds": [
-      "hinduism"
-    ],
-    "tradition": "가족 명절",
-    "summary": "‘보호의 끈’이라는 뜻의 명절이다. 전통적으로 누이나 여동생이 남자 형제의 손목에 장식 실팔찌 라키(राखी)를 묶어 주며 서로의 안녕을 빈다.",
-    "scenes": [
-      {
-        "label": "라키 고르기",
-        "text": "명절이 가까워지면 올드 델리의 키나리 바자르에 색실과 구슬로 장식한 갖가지 라키가 늘어선다."
-      },
-      {
-        "label": "라키 묶기",
-        "text": "집에서는 의식용 접시 탈리(थाली)에 라키와 쌀, 붉은 가루, 과자를 담는다. 이마에 붉은 점을 찍고 손목에 라키를 묶는다."
-      },
-      {
-        "label": "달콤한 답례",
-        "text": "한입 크기로 둥글게 빚은 라두(लड्डू) 같은 과자를 서로 먹여 준다. 라키를 받은 사람은 선물로 마음을 전한다."
-      }
-    ],
-    "holiday": "델리 중앙정부 직원의 선택 휴일",
-    "sources": [
-      {
-        "title": "인도 관광부 · 락샤 반단의 의미와 풍습",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/rakshabandhan"
-      },
-      {
-        "title": "힌두스탄 타임스 · 올드 델리의 라키 시장",
-        "url": "https://www.hindustantimes.com/cities/delhi-news/rakhi-shopping-takes-over-delhi-sadar-kinari-bazaar-are-crowd-pullers-101659618403779.html"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "janmashtami",
-    "ko": "크리슈나 잔마슈타미",
-    "native": "कृष्ण जन्माष्टमी",
-    "en": "Krishna Janmashtami",
-    "languageId": "hindi",
-    "date": "2026-09-04",
-    "theme": "크리슈나의 탄생",
-    "stateId": "IN-UP",
-    "place": "마투라",
-    "placeNative": "मथुरा",
-    "religionIds": [
-      "hinduism"
-    ],
-    "summary": "크리슈나의 탄생지로 전해지는 마투라에서는 밤이 깊을수록 사원이 붐빈다. 신자들이 기다리는 순간은 크리슈나가 태어났다고 하는 자정이다.",
-    "scenes": [
-      {
-        "label": "자정의 소리",
-        "text": "다 함께 찬가를 부르다가 자정이 되면 사원의 종을 울리고 소라 껍데기로 만든 나팔을 분다."
-      },
-      {
-        "label": "아기 요람",
-        "text": "아기 크리슈나 신상을 씻기고 새 옷을 입혀 요람에 눕힌다. 금식하던 사람들은 단 음식을 나눠 먹는다."
-      },
-      {
-        "label": "버터 도둑",
-        "text": "마하라슈트라의 다히 한디(दही हांडी)는 어린 크리슈나가 버터를 훔쳐 먹었다는 이야기에서 유래했다. 서로의 어깨를 딛고 올라가 높이 매단 항아리를 깬다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 마투라의 자정 의식과 소라 나팔",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/krishnotsav-2026"
-      },
-      {
-        "title": "인도 관광부 · 잔마슈타미의 요람과 금식",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/janmashtami"
-      },
-      {
-        "title": "마하라슈트라주 관광국 · 다히 한디와 버터 도둑 이야기",
-        "url": "https://maharashtratourism.gov.in/festivals/dahi-handi/"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일표",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "ganesha",
-    "ko": "가네샤 차투르티",
-    "native": "गणेश चतुर्थी",
-    "en": "Ganesh Chaturthi",
-    "languageId": "marathi",
-    "date": "2026-09-14",
-    "theme": "가네샤 탄생제",
-    "stateId": "IN-MH",
-    "place": "뭄바이",
-    "placeNative": "मुंबई",
-    "religionIds": [
-      "hinduism"
-    ],
-    "tradition": "마라티 문화권",
-    "summary": "코끼리 머리를 한 신 가네샤의 탄생을 기린다. 힌두교도들은 새 일을 시작할 때 가네샤가 앞길을 가로막는 장애물을 치워 준다고 믿는다.",
-    "scenes": [
-      {
-        "label": "맞이",
-        "text": "뭄바이에서는 집과 동네 제단에 흙으로 빚은 가네샤상을 모시고 매일 찬가를 부른다."
-      },
-      {
-        "label": "공물",
-        "text": "쌀가루 반죽에 코코넛과 비정제 설탕을 넣고 뾰족하게 빚어 찐 모다크(मोदक)를 바친다."
-      },
-      {
-        "label": "배웅",
-        "text": "신상을 메고 행진하며 내년에 다시 와 달라고 외친다. 신상을 물에 담가 보내는 의식이 비사르잔(विसर्जन)이다."
-      }
-    ],
-    "holiday": "마하라슈트라주 지정 공휴일",
-    "sources": [
-      {
-        "title": "인도 관광부 · 가네샤와 뭄바이의 축제",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
-      },
-      {
-        "title": "마하라슈트라 관광청 · 가네샤 차투르티의 의례와 음식",
-        "url": "https://maharashtratourism.gov.in/festivals/ganesh-chaturthi/"
-      },
-      {
-        "title": "마하라슈트라 주정부 관보 · 2026년 공휴일표",
-        "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Whats%20New/Public%20Holidays%202026.pdf#page=6"
-      }
-    ]
-  },
-  {
-    "id": "gandhi",
-    "ko": "간디 탄생일",
-    "native": "गांधी जयंती",
-    "en": "Gandhi Jayanti",
-    "languageId": "hindi",
-    "date": "2026-10-02",
-    "theme": "국가 기념일",
-    "stateId": "IN-DL",
-    "place": "라지가트",
-    "placeNative": "राजघाट",
-    "religionIds": [],
-    "summary": "비폭력으로 인도 독립운동을 이끈 마하트마 간디가 1869년 이날 태어났다. 유엔은 그의 생일을 ‘세계 비폭력의 날’로 정했다.",
-    "scenes": [
-      {
-        "label": "헌화",
-        "text": "델리의 라지가트(राजघाट)에서는 간디의 화장터에 세운 검은 대리석 추모단에 꽃을 바친다."
-      },
-      {
-        "label": "공동 기도",
-        "text": "여러 종교의 사람들이 함께 기도하고 간디가 즐겨 듣던 찬가 ‘라구파티 라가브 라자 람(रघुपति राघव राजा राम)’을 부른다."
-      },
-      {
-        "label": "물레의 뜻",
-        "text": "간디는 외국산 옷감 대신 직접 실을 잣고 천을 짜자고 호소했다. 손으로 돌리는 물레 차르카(चरखा)가 자립의 상징이 된 이유다."
-      }
-    ],
-    "holiday": "인도 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 간디 탄생일의 기도와 찬가",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gandhi-jayanti"
-      },
-      {
-        "title": "인도 공영방송 · 라지가트 헌화와 공동 기도",
-        "url": "https://newsonair.gov.in/nation-pays-tribute-to-mahatma-gandhi-and-former-pm-lal-bahadur-shastri-on-their-birth-anniversary/"
-      },
-      {
-        "title": "인도 관광부 · 물레와 자립 운동",
-        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1661264&lang=2&reg=48"
-      },
-      {
-        "title": "유엔 · 세계 비폭력의 날",
-        "url": "https://www.un.org/observances/non-violence-day"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
-        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf"
-      }
-    ]
-  },
-  {
-    "id": "durga",
-    "ko": "두르가 푸자",
-    "native": "দুর্গাপূজা",
-    "en": "Durga Puja",
-    "languageId": "bengali",
-    "date": "2026-10-19",
-    "theme": "여신의 귀향",
-    "stateId": "IN-WB",
-    "place": "콜카타",
-    "placeNative": "কলকাতা",
-    "religionIds": [
-      "hinduism"
-    ],
-    "tradition": "벵골 문화권",
-    "summary": "벵골에서는 악마를 무찌른 여신 두르가를 해마다 네 자녀와 함께 친정을 찾는 딸로도 맞이한다.",
-    "scenes": [
-      {
-        "label": "눈 그리기",
-        "text": "장인들이 강가의 흙으로 여신상을 빚는다. 눈동자를 그려 넣어 신상에 생명을 불어넣는 의식을 치른다."
-      },
-      {
-        "label": "판달 순례",
-        "text": "다크(ঢাক)라는 북소리가 울리면 사람들은 동네마다 다르게 꾸민 임시 예배당 판달(প্যান্ডেল)을 찾아다닌다."
-      },
-      {
-        "label": "마지막 날",
-        "text": "열흘째에는 여신상을 강으로 옮겨 물에 담근다. 신상을 빚었던 흙이 다시 강으로 돌아간다."
-      }
-    ],
-    "holiday": "서벵골주 지정 공휴일",
-    "note": "마하슈타미(মহাষ্টমী) 기준 · 20일과 21일도 공휴일",
-    "sources": [
-      {
-        "title": "인도 관광부 · 두르가 푸자",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/durga-puja"
-      },
-      {
-        "title": "유네스코 · 콜카타의 두르가 푸자",
-        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
-      },
-      {
-        "title": "인도 공연예술아카데미 · 두르가의 귀향과 신상 제작",
-        "url": "https://sangeetnatak.gov.in/public/uploads/events/16478869101774.pdf"
-      },
-      {
-        "title": "서벵골 주정부 · 2026년 공휴일표",
-        "url": "https://wb.gov.in/pdf/Holiday-2026.pdf"
-      }
-    ]
-  },
-  {
-    "id": "dussehra",
-    "ko": "두세라",
-    "native": "दशहरा",
-    "en": "Dussehra",
-    "languageId": "hindi",
-    "date": "2026-10-20",
-    "theme": "라마의 승리",
-    "stateId": "IN-DL",
-    "place": "람릴라 마이단",
-    "placeNative": "रामलीला मैदान",
-    "religionIds": [
-      "hinduism"
-    ],
-    "summary": "서사시 『라마야나』에서 라마가 아내 시타를 납치한 마왕 라바나를 물리친 일을 기린다. 델리의 광장에는 머리가 열 개 달린 라바나 인형이 선다.",
-    "scenes": [
-      {
-        "label": "야외극",
-        "text": "동네마다 배우들이 노래와 춤, 대사로 라마의 모험을 들려준다. 며칠에 걸쳐 이어지는 이 연극을 람릴라(रामलीला)라고 한다."
-      },
-      {
-        "label": "불타는 인형",
-        "text": "라마와 라바나의 마지막 싸움이 끝나면 거대한 라바나 인형에 불을 붙인다. 델리의 람릴라 마이단에서는 불꽃놀이도 펼쳐진다."
-      },
-      {
-        "label": "벵골에서는",
-        "text": "콜카타에서는 이 무렵 두르가 푸자(দুর্গাপূজা)가 막을 내린다. 친정을 찾은 여신을 배웅하며 흙으로 빚은 여신상을 강물에 담근다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "델리 관광청 · 두세라와 라바나 인형 태우기",
-        "url": "https://delhitourism.gov.in/dt/festivals/dussehra.html"
-      },
-      {
-        "title": "유네스코 · 라마야나를 무대에 올리는 람릴라",
-        "url": "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110"
-      },
-      {
-        "title": "유네스코 · 콜카타의 두르가 푸자",
-        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
-      },
-      {
-        "title": "인도 공연예술아카데미 · 두르가의 귀향과 신상 제작",
-        "url": "https://sangeetnatak.gov.in/public/uploads/events/16478869101774.pdf"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일표",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "karwa",
-    "ko": "카르와 차우트",
-    "native": "करवा चौथ",
-    "en": "Karwa Chauth",
-    "languageId": "hindi",
-    "date": "2026-10-29",
-    "theme": "달을 기다리는 날",
-    "stateId": "IN-DL",
-    "place": "라즈파트 나가르",
-    "placeNative": "लाजपत नगर",
-    "religionIds": [
-      "hinduism"
-    ],
-    "tradition": "북인도의 혼인 풍습",
-    "summary": "북인도의 일부 힌두교 가정에서는 아내가 남편의 건강과 장수를 기원하며 해 뜰 때부터 달이 뜰 때까지 물과 음식을 삼간다.",
-    "scenes": [
-      {
-        "label": "장보기",
-        "text": "델리의 라즈파트 나가르 시장에서는 카르와(करवा)라는 작은 물항아리와 금속 체, 팔찌를 고르고 손에 헤나로 무늬를 그린다."
-      },
-      {
-        "label": "저녁 모임",
-        "text": "예복과 장신구를 갖추고 이웃과 둥글게 앉는다. 노래를 부르며 등불과 공물을 담은 접시를 옆 사람에게 돌린다."
-      },
-      {
-        "label": "달이 뜨면",
-        "text": "옥상에 올라가 체 너머로 달을 바라보고 기도한다. 남편이 건네는 음료와 과자를 받아 먹으며 하루의 금식을 마친다."
-      }
-    ],
-    "holiday": "델리 중앙정부 직원의 선택 휴일",
-    "sources": [
-      {
-        "title": "인도 관광부 · 금식과 달맞이 의식",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/karva-chauth"
-      },
-      {
-        "title": "힌두스탄 타임스 · 라즈파트 나가르의 명절 준비",
-        "url": "https://www.hindustantimes.com/cities/delhi-news/karwachauth-merriment-delhi-women-go-all-out-this-year-101665663946133.html"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "diwali",
-    "ko": "디왈리",
-    "native": "दिवाली",
-    "en": "Diwali",
-    "languageId": "hindi",
-    "date": "2026-11-08",
-    "theme": "빛의 축제",
-    "stateId": "IN-UP",
-    "place": "아요디아",
-    "placeNative": "अयोध्या",
-    "religionIds": [
-      "hinduism",
-      "jainism"
-    ],
-    "summary": "집과 거리를 밝히는 닷새간의 빛의 축제다. 아요디아에서는 라마의 귀환을, 자이나교에서는 마하비라의 열반을 기린다.",
-    "scenes": [
-      {
-        "label": "집 앞에서",
-        "text": "집을 깨끗이 청소하고 문 앞 바닥에 색색의 가루로 랑골리(रंगोली) 무늬를 그린다."
-      },
-      {
-        "label": "해가 지면",
-        "text": "흙으로 빚은 등잔 디야(दीया)에 불을 켠다. 아요디아에서는 사라유강 계단을 따라 등불을 늘어놓는다."
-      },
-      {
-        "label": "가족과 이웃",
-        "text": "풍요의 여신 락슈미(लक्ष्मी)에게 기도하는 가정도 있다. 친지들과 달콤한 과자와 선물을 주고받는다."
-      }
-    ],
-    "holiday": "델리 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "마하라슈트라 관광청 · 디왈리의 전통과 음식",
-        "url": "https://maharashtratourism.gov.in/festivals/diwali/"
-      },
-      {
-        "title": "인도 관광부 · 아요디아의 등불 축제",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ayodhya-deepotsav-20260"
-      },
-      {
-        "title": "인도 정부 · 디왈리의 여러 전승",
-        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=2&NoteId=156406&lang=1&reg=6"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 델리 공휴일표",
-        "url": "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf"
-      }
-    ]
-  },
-  {
-    "id": "chhath",
-    "ko": "차트 푸자",
-    "native": "छठ पूजा",
-    "en": "Chhath Puja",
-    "languageId": "hindi",
-    "date": "2026-11-16",
-    "theme": "해넘이와 해맞이",
-    "stateId": "IN-DL",
-    "place": "야무나강 ITO 가트",
-    "placeNative": "यमुना · आईटीओ घाट",
-    "religionIds": [
-      "hinduism"
-    ],
-    "tradition": "비하르·우타르프라데시 동부 전통",
-    "summary": "나흘 동안 태양신 수리야(सूर्य)에게 감사하는 명절이다. 델리에서도 신자들이 야무나강 물가의 계단인 가트(घाट)에 모여 저녁과 이튿날 아침 두 번 해를 맞는다.",
-    "scenes": [
-      {
-        "label": "바구니",
-        "text": "과일과 사탕수수, 밀가루 반죽을 기름에 튀긴 과자 테쿠아(ठेकुआ)를 대나무 바구니에 담아 물가로 가져간다."
-      },
-      {
-        "label": "셋째 날 저녁",
-        "text": "물속에 들어가 서쪽을 향해 선다. 저무는 해를 바라보며 작은 그릇에 담아 온 물을 천천히 따라 바친다."
-      },
-      {
-        "label": "마지막 새벽",
-        "text": "이번에는 동쪽에서 떠오르는 해를 향해 기도한다. 의식을 마친 뒤 금식을 풀고 가족과 이웃에게 공물을 나눠 준다."
-      }
-    ],
-    "holiday": "11월 16일 델리 정부 산하 기관 휴무",
-    "note": "마지막 날 기준 · 델리 중앙정부 직원의 선택 휴일은 11월 15일",
-    "sources": [
-      {
-        "title": "인도 관광부 · 차트 푸자의 나흘",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/chhath-puja"
-      },
-      {
-        "title": "DD 뉴스 · 델리 ITO 가트의 2026년 해맞이",
-        "url": "https://ddnews.gov.in/en/delhi-cm-rekha-gupta-offers-prayers-at-ito-ghat-on-final-day-of-chhath-puja/"
-      },
-      {
-        "title": "델리 정부 · 11월 16일 휴무 공고",
-        "url": "https://delhi.gov.in/sites/default/files/centralized-cos/scan_0008_1.pdf#page=1"
-      },
-      {
-        "title": "인도 통신부 · 2026년 델리 공휴일과 선택 휴일",
-        "url": "https://www.cgca.gov.in/ccadl/list-of-holiday"
-      }
-    ]
-  },
-  {
-    "id": "nanak",
-    "ko": "구루 나나크 탄생일",
-    "native": "ਗੁਰੂ ਨਾਨਕ ਗੁਰਪੁਰਬ",
-    "en": "Guru Nanak Gurpurab",
-    "languageId": "punjabi",
-    "date": "2026-11-24",
-    "theme": "첫 구루를 기리는 날",
-    "stateId": "IN-PB",
-    "place": "암리차르",
-    "placeNative": "ਅੰਮ੍ਰਿਤਸਰ",
-    "religionIds": [
-      "sikhism"
-    ],
-    "summary": "시크교의 창시자이자 첫 스승인 구루 나나크의 탄생을 기린다. 펀자브주 암리차르에서는 황금사원 하르만디르 사히브(ਹਰਿਮੰਦਰ ਸਾਹਿਬ)에 신자들이 모인다.",
-    "scenes": [
-      {
-        "label": "경전 낭독",
-        "text": "아칸드 파트(ਅਖੰਡ ਪਾਠ)는 경전 전체를 약 48시간 동안 쉬지 않고 읽는 의식이다. 여러 사람이 돌아가며 소리 내어 읽는다."
-      },
-      {
-        "label": "거리 행렬",
-        "text": "나가르 키르탄(ਨਗਰ ਕੀਰਤਨ)에서는 경전을 모신 가마를 따라 거리를 걸으며 다 함께 찬가를 부른다."
-      },
-      {
-        "label": "공동 식사",
-        "text": "랑가르(ਲੰਗਰ)에서는 종교나 신분에 관계없이 나란히 앉아 밥을 먹는다. 자원봉사자들이 음식을 만들고 나눈다."
-      }
-    ],
-    "holiday": "인도 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인도 관광부 · 구루 나나크 탄생일과 경전 낭독",
-        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/guru-nanak-jayant"
-      },
-      {
-        "title": "시크교 사원 관리위원회 · 기념일의 행렬과 랑가르",
-        "url": "https://sgpc.net/gurpurbs/"
-      },
-      {
-        "title": "펀자비 트리뷴 · 암리차르의 나가르 키르탄",
-        "url": "https://www.punjabitribuneonline.com/news/amritsar/guru-nanak-gurpurab-nagar-kirtan-organized-from-akal-takht-on-the-occasion-of-guru-nanak-devs-birth-anniversary/"
-      },
-      {
-        "title": "인도 관광부 · 황금사원과 공동 식당",
-        "url": "https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
-        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf#page=4"
-      }
-    ]
-  },
-  {
-    "id": "christmas",
-    "ko": "크리스마스",
-    "native": "বড়দিন",
-    "en": "Christmas",
-    "languageId": "bengali",
-    "date": "2026-12-25",
-    "theme": "콜카타의 성탄절",
-    "stateId": "IN-WB",
-    "place": "콜카타",
-    "placeNative": "কলকাতা",
-    "religionIds": [
-      "christian"
-    ],
-    "tradition": "앵글로인디언 공동체",
-    "summary": "예수의 탄생을 기념하는 크리스마스를 벵골어로는 ‘큰 날’이라는 뜻의 보로딘(বড়দিন)이라고 한다. 콜카타에서는 골목과 빵집도 축제의 무대가 된다.",
-    "scenes": [
-      {
-        "label": "별빛 골목",
-        "text": "붉은 벽돌집이 늘어선 보 배럭스(বো ব্যারাক)에서는 발코니마다 별을 매달고 아기 예수가 누운 구유를 꾸민다."
-      },
-      {
-        "label": "인력거 산타",
-        "text": "이 동네 산타는 두 바퀴 인력거를 타고 등장한다. 사람이 인력거를 끌고 골목을 지나면 산타가 아이들에게 선물을 나눠 준다."
-      },
-      {
-        "label": "이브의 빵집",
-        "text": "크리스마스이브면 유대계 빵집 나훔 앤드 선즈 앞에 긴 줄이 생긴다. 말린 과일이 듬뿍 든 케이크를 사려는 사람들이다."
-      }
-    ],
-    "holiday": "인도 중앙정부 행정기관 휴무",
-    "sources": [
-      {
-        "title": "인디언 익스프레스 · 콜카타의 크리스마스와 보로딘",
-        "url": "https://indianexpress.com/article/research/how-christmas-became-a-citywide-ritual-in-calcutta-10434959/"
-      },
-      {
-        "title": "인도 관광부 · 보 배럭스의 별 장식과 구유",
-        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/kolkata/bow-barracks.html"
-      },
-      {
-        "title": "타임스 오브 인디아 · 인력거를 타는 산타",
-        "url": "https://timesofindia.indiatimes.com/city/kolkata/for-them-christmas-is-bow-barracks-forever/articleshow/11237817.cms"
-      },
-      {
-        "title": "인디언 익스프레스 · 유대계 빵집의 크리스마스",
-        "url": "https://indianexpress.com/article/cities/kolkata/this-bakery-offers-a-taste-of-history-of-cakes-too/"
-      },
-      {
-        "title": "인도 중앙정부 · 2026년 행정기관 공휴일 지침",
-        "url": "https://esic.gov.in/attachments/list_of_holidays/list_of_holidays_1765342424.pdf#page=4"
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
       }
     ]
   },
@@ -1549,6 +193,1501 @@
       {
         "title": "레크타 재단 · 무샤이라와 프로그램",
         "url": "https://jashnerekhta.org/programmes-and-sessions"
+      }
+    ]
+  },
+  {
+    "id": "basant",
+    "ko": "바산트 판차미",
+    "native": "बसंत पंचमी",
+    "en": "Basant Panchami",
+    "languageId": "hindi",
+    "date": "2027-02-11",
+    "theme": "노란빛 봄맞이",
+    "stateId": "IN-DL",
+    "place": "니자무딘 아울리야 성묘",
+    "placeNative": "निज़ामुद्दीन औलिया दरगाह",
+    "religionIds": [
+      "hinduism",
+      "islam"
+    ],
+    "tradition": "수피 전통",
+    "summary": "북인도에 노란 겨자꽃이 필 무렵 봄을 맞는 날이다. 힌두교의 여신을 기리는 풍습과 델리의 수피 성인에게 꽃을 바치는 전통이 같은 날 이어진다.",
+    "scenes": [
+      {
+        "label": "학문의 여신",
+        "text": "힌두교 신자들은 지식과 음악의 여신 사라스와티(सरस्वती)를 기린다. 여신이 손에 든 현악기가 비나(वीणा)다."
+      },
+      {
+        "label": "꽃을 들고",
+        "text": "델리의 니자무딘 골목은 겨자꽃과 메리골드를 들고 성묘로 향하는 사람들로 붐빈다. 노란 옷을 입고 봄을 맞는 이들이다."
+      },
+      {
+        "label": "봄의 노래",
+        "text": "성묘 안에서는 가수들이 수피 신앙을 노래하는 카왈리(क़व्वाली)를 부른다. 이곳의 봄맞이를 수피 바산트(सूफ़ी बसंत)라고 한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 직원의 선택 휴일",
+    "sources": [
+      {
+        "title": "인디언 익스프레스 · 니자무딘의 2026년 수피 바산트",
+        "url": "https://indianexpress.com/article/cities/delhi/a-sea-of-yellow-marks-basant-panchami-celebrations-at-nizamuddin-auliya-dargah-10491648/"
+      },
+      {
+        "title": "비하르주 정부 · 바산트 판차미와 사라스와티",
+        "url": "https://biharfoundation.bihar.gov.in/know-your-bihar/art-culture/festivals"
+      },
+      {
+        "title": "인도 관광부 · 전통 현악기 비나",
+        "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/amaravati/bobbili-veena"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "tulip",
+    "ko": "뉴델리 튤립 축제",
+    "native": "ट्यूलिप उत्सव",
+    "en": "New Delhi Tulip Festival",
+    "languageId": "hindi",
+    "date": "2027-02",
+    "theme": "외교가의 봄",
+    "stateId": "IN-DL",
+    "place": "차나키야푸리 샨티 파트",
+    "placeNative": "चाणक्यपुरी · शांति पथ",
+    "religionIds": [],
+    "tradition": "뉴델리 시의회 주최 원예 축제",
+    "summary": "뉴델리의 짧은 봄, 각국 대사관이 모여 있는 샨티 파트 양쪽에 튤립이 핀다. 뉴델리 시의회가 거리를 꽃밭으로 꾸미고 산책과 전시를 마련한다.",
+    "scenes": [
+      {
+        "label": "꽃길 산책",
+        "text": "빨강과 노랑, 흰색과 보라색 꽃이 띠를 이룬 길을 걷는다. 한 송이에 두 색이 섞인 튤립도 찾아볼 수 있다."
+      },
+      {
+        "label": "야외 전시",
+        "text": "품종마다 어떻게 생겼는지 비교하고 튤립의 역사와 샨티 파트 주변의 역사적 건축물도 함께 살펴본다."
+      },
+      {
+        "label": "집으로",
+        "text": "샨티 파트 잔디밭과 로디 가든 등지에서는 집에서 키울 수 있는 화분에 심은 튤립도 판매한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 지정 공휴일 아님",
+    "note": "튤립이 피는 시기에 따라 개막일이 달라진다.",
+    "sources": [
+      {
+        "title": "인디언 익스프레스 · 제4회 튤립 축제 개막",
+        "url": "https://indianexpress.com/article/cities/delhi/ndmc-tulip-festival-shanti-path-diplomatic-enclave-10547613/"
+      },
+      {
+        "title": "트리뷴 · 튤립 산책과 전시, 화분 판매",
+        "url": "https://www.tribuneindia.com/news/delhi/riot-of-spring-colour-as-tulip-festival-begins-at-shanti-path-lawn/"
+      },
+      {
+        "title": "트리뷴 · 뉴델리 시의회의 2027년 2월 개화 전망",
+        "url": "https://www.tribuneindia.com/news/delhi/ndmc-to-plant-3-39l-tulip-bulbs-across-city/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "shivratri",
+    "ko": "마하 시바라트리",
+    "native": "महाशिवरात्रि",
+    "en": "Maha Shivratri",
+    "languageId": "hindi",
+    "date": "2027-03-06",
+    "theme": "시바의 위대한 밤",
+    "stateId": "IN-DL",
+    "place": "찬드니 초크 가우리 샹카르 사원",
+    "placeNative": "चाँदनी चौक गौरी शंकर मंदिर",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "달이 거의 보이지 않는 밤, 시바를 기리며 해가 뜰 때까지 기도한다. 시바와 파르바티 여신이 이날 혼례를 올렸다는 이야기도 전해진다.",
+    "scenes": [
+      {
+        "label": "사원으로",
+        "text": "올드 델리 찬드니 초크의 가우리 샹카르 사원 앞에는 시바에게 기도를 올리려는 사람들이 길게 줄을 선다."
+      },
+      {
+        "label": "물과 우유",
+        "text": "시바를 상징하는 시바링가(शिवलिंग)에 물이나 우유를 붓고 벨나무 잎을 바친다. 이렇게 씻기는 의식을 아비셰크(अभिषेक)라고 한다."
+      },
+      {
+        "label": "밤샘 기도",
+        "text": "낮 동안 금식한 신자들은 밤에도 잠들지 않고 찬가를 부르거나 ‘옴 나마 시바야(ॐ नमः शिवाय)’를 외며 명상한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 직원의 선택 휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 시바의 밤과 링가를 씻기는 의식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maha-shivratri"
+      },
+      {
+        "title": "마하라슈트라주 관광국 · 결혼 전승과 밤샘 기도",
+        "url": "https://maharashtratourism.gov.in/festivals/mahashivratri/"
+      },
+      {
+        "title": "더 뉴스 밀 · 찬드니 초크의 가우리 샹카르 사원",
+        "url": "https://thenewsmill.com/2026/02/devotees-gather-at-shiva-temples-across-delhi-for-mahashivaratri/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "fitr",
+    "ko": "이드 알피트르",
+    "native": "عید الفطر",
+    "en": "Eid al-Fitr",
+    "languageId": "urdu",
+    "date": "2027-03-10",
+    "theme": "금식을 마치는 명절",
+    "stateId": "IN-DL",
+    "place": "자마 마스지드",
+    "placeNative": "جامع مسجد",
+    "religionIds": [
+      "islam"
+    ],
+    "summary": "이드 알피트르는 새벽부터 해 질 때까지 금식하는 라마단(رمضان)이 끝난 기쁨을 나누는 날이다. 이드 알아드하(عید الاضحیٰ)는 이브라힘의 헌신을 기리는 희생제다.",
+    "scenes": [
+      {
+        "label": "이웃과 나눔",
+        "text": "명절 예배 전에 형편이 어려운 이웃에게 먹을거리를 나눈다. 이를 자카트 알피트르(زکوٰۃ الفطر)라고 한다."
+      },
+      {
+        "label": "아침 예배",
+        "text": "델리의 자마 마스지드 등에서 함께 예배를 드리고 ‘이드 무바라크(عید مبارک)!’라고 명절 인사를 건넨다."
+      },
+      {
+        "label": "명절 음식",
+        "text": "우유에 가는 국수와 대추야자, 견과류를 넣어 끓인 시르 쿠르마(شیر خرما)를 가족과 손님에게 대접한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "note": "달 관측 결과에 따라 인도 정부가 휴일을 조정할 수 있다.",
+    "sources": [
+      {
+        "title": "인도 관광부 · 이드 알피트르의 나눔과 음식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-fitr"
+      },
+      {
+        "title": "이슬라믹 릴리프 · 명절 예배 전의 기부",
+        "url": "https://islamic-relief.org/zakat/zakat-al-fitr/"
+      },
+      {
+        "title": "인도 공영방송 · 2026년 델리의 이드 예배",
+        "url": "https://newsonair.gov.in/eid-ul-fitr-celebrated-across-country-president-droupadi-murmu-extends-greetings/"
+      },
+      {
+        "title": "인디언 익스프레스 · 시르 쿠르마의 재료",
+        "url": "https://indianexpress.com/article/lifestyle/food-wine/5-types-seviyan-try-eid-al-fitr-9907126/"
+      },
+      {
+        "title": "인도 관광부 · 이드 알아드하와 희생의 의미",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-adha"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "holi",
+    "ko": "홀리",
+    "native": "होली",
+    "en": "Holi",
+    "languageId": "hindi",
+    "date": "2027-03-23",
+    "theme": "색의 축제",
+    "stateId": "IN-UP",
+    "place": "브린다반",
+    "placeNative": "वृन्दावन",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "크리슈나 전승",
+    "summary": "겨울을 보내고 봄을 맞는 명절이다. 크리슈나와 라다의 이야기가 전해지는 브라지 일대에서는 마을마다 놀이가 다르다.",
+    "scenes": [
+      {
+        "label": "전날 밤",
+        "text": "홀리카 다한(होलिका दहन)이라 부르는 모닥불을 피우고 이웃과 둘러서서 기도한다."
+      },
+      {
+        "label": "이튿날",
+        "text": "친구의 볼에 굴랄(गुलाल)이라는 색가루를 묻히고 피치카리(पिचकारी)로 색물을 쏜다."
+      },
+      {
+        "label": "브린다반",
+        "text": "사원에서는 신자들 머리 위로 꽃잎을 한꺼번에 뿌리는 ‘꽃의 홀리’도 열린다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 홀리",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/holi"
+      },
+      {
+        "title": "인도 관광부 · 브라지의 꽃잎 홀리",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "goodfriday",
+    "ko": "성금요일",
+    "native": "गुड फ्राइडे",
+    "en": "Good Friday",
+    "languageId": "hindi",
+    "date": "2027-03-26",
+    "theme": "예수의 수난",
+    "stateId": "IN-DL",
+    "place": "뉴델리",
+    "placeNative": "नई दिल्ली",
+    "religionIds": [
+      "christian"
+    ],
+    "summary": "부활절 직전 금요일, 예수가 십자가에 못 박혀 세상을 떠난 일을 기린다. 델리의 성당과 교회에서는 찬송과 침묵의 기도가 이어진다.",
+    "scenes": [
+      {
+        "label": "금식과 금육",
+        "text": "델리 가톨릭 신자들은 나이에 따라 고기를 먹지 않는 금육과 식사량을 줄이는 금식을 지킨다."
+      },
+      {
+        "label": "십자가 경배",
+        "text": "뉴델리 예수성심대성당에서는 조명을 낮춘 가운데 신자들이 십자가 앞에 무릎을 꿇거나 고개를 숙인다."
+      },
+      {
+        "label": "세 시간",
+        "text": "뉴델리의 리뎀션 대성당에서는 정오부터 오후 3시까지 예수가 십자가 위에서 겪은 마지막 세 시간을 묵상한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "트리뷴 · 2026년 델리의 성금요일 예배",
+        "url": "https://www.tribuneindia.com/news/delhi/in-quiet-reflection-delhi-marks-good-friday-with-prayer-and-pause/"
+      },
+      {
+        "title": "델리 가톨릭 대교구 · 사순 시기 금식과 금육 지침",
+        "url": "https://www.archdiocesedelhi.org/lenten.pdf#page=1"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "fateh",
+    "ko": "델리 파테 디와스",
+    "native": "ਦਿੱਲੀ ਫ਼ਤਹਿ ਦਿਵਸ",
+    "en": "Delhi Fateh Diwas",
+    "languageId": "punjabi",
+    "date": "2027-03",
+    "theme": "붉은 요새의 기억",
+    "stateId": "IN-DL",
+    "place": "붉은 요새",
+    "placeNative": "ਲਾਲ ਕਿਲ੍ਹਾ",
+    "religionIds": [
+      "sikhism"
+    ],
+    "tradition": "시크교 공동체의 역사 기념일",
+    "summary": "독립기념일에 인도 국기가 오르는 붉은 요새에는 시크교 공동체가 기억하는 또 하나의 역사가 있다. 1783년 시크교 군대가 델리에 입성한 일을 기념한다.",
+    "scenes": [
+      {
+        "label": "기념 행진",
+        "text": "시크교 신자들이 델리 입성을 기리는 파테 마르치(ਫ਼ਤਹਿ ਮਾਰਚ)에 참여해 함께 거리를 걷는다."
+      },
+      {
+        "label": "찬가",
+        "text": "붉은 요새 앞에 모여 시크교 경전의 구절에 곡을 붙인 구르바니 키르탄(ਗੁਰਬਾਣੀ ਕੀਰਤਨ)을 듣고 따라 부른다."
+      },
+      {
+        "label": "역사 이야기",
+        "text": "강연과 공연을 통해 바겔 싱(ਬਘੇਲ ਸਿੰਘ) 등 당시 군대를 이끈 인물과 델리의 시크교 사원들이 세워진 배경을 돌아본다."
+      }
+    ],
+    "holiday": "델리 중앙정부 지정 공휴일 아님",
+    "note": "붉은 요새 기념행사 일정은 해마다 달라진다.",
+    "sources": [
+      {
+        "title": "델리 시크교 교육기관 · 제243회 기념행사",
+        "url": "https://sgtbimit.com/events/13/details"
+      },
+      {
+        "title": "트리뷴 · 1783년 델리 입성과 파테 행진",
+        "url": "https://www.tribuneindia.com/news/delhi/gurdwara-panel-holds-fateh-march-in-delhi-495897/"
+      },
+      {
+        "title": "펀자비 트리뷴 · 붉은 요새의 델리 파테 디와스",
+        "url": "https://www.punjabitribuneonline.com/news/delhi/delhi-victory-day-will-be-celebrated-today/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "vaisakhi",
+    "ko": "바이사키",
+    "native": "ਵਿਸਾਖੀ",
+    "en": "Vaisakhi",
+    "languageId": "punjabi",
+    "date": "2027-04-14",
+    "theme": "펀자브의 봄 수확제",
+    "stateId": "IN-DL",
+    "place": "방글라 사히브 사원",
+    "placeNative": "ਗੁਰਦੁਆਰਾ ਬੰਗਲਾ ਸਾਹਿਬ",
+    "religionIds": [
+      "sikhism",
+      "hinduism"
+    ],
+    "tradition": "펀자브 문화권",
+    "summary": "펀자브에서 밀을 거두는 봄 명절 바이사키(बैसाखी)는 시크교에서 특별한 의미를 지닌다. 1699년 이날 구루 고빈드 싱이 신앙 공동체 칼사(ਖ਼ਾਲਸਾ)를 세웠다.",
+    "scenes": [
+      {
+        "label": "사원 방문",
+        "text": "델리에서는 가족과 함께 방글라 사히브 같은 구르드와라(ਗੁਰਦੁਆਰਾ)를 찾는다. 시크교 사원에서 기도하고 찬가를 듣는다."
+      },
+      {
+        "label": "공동 식사",
+        "text": "사원의 공동 식당 랑가르(ਲੰਗਰ)에서는 자원봉사자들이 음식을 만들고 방문객들이 한자리에 앉아 식사한다."
+      },
+      {
+        "label": "수확의 춤",
+        "text": "펀자브의 장터에서는 양쪽을 두드리는 북 돌(ਢੋਲ)이 울리면 양팔을 번쩍 들고 어깨를 들썩이는 방그라(ਭੰਗੜਾ) 춤판이 벌어진다."
+      }
+    ],
+    "holiday": "델리 중앙정부 직원의 선택 휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 칼사의 탄생과 펀자브의 수확제",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/punjab/vaisakhi-mela-bathinda-april"
+      },
+      {
+        "title": "힌두스탄 타임스 · 델리의 방글라 사히브 방문 풍습",
+        "url": "https://www.hindustantimes.com/htcity/htcity-delhi-junction/baisakhi-special-singer-deep-money-s-festive-memories-include-kurta-turban-visit-to-gurdwarabangla-sahib-in-delh-101776144074350.html"
+      },
+      {
+        "title": "시크교 사원 관리위원회 · 구루 고빈드 싱과 칼사",
+        "url": "https://sgpc.net/ten-guru-sahibs/guru-gobind-singh-sahib/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "ramnavami",
+    "ko": "라마 나바미",
+    "native": "राम नवमी",
+    "en": "Ram Navami",
+    "languageId": "hindi",
+    "date": "2027-04-15",
+    "theme": "라마의 탄생",
+    "stateId": "IN-UP",
+    "place": "아요디아",
+    "placeNative": "अयोध्या",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "서사시 『라마야나』의 주인공 라마가 태어난 날을 기린다. 힌두교에서는 라마를 비슈누의 일곱 번째 화신으로 여긴다.",
+    "scenes": [
+      {
+        "label": "강가에서",
+        "text": "라마의 탄생지로 전해지는 아요디아에서는 순례자들이 사라유강(सरयू)에서 몸을 씻고 사원으로 향한다."
+      },
+      {
+        "label": "정오의 빛",
+        "text": "라마 사원에서는 정오에 한 줄기 햇빛이 어린 라마 신상의 이마에 닿는다. 이 의식을 수리야 틸라크(सूर्य तिलक)라고 한다."
+      },
+      {
+        "label": "공물 56가지",
+        "text": "빛이 머물다 지나가면 꽃으로 장식한 사원 안에서 라마에게 56가지 음식을 올린다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 공영방송 · 아요디아 라마 사원의 수리야 틸라크",
+        "url": "https://newsonair.gov.in/ram-navami-celebrations-begin-in-ayodhya-with-devotees-gathering-in-large-numbers/"
+      },
+      {
+        "title": "마하라슈트라주 관광국 · 라마 나바미의 유래",
+        "url": "https://maharashtratourism.gov.in/festivals/ram-navami/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "mahavir",
+    "ko": "마하비르 탄생일",
+    "native": "महावीर जयंती",
+    "en": "Mahavir Jayanti",
+    "languageId": "hindi",
+    "date": "2027-04-19",
+    "theme": "아힘사의 가르침",
+    "stateId": "IN-BR",
+    "place": "파트나",
+    "placeNative": "पटना",
+    "religionIds": [
+      "jainism"
+    ],
+    "summary": "자이나교에서 해탈의 길을 가르친 스승을 티르탕카라(तीर्थंकर)라고 한다. 이날은 그중 스물네 번째인 마하비르의 탄생을 기린다.",
+    "scenes": [
+      {
+        "label": "수레 행렬",
+        "text": "비하르주 파트나에서는 마하비르상을 수레에 모시고 거리를 행진한다. 이 행렬을 라트 야트라(रथ यात्रा)라고 한다."
+      },
+      {
+        "label": "사원에서",
+        "text": "신자들은 마하비르상을 씻기는 의식인 아비셰크(अभिषेक)를 치르고, 사원에서 명상하거나 이웃을 위한 기부에 참여한다."
+      },
+      {
+        "label": "손바닥의 뜻",
+        "text": "바퀴를 새긴 손바닥은 잠시 멈춰서 내 행동을 돌아보라는 표시다. 어떤 생명도 해치지 않는다는 가르침, 아힘사(अहिंसा)를 담았다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 파트나의 마하비르 탄생일",
+        "url": "https://utsav.gov.in/view-event/mahavir-jayanti"
+      },
+      {
+        "title": "인도 공영방송 · 마하비르의 삶과 가르침",
+        "url": "https://newsonair.gov.in/mahavir-jayanti-being-celebrated-across-country-today/"
+      },
+      {
+        "title": "자이나교 연구소 · 손바닥과 바퀴의 의미",
+        "url": "https://jainpedia.org/wp-content/uploads/2021/08/IOJ_Discover-Jainism-Book-110521.pdf#page=14"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "eid",
+    "ko": "이드 알아드하",
+    "native": "عید الاضحیٰ",
+    "en": "Eid al-Adha",
+    "languageId": "urdu",
+    "date": "2027-05-17",
+    "theme": "희생제",
+    "stateId": "IN-DL",
+    "place": "자마 마스지드",
+    "placeNative": "جامع مسجد",
+    "religionIds": [
+      "islam"
+    ],
+    "summary": "신의 뜻에 따라 아들을 바치려던 이브라힘이 대신 양을 바쳤다는 전승을 기린다. 인도에서는 바크리드(بقرعید)라고도 한다.",
+    "scenes": [
+      {
+        "label": "아침 예배",
+        "text": "델리에서는 새 옷을 차려입은 사람들이 자마 마스지드 등에 모여 함께 예배를 드린다."
+      },
+      {
+        "label": "희생 의례",
+        "text": "쿠르바니(قربانی)를 지내는 가정에서는 이브라힘의 헌신을 기억하며 염소나 양을 바친다."
+      },
+      {
+        "label": "고기 나눔",
+        "text": "고기를 세 몫으로 나눠 한 몫은 가족과 먹고, 나머지는 친지와 형편이 어려운 이웃에게 전한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "note": "달 관측 결과에 따라 인도 정부가 휴일을 조정할 수 있다.",
+    "sources": [
+      {
+        "title": "인도 관광부 · 희생제와 나눔",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-ul-adha"
+      },
+      {
+        "title": "인도 공영방송 · 델리의 희생제 예배",
+        "url": "https://newsonair.gov.in/eid-ul-azha-celebrated-with-religious-fervour-and-due-reverence-across-country-2/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "buddha",
+    "ko": "붓다 푸르니마",
+    "native": "बुद्ध पूर्णिमा",
+    "en": "Buddha Purnima",
+    "languageId": "hindi",
+    "date": "2027-05-20",
+    "theme": "부처를 기리는 보름날",
+    "stateId": "IN-BR",
+    "place": "보드가야",
+    "placeNative": "बोधगया",
+    "religionIds": [
+      "buddhism"
+    ],
+    "summary": "부처의 탄생과 깨달음, 열반을 함께 기리는 보름날이다. 보드가야는 부처가 보리수 아래에서 깨달음을 얻었다고 전해지는 곳이다.",
+    "scenes": [
+      {
+        "label": "새벽 공양",
+        "text": "사원에 꽃과 등불을 바친다. 시드는 꽃은 무상함을, 어둠을 밝히는 등은 지혜를 뜻한다."
+      },
+      {
+        "label": "독경",
+        "text": "승려들이 경전을 소리 내어 읽고 신자들은 명상하며 부처의 가르침을 되새긴다."
+      },
+      {
+        "label": "관불",
+        "text": "일부 지역에서는 마음을 씻는다는 뜻으로 불상에 물이나 우유를 붓는다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 비하르의 붓다 푸르니마",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/bihar/buddha-purnima"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "muharram",
+    "ko": "무하람",
+    "native": "محرم",
+    "en": "Muharram",
+    "languageId": "urdu",
+    "date": "2027-06-16",
+    "theme": "카르발라의 기억",
+    "stateId": "IN-UP",
+    "place": "러크나우",
+    "placeNative": "لکھنؤ",
+    "religionIds": [
+      "islam"
+    ],
+    "tradition": "러크나우의 시아파 전통",
+    "summary": "무하람은 이슬람력 첫 달이다. 열흘째인 아슈라(عاشورا)에 시아파 신자들은 예언자 무함마드의 외손자 후사인과 동료들을 추모한다. 이들은 680년 카르발라 전투에서 숨졌다.",
+    "scenes": [
+      {
+        "label": "타지야",
+        "text": "러크나우의 장인들은 대나무 틀에 종이를 겹겹이 붙여 후사인의 묘소를 본뜬 타지야(تعزیہ)를 만든다."
+      },
+      {
+        "label": "맨발 행렬",
+        "text": "검은 옷을 입은 추모객들이 맨발로 타지야를 따라 걷는다. 북소리에 맞춰 가슴을 두드리며 슬픔을 표현하기도 한다."
+      },
+      {
+        "label": "행렬의 끝",
+        "text": "길가에서는 행렬을 따라 걷는 이들에게 물과 우유를 건넨다. 탈카토라에 다다르면 타지야를 땅에 묻는다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "note": "달 관측 결과에 따라 인도 정부가 휴일을 조정할 수 있다.",
+    "sources": [
+      {
+        "title": "인도 공영방송 DD 뉴스 · 무하람과 아슈라의 유래",
+        "url": "https://ddnews.gov.in/the-sacrifice-of-hazrat-imam-hussain-reflects-his-commitment-to-religion-pm-modi/"
+      },
+      {
+        "title": "힌두스탄 타임스 · 러크나우의 타지야 장인들",
+        "url": "https://www.hindustantimes.com/lucknow/lucknow-tazia-makers-give-finishing-touches-to-their-work-as-moharram-approaches/story-5dT1qBopxV69FxpP0U3IwO.html"
+      },
+      {
+        "title": "힌두스탄 타임스 · 러크나우의 아슈라 행렬과 타지야 매장",
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/10th-moharram-thousands-take-part-in-ashura-procession-in-u-p-capital-101660066388318.html"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "mango",
+    "ko": "델리 망고 축제",
+    "native": "आम महोत्सव",
+    "en": "Delhi Mango Festival",
+    "languageId": "hindi",
+    "date": "2027-07",
+    "theme": "망고의 계절",
+    "stateId": "IN-DL",
+    "place": "자낙푸리 딜리 하트",
+    "placeNative": "दिल्ली हाट जनकपुरी",
+    "religionIds": [],
+    "tradition": "델리 관광청 주최 식문화 축제",
+    "summary": "망고가 한창인 여름, 인도 곳곳의 농가에서 키운 망고가 서델리의 장터 딜리 하트에 모인다. 포도알만 한 것부터 파파야만 한 것까지 크기도 제각각이다.",
+    "scenes": [
+      {
+        "label": "품종 비교",
+        "text": "케사르(केसर), 암라팔리(आम्रपाली), 말리카(मल्लिका)처럼 이름이 다른 망고들을 나란히 놓고 색과 모양을 비교한다."
+      },
+      {
+        "label": "장터 구경",
+        "text": "잘 익은 생망고와 망고로 만든 가공식품을 사고, 집에서 직접 길러 볼 묘목도 고른다."
+      },
+      {
+        "label": "먹기 대회",
+        "text": "지난 행사에서는 참가자들이 한자리에 모여 망고를 얼마나 많이 먹을 수 있는지 겨루기도 했다."
+      }
+    ],
+    "holiday": "델리 중앙정부 지정 공휴일 아님",
+    "sources": [
+      {
+        "title": "DD 인디아 · 제35회 델리 망고 축제 개막",
+        "url": "https://ddindia.co.in/2026/07/delhi-cm-rekha-gupta-inaugurates-35th-mango-festival-says-fruit-reflects-indias-cultural-identity/"
+      },
+      {
+        "title": "힌두스탄 타임스 · 전시 품종과 행사 일정",
+        "url": "https://www.hindustantimes.com/genesis/delhi-cm-rekha-gupta-launches-ev-subsidy-portal-inaugurates-mango-festival-at-dilli-haat-101783261146239.html"
+      },
+      {
+        "title": "인도 관광부 · 델리의 연례 망고 축제",
+        "url": "https://utsav.gov.in/view-event/mango-festival-2"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "independence",
+    "ko": "독립기념일",
+    "native": "स्वतंत्रता दिवस",
+    "en": "Independence Day",
+    "languageId": "hindi",
+    "date": "2027-08-15",
+    "theme": "국가 기념일",
+    "stateId": "IN-DL",
+    "place": "붉은 요새",
+    "placeNative": "लाल क़िला",
+    "religionIds": [],
+    "summary": "1947년 8월 15일, 인도가 영국의 식민 지배에서 벗어난 날을 기린다. 델리에서는 붉은 요새에 삼색기가 오르고 주택가 옥상마다 연이 날아오른다.",
+    "scenes": [
+      {
+        "label": "붉은 요새",
+        "text": "총리가 델리의 붉은 요새인 랄 킬라(लाल क़िला)에서 삼색기를 게양하고 국민에게 연설한다."
+      },
+      {
+        "label": "학교와 거리",
+        "text": "학교에서는 학생들이 애국가요를 부르고 공연을 펼친다. 집집마다 발코니에 작은 국기를 내건다."
+      },
+      {
+        "label": "하늘의 연",
+        "text": "색색의 연(पतंग)을 띄운 뒤 이웃과 연싸움을 벌인다. 서로 줄을 걸어 상대의 연줄을 끊으면 이긴다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 독립기념일의 역사와 기념식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/independence-day"
+      },
+      {
+        "title": "델리 관광청 · 국기 게양과 연날리기",
+        "url": "https://delhitourism.gov.in/dt/festivals/independence_day.html"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "milad",
+    "ko": "무함마드 탄생일",
+    "native": "عید میلاد النبی",
+    "en": "Eid Milad-un-Nabi",
+    "languageId": "urdu",
+    "date": "2027-08-15",
+    "theme": "예언자를 기리는 날",
+    "stateId": "IN-DL",
+    "place": "자마 마스지드",
+    "placeNative": "جامع مسجد",
+    "religionIds": [
+      "islam"
+    ],
+    "summary": "이슬람력 셋째 달, 예언자 무함마드의 탄생을 기념하는 날이다. 델리에서는 밤이 되면 모스크와 골목, 집집마다 매단 등불이 거리를 밝힌다.",
+    "scenes": [
+      {
+        "label": "찬시 낭송",
+        "text": "사람들이 모여 무함마드의 삶과 가르침을 이야기하고, 예언자를 기리는 시 나트(نعت)를 소리 내어 읊는다."
+      },
+      {
+        "label": "거리 행렬",
+        "text": "델리 도심을 지나는 큰 행렬의 종착지는 올드 델리의 모스크 자마 마스지드(جامع مسجد)다."
+      },
+      {
+        "label": "공동 식사",
+        "text": "모스크와 지역 회관에 이웃들이 함께 먹을 음식이 차려진다. 가족과 친구들은 서로 축하 인사를 건네고 선물을 나눈다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "note": "달 관측 결과에 따라 인도 정부가 휴일을 조정할 수 있다.",
+    "sources": [
+      {
+        "title": "인도 관광부 · 무함마드 탄생일의 찬시와 공동 식사",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/eid-e-milad"
+      },
+      {
+        "title": "인도 공영방송 · 델리 도심에서 자마 마스지드로 가는 행렬",
+        "url": "https://newsonair.gov.in/eid-e-milad-un-nabi-celebrated-across-india/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "rakhi",
+    "ko": "락샤 반단",
+    "native": "रक्षा बंधन",
+    "en": "Raksha Bandhan",
+    "languageId": "hindi",
+    "date": "2027-08-17",
+    "theme": "남매의 유대",
+    "stateId": "IN-DL",
+    "place": "키나리 바자르",
+    "placeNative": "किनारी बाज़ार",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "가족 명절",
+    "summary": "‘보호의 끈’이라는 뜻의 명절이다. 전통적으로 누이나 여동생이 남자 형제의 손목에 장식 실팔찌 라키(राखी)를 묶어 주며 서로의 안녕을 빈다.",
+    "scenes": [
+      {
+        "label": "라키 고르기",
+        "text": "명절이 가까워지면 올드 델리의 키나리 바자르에 색실과 구슬로 장식한 갖가지 라키가 늘어선다."
+      },
+      {
+        "label": "라키 묶기",
+        "text": "집에서는 의식용 접시 탈리(थाली)에 라키와 쌀, 붉은 가루, 과자를 담는다. 이마에 붉은 점을 찍고 손목에 라키를 묶는다."
+      },
+      {
+        "label": "달콤한 답례",
+        "text": "한입 크기로 둥글게 빚은 라두(लड्डू) 같은 과자를 서로 먹여 준다. 라키를 받은 사람은 선물로 마음을 전한다."
+      }
+    ],
+    "holiday": "델리 중앙정부 직원의 선택 휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 락샤 반단의 의미와 풍습",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/rakshabandhan"
+      },
+      {
+        "title": "힌두스탄 타임스 · 올드 델리의 라키 시장",
+        "url": "https://www.hindustantimes.com/cities/delhi-news/rakhi-shopping-takes-over-delhi-sadar-kinari-bazaar-are-crowd-pullers-101659618403779.html"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "janmashtami",
+    "ko": "크리슈나 잔마슈타미",
+    "native": "कृष्ण जन्माष्टमी",
+    "en": "Krishna Janmashtami",
+    "languageId": "hindi",
+    "date": "2027-08-25",
+    "theme": "크리슈나의 탄생",
+    "stateId": "IN-UP",
+    "place": "마투라",
+    "placeNative": "मथुरा",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "크리슈나의 탄생지로 전해지는 마투라에서는 밤이 깊을수록 사원이 붐빈다. 신자들이 기다리는 순간은 크리슈나가 태어났다고 하는 자정이다.",
+    "scenes": [
+      {
+        "label": "자정의 소리",
+        "text": "다 함께 찬가를 부르다가 자정이 되면 사원의 종을 울리고 소라 껍데기로 만든 나팔을 분다."
+      },
+      {
+        "label": "아기 요람",
+        "text": "아기 크리슈나 신상을 씻기고 새 옷을 입혀 요람에 눕힌다. 금식하던 사람들은 단 음식을 나눠 먹는다."
+      },
+      {
+        "label": "버터 도둑",
+        "text": "마하라슈트라의 다히 한디(दही हांडी)는 어린 크리슈나가 버터를 훔쳐 먹었다는 이야기에서 유래했다. 서로의 어깨를 딛고 올라가 높이 매단 항아리를 깬다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 마투라의 자정 의식과 소라 나팔",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/krishnotsav-2026"
+      },
+      {
+        "title": "인도 관광부 · 잔마슈타미의 요람과 금식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/janmashtami"
+      },
+      {
+        "title": "마하라슈트라주 관광국 · 다히 한디와 버터 도둑 이야기",
+        "url": "https://maharashtratourism.gov.in/festivals/dahi-handi/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "ganesha",
+    "ko": "가네샤 차투르티",
+    "native": "गणेश चतुर्थी",
+    "en": "Ganesh Chaturthi",
+    "languageId": "marathi",
+    "date": "2027-09-04",
+    "theme": "가네샤 탄생제",
+    "stateId": "IN-MH",
+    "place": "뭄바이",
+    "placeNative": "मुंबई",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "마라티 문화권",
+    "summary": "코끼리 머리를 한 신 가네샤의 탄생을 기린다. 힌두교도들은 새 일을 시작할 때 가네샤가 앞길을 가로막는 장애물을 치워 준다고 믿는다.",
+    "scenes": [
+      {
+        "label": "맞이",
+        "text": "뭄바이에서는 집과 동네 제단에 흙으로 빚은 가네샤상을 모시고 매일 찬가를 부른다."
+      },
+      {
+        "label": "공물",
+        "text": "쌀가루 반죽에 코코넛과 비정제 설탕을 넣고 뾰족하게 빚어 찐 모다크(मोदक)를 바친다."
+      },
+      {
+        "label": "배웅",
+        "text": "신상을 메고 행진하며 내년에 다시 와 달라고 외친다. 신상을 물에 담가 보내는 의식이 비사르잔(विसर्जन)이다."
+      }
+    ],
+    "holiday": "마하라슈트라주 지정 공휴일",
+    "note": "델리 중앙정부 직원에게는 선택 휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 가네샤와 뭄바이의 축제",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/ganesh-chaturthi"
+      },
+      {
+        "title": "마하라슈트라 관광청 · 가네샤 차투르티의 의례와 음식",
+        "url": "https://maharashtratourism.gov.in/festivals/ganesh-chaturthi/"
+      },
+      {
+        "title": "마하라슈트라 주정부 관보 · 2027년 공휴일표",
+        "url": "https://maharashtra.gov.in/site/Upload/pdf/Public-Holidays-2027.pdf#page=5"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "onam",
+    "ko": "오남",
+    "native": "ഓണം",
+    "en": "Onam",
+    "languageId": "malayalam",
+    "date": "2027-09-12",
+    "theme": "꽃으로 맞는 수확제",
+    "stateId": "IN-KL",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "여러 종교가 함께 기념",
+    "summary": "케랄라에서 열흘간 이어지는 수확제다. 모두가 평등하게 살던 시절의 왕 마하발리가 해마다 백성을 보러 돌아온다고 전해진다.",
+    "scenes": [
+      {
+        "label": "꽃 장식",
+        "text": "집 앞에 꽃잎으로 푸칼람(പൂക്കളം)이라는 무늬를 만든다. 날이 갈수록 색과 모양이 다채로워진다."
+      },
+      {
+        "label": "잔칫상",
+        "text": "사디야(സദ്യ) 때는 넓은 바나나 잎을 접시 삼아 밥과 여러 가지 채소 반찬을 차린다."
+      },
+      {
+        "label": "후식",
+        "text": "쌀이나 렌틸콩 등을 달게 끓인 파야삼(പായസം)을 두세 종류씩 내기도 한다."
+      }
+    ],
+    "holiday": "케랄람 주정부 관공서의 일요일 휴무와 겹침",
+    "note": "티루오남(തിരുവോണം) 기준 · 델리 중앙정부 직원에게는 선택 휴일",
+    "sources": [
+      {
+        "title": "케랄람 관광청 · 오남의 잔칫상",
+        "url": "https://www.keralatourism.org/onam/ona-sadya/sadya"
+      },
+      {
+        "title": "케랄람 관광청 · 마하발리 전승과 오남",
+        "url": "https://www.keralatourism.org/onam/history/mahabali-legend"
+      },
+      {
+        "title": "케랄람 관광청 · 푸칼람",
+        "url": "https://www.keralatourism.org/onam/onam-rituals/ona-pookkalam"
+      },
+      {
+        "title": "케랄람 주정부 · 2027년 티루오남과 일요일 휴일",
+        "url": "https://kerala.gov.in/assets/ckupload/diary27_1794984482.pdf#page=182"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "navratri",
+    "ko": "나브라트리",
+    "native": "नवरात्रि",
+    "en": "Navratri",
+    "languageId": "hindi",
+    "date": "2027-09-30",
+    "theme": "여신을 기리는 아홉 밤",
+    "stateId": "IN-DL",
+    "place": "칼카지 사원",
+    "placeNative": "कालकाजी मंदिर",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "‘아홉 밤’이라는 뜻이다. 가을 나브라트리에는 매일 다른 모습의 두르가 여신에게 기도한다. 벵골의 두르가 푸자와 시기가 겹치고, 델리에서는 두세라로 이어진다.",
+    "scenes": [
+      {
+        "label": "첫날",
+        "text": "집에 물을 채운 항아리 칼라시(कलश)를 놓고 잎과 코코넛으로 장식해 여신을 맞는다. 그 곁에 보리를 심어 새싹이 자라는 모습을 지켜본다."
+      },
+      {
+        "label": "사원 참배",
+        "text": "델리에서는 이른 아침부터 칼카지 사원에 줄을 서서 여신을 뵙고 기도를 올린다. 축제 기간에 금식하는 신자도 있다."
+      },
+      {
+        "label": "저녁의 춤",
+        "text": "델리에서도 구자라트의 춤 가르바(गरबा)를 둥글게 모여 춘다. 단디야 라스(डांडिया रास)를 출 때는 짝과 박자를 맞춰 서로의 막대를 부딪친다."
+      }
+    ],
+    "holiday": "가을 첫날은 델리 중앙정부 지정 공휴일 아님",
+    "note": "가을 9월 30일~10월 8일 · 봄 나브라트리 첫날인 4월 7일은 선택 휴일",
+    "sources": [
+      {
+        "title": "드리크 판창 · 2027년 뉴델리의 가을 나브라트리",
+        "url": "https://www.drikpanchang.com/navratri/ashwin-shardiya-navratri-dates.html?lang=en&year=2027"
+      },
+      {
+        "title": "인도 관광부 · 아홉 밤의 의미와 지역별 풍습",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/navratri"
+      },
+      {
+        "title": "인도 관광부 · 항아리와 보리로 여신을 맞는 의식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/navratri-utsav"
+      },
+      {
+        "title": "다이니크 자그란 · 델리 칼카지 사원의 참배 풍경",
+        "url": "https://www.jagran.com/delhi/new-delhi-city-kalkaji-temple-navratri-12-million-devotees-in-7-days-40408109.html"
+      },
+      {
+        "title": "트리뷴 · 뉴델리의 가르바와 단디야",
+        "url": "https://www.tribuneindia.com/news/delhi/navratri-fervour-capital-whirls-to-dandiya-beats-at-garba-fest/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "id": "gandhi",
+    "ko": "간디 탄생일",
+    "native": "गांधी जयंती",
+    "en": "Gandhi Jayanti",
+    "languageId": "hindi",
+    "date": "2027-10-02",
+    "theme": "국가 기념일",
+    "stateId": "IN-DL",
+    "place": "라지가트",
+    "placeNative": "राजघाट",
+    "religionIds": [],
+    "summary": "비폭력으로 인도 독립운동을 이끈 마하트마 간디가 1869년 이날 태어났다. 유엔은 그의 생일을 ‘세계 비폭력의 날’로 정했다.",
+    "scenes": [
+      {
+        "label": "헌화",
+        "text": "델리의 라지가트(राजघाट)에서는 간디의 화장터에 세운 검은 대리석 추모단에 꽃을 바친다."
+      },
+      {
+        "label": "공동 기도",
+        "text": "여러 종교의 사람들이 함께 기도하고 간디가 즐겨 듣던 찬가 ‘라구파티 라가브 라자 람(रघुपति राघव राजा राम)’을 부른다."
+      },
+      {
+        "label": "물레의 뜻",
+        "text": "간디는 외국산 옷감 대신 직접 실을 잣고 천을 짜자고 호소했다. 손으로 돌리는 물레 차르카(चरखा)가 자립의 상징이 된 이유다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 간디 탄생일의 기도와 찬가",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gandhi-jayanti"
+      },
+      {
+        "title": "인도 공영방송 · 라지가트 헌화와 공동 기도",
+        "url": "https://newsonair.gov.in/nation-pays-tribute-to-mahatma-gandhi-and-former-pm-lal-bahadur-shastri-on-their-birth-anniversary/"
+      },
+      {
+        "title": "인도 관광부 · 물레와 자립 운동",
+        "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1661264&lang=2&reg=48"
+      },
+      {
+        "title": "유엔 · 세계 비폭력의 날",
+        "url": "https://www.un.org/observances/non-violence-day"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "durga",
+    "ko": "두르가 푸자",
+    "native": "দুর্গাপূজা",
+    "en": "Durga Puja",
+    "languageId": "bengali",
+    "date": "2027-10-07",
+    "theme": "여신의 귀향",
+    "stateId": "IN-WB",
+    "place": "콜카타",
+    "placeNative": "কলকাতা",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "벵골 문화권",
+    "summary": "벵골에서는 악마를 무찌른 여신 두르가를 해마다 네 자녀와 함께 친정을 찾는 딸로도 맞이한다.",
+    "scenes": [
+      {
+        "label": "눈 그리기",
+        "text": "장인들이 강가의 흙으로 여신상을 빚는다. 눈동자를 그려 넣어 신상에 생명을 불어넣는 의식을 치른다."
+      },
+      {
+        "label": "판달 순례",
+        "text": "다크(ঢাক)라는 북소리가 울리면 사람들은 동네마다 다르게 꾸민 임시 예배당 판달(প্যান্ডেল)을 찾아다닌다."
+      },
+      {
+        "label": "마지막 날",
+        "text": "열흘째에는 여신상을 강으로 옮겨 물에 담근다. 신상을 빚었던 흙이 다시 강으로 돌아간다."
+      }
+    ],
+    "holiday": "서벵골주 지정 공휴일",
+    "note": "마하슈타미(মহাষ্টমী) 기준 · 델리 중앙정부 직원에게는 선택 휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 두르가 푸자",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/durga-puja"
+      },
+      {
+        "title": "유네스코 · 콜카타의 두르가 푸자",
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
+      },
+      {
+        "title": "인도 공연예술아카데미 · 두르가의 귀향과 신상 제작",
+        "url": "https://sangeetnatak.gov.in/public/uploads/events/16478869101774.pdf"
+      },
+      {
+        "title": "WBXPress · 서벵골 주정부 2027년 공휴일 공고 제4418호",
+        "url": "https://wbxpress.com/holiday-list-west-bengal-government-employees-2027/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "dussehra",
+    "ko": "두세라",
+    "native": "दशहरा",
+    "en": "Dussehra",
+    "languageId": "hindi",
+    "date": "2027-10-09",
+    "theme": "라마의 승리",
+    "stateId": "IN-DL",
+    "place": "람릴라 마이단",
+    "placeNative": "रामलीला मैदान",
+    "religionIds": [
+      "hinduism"
+    ],
+    "summary": "서사시 『라마야나』에서 라마가 아내 시타를 납치한 마왕 라바나를 물리친 일을 기린다. 델리의 광장에는 머리가 열 개 달린 라바나 인형이 선다.",
+    "scenes": [
+      {
+        "label": "야외극",
+        "text": "동네마다 배우들이 노래와 춤, 대사로 라마의 모험을 들려준다. 며칠에 걸쳐 이어지는 이 연극을 람릴라(रामलीला)라고 한다."
+      },
+      {
+        "label": "불타는 인형",
+        "text": "라마와 라바나의 마지막 싸움이 끝나면 거대한 라바나 인형에 불을 붙인다. 델리의 람릴라 마이단에서는 불꽃놀이도 펼쳐진다."
+      },
+      {
+        "label": "벵골에서는",
+        "text": "콜카타에서는 이 무렵 두르가 푸자(দুর্গাপূজা)가 막을 내린다. 친정을 찾은 여신을 배웅하며 흙으로 빚은 여신상을 강물에 담근다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "델리 관광청 · 두세라와 라바나 인형 태우기",
+        "url": "https://delhitourism.gov.in/dt/festivals/dussehra.html"
+      },
+      {
+        "title": "유네스코 · 라마야나를 무대에 올리는 람릴라",
+        "url": "https://ich.unesco.org/en/RL/ramlila-the-traditional-performance-of-the-ramayana-00110"
+      },
+      {
+        "title": "유네스코 · 콜카타의 두르가 푸자",
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703"
+      },
+      {
+        "title": "인도 공연예술아카데미 · 두르가의 귀향과 신상 제작",
+        "url": "https://sangeetnatak.gov.in/public/uploads/events/16478869101774.pdf"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "karwa",
+    "ko": "카르와 차우트",
+    "native": "करवा चौथ",
+    "en": "Karwa Chauth",
+    "languageId": "hindi",
+    "date": "2027-10-18",
+    "theme": "달을 기다리는 날",
+    "stateId": "IN-DL",
+    "place": "라즈파트 나가르",
+    "placeNative": "लाजपत नगर",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "북인도의 혼인 풍습",
+    "summary": "북인도의 일부 힌두교 가정에서는 아내가 남편의 건강과 장수를 기원하며 해 뜰 때부터 달이 뜰 때까지 물과 음식을 삼간다.",
+    "scenes": [
+      {
+        "label": "장보기",
+        "text": "델리의 라즈파트 나가르 시장에서는 카르와(करवा)라는 작은 물항아리와 금속 체, 팔찌를 고르고 손에 헤나로 무늬를 그린다."
+      },
+      {
+        "label": "저녁 모임",
+        "text": "예복과 장신구를 갖추고 이웃과 둥글게 앉는다. 노래를 부르며 등불과 공물을 담은 접시를 옆 사람에게 돌린다."
+      },
+      {
+        "label": "달이 뜨면",
+        "text": "옥상에 올라가 체 너머로 달을 바라보고 기도한다. 남편이 건네는 음료와 과자를 받아 먹으며 하루의 금식을 마친다."
+      }
+    ],
+    "holiday": "델리 중앙정부 직원의 선택 휴일",
+    "sources": [
+      {
+        "title": "인도 관광부 · 금식과 달맞이 의식",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/karva-chauth"
+      },
+      {
+        "title": "힌두스탄 타임스 · 라즈파트 나가르의 명절 준비",
+        "url": "https://www.hindustantimes.com/cities/delhi-news/karwachauth-merriment-delhi-women-go-all-out-this-year-101665663946133.html"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "diwali",
+    "ko": "디왈리",
+    "native": "दिवाली",
+    "en": "Diwali",
+    "languageId": "hindi",
+    "date": "2027-10-29",
+    "theme": "빛의 축제",
+    "stateId": "IN-UP",
+    "place": "아요디아",
+    "placeNative": "अयोध्या",
+    "religionIds": [
+      "hinduism",
+      "jainism"
+    ],
+    "summary": "집과 거리를 밝히는 닷새간의 빛의 축제다. 아요디아에서는 라마의 귀환을, 자이나교에서는 마하비라의 열반을 기린다.",
+    "scenes": [
+      {
+        "label": "집 앞에서",
+        "text": "집을 깨끗이 청소하고 문 앞 바닥에 색색의 가루로 랑골리(रंगोली) 무늬를 그린다."
+      },
+      {
+        "label": "해가 지면",
+        "text": "흙으로 빚은 등잔 디야(दीया)에 불을 켠다. 아요디아에서는 사라유강 계단을 따라 등불을 늘어놓는다."
+      },
+      {
+        "label": "가족과 이웃",
+        "text": "풍요의 여신 락슈미(लक्ष्मी)에게 기도하는 가정도 있다. 친지들과 달콤한 과자와 선물을 주고받는다."
+      }
+    ],
+    "holiday": "델리 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "마하라슈트라 관광청 · 디왈리의 전통과 음식",
+        "url": "https://maharashtratourism.gov.in/festivals/diwali/"
+      },
+      {
+        "title": "인도 관광부 · 아요디아의 등불 축제",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/ayodhya-deepotsav-20260"
+      },
+      {
+        "title": "인도 정부 · 디왈리의 여러 전승",
+        "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=2&NoteId=156406&lang=1&reg=6"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "phool",
+    "ko": "풀 왈롱 키 새르",
+    "native": "फूल वालों की सैर",
+    "en": "Phool Walon Ki Sair",
+    "languageId": "hindi",
+    "date": "2027-10",
+    "theme": "꽃장수들의 행렬",
+    "stateId": "IN-DL",
+    "place": "메흐라울리",
+    "placeNative": "महरौली",
+    "religionIds": [
+      "hinduism",
+      "islam"
+    ],
+    "tradition": "무굴 시대부터 이어진 델리의 전통",
+    "summary": "‘꽃장수들의 행렬’이라는 뜻이다. 남델리 메흐라울리에서 힌두교도와 무슬림이 함께 꽃을 엮어 두 종교의 성지에 바친다.",
+    "scenes": [
+      {
+        "label": "꽃부채",
+        "text": "꽃장수들이 여러 색의 꽃을 촘촘하게 엮어 커다란 부채 판카(पंखा)를 만들고 꽃줄을 늘어뜨린다."
+      },
+      {
+        "label": "행렬",
+        "text": "전통 관악기 셰나이(शहनाई) 소리를 따라 꽃부채와 꽃으로 엮은 덮개를 들고 거리를 걷는다."
+      },
+      {
+        "label": "두 성지",
+        "text": "수피 성인 바크티야르 카키의 성묘에는 꽃 덮개와 부채를, 요그마야 여신의 사원에는 꽃부채와 꽃양산을 바친다."
+      }
+    ],
+    "holiday": "델리 중앙정부 지정 공휴일 아님",
+    "note": "보통 가을에 열리며 연기된 행사가 이듬해 봄에 열린 적도 있다.",
+    "sources": [
+      {
+        "title": "축제 주최 단체 · 꽃부채와 두 성지",
+        "url": "https://phoolwaalonkisair.com/"
+      },
+      {
+        "title": "델리 부지사실 · 메흐라울리의 꽃 행렬",
+        "url": "https://lg.delhi.gov.in/hi/node/8586"
+      },
+      {
+        "title": "인디언 익스프레스 · 가을 행사 연기와 3월 재개",
+        "url": "https://indianexpress.com/article/cities/delhi/phool-waalon-ki-sair-dda-permission-denied-10585432/"
+      },
+      {
+        "title": "델리 관광청 · 메흐라울리의 10월 꽃 축제",
+        "url": "https://delhitourism.gov.in/dt/unexplored_delhi/jahaz_mahal.html"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "chhath",
+    "ko": "차트 푸자",
+    "native": "छठ पूजा",
+    "en": "Chhath Puja",
+    "languageId": "hindi",
+    "date": "2027-11-04",
+    "theme": "해넘이와 해맞이",
+    "stateId": "IN-DL",
+    "place": "야무나강 ITO 가트",
+    "placeNative": "यमुना · आईटीओ घाट",
+    "religionIds": [
+      "hinduism"
+    ],
+    "tradition": "비하르·우타르프라데시 동부 전통",
+    "summary": "나흘 동안 태양신 수리야(सूर्य)에게 감사하는 명절이다. 델리에서도 신자들이 야무나강 물가의 계단인 가트(घाट)에 모여 저녁과 이튿날 아침 두 번 해를 맞는다.",
+    "scenes": [
+      {
+        "label": "바구니",
+        "text": "과일과 사탕수수, 밀가루 반죽을 기름에 튀긴 과자 테쿠아(ठेकुआ)를 대나무 바구니에 담아 물가로 가져간다."
+      },
+      {
+        "label": "셋째 날 저녁",
+        "text": "물속에 들어가 서쪽을 향해 선다. 저무는 해를 바라보며 작은 그릇에 담아 온 물을 천천히 따라 바친다."
+      },
+      {
+        "label": "마지막 새벽",
+        "text": "이번에는 동쪽에서 떠오르는 해를 향해 기도한다. 의식을 마친 뒤 금식을 풀고 가족과 이웃에게 공물을 나눠 준다."
+      }
+    ],
+    "holiday": "델리 중앙정부·델리 정부 직원의 선택 휴일",
+    "note": "축제 셋째 날, 저무는 해에 공물을 바치는 날 기준",
+    "sources": [
+      {
+        "title": "인도 관광부 · 차트 푸자의 나흘",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/chhath-puja"
+      },
+      {
+        "title": "DD 뉴스 · 델리 ITO 가트의 2026년 해맞이",
+        "url": "https://ddnews.gov.in/en/delhi-cm-rekha-gupta-offers-prayers-at-ito-ghat-on-final-day-of-chhath-puja/"
+      },
+      {
+        "title": "델리 정부 관보 · 2027년 선택 휴일 제28항",
+        "url": "https://egazette.gov.in/WriteReadData/2026/278817.pdf#page=5"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 선택 휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "nanak",
+    "ko": "구루 나나크 탄생일",
+    "native": "ਗੁਰੂ ਨਾਨਕ ਗੁਰਪੁਰਬ",
+    "en": "Guru Nanak Gurpurab",
+    "languageId": "punjabi",
+    "date": "2027-11-14",
+    "theme": "첫 구루를 기리는 날",
+    "stateId": "IN-PB",
+    "place": "암리차르",
+    "placeNative": "ਅੰਮ੍ਰਿਤਸਰ",
+    "religionIds": [
+      "sikhism"
+    ],
+    "summary": "시크교의 창시자이자 첫 스승인 구루 나나크의 탄생을 기린다. 펀자브주 암리차르에서는 황금사원 하르만디르 사히브(ਹਰਿਮੰਦਰ ਸਾਹਿਬ)에 신자들이 모인다.",
+    "scenes": [
+      {
+        "label": "경전 낭독",
+        "text": "아칸드 파트(ਅਖੰਡ ਪਾਠ)는 경전 전체를 약 48시간 동안 쉬지 않고 읽는 의식이다. 여러 사람이 돌아가며 소리 내어 읽는다."
+      },
+      {
+        "label": "거리 행렬",
+        "text": "나가르 키르탄(ਨਗਰ ਕੀਰਤਨ)에서는 경전을 모신 가마를 따라 거리를 걸으며 다 함께 찬가를 부른다."
+      },
+      {
+        "label": "공동 식사",
+        "text": "랑가르(ਲੰਗਰ)에서는 종교나 신분에 관계없이 나란히 앉아 밥을 먹는다. 자원봉사자들이 음식을 만들고 나눈다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인도 관광부 · 구루 나나크 탄생일과 경전 낭독",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/guru-nanak-jayant"
+      },
+      {
+        "title": "시크교 사원 관리위원회 · 기념일의 행렬과 랑가르",
+        "url": "https://sgpc.net/gurpurbs/"
+      },
+      {
+        "title": "펀자비 트리뷴 · 암리차르의 나가르 키르탄",
+        "url": "https://www.punjabitribuneonline.com/news/amritsar/guru-nanak-gurpurab-nagar-kirtan-organized-from-akal-takht-on-the-occasion-of-guru-nanak-devs-birth-anniversary/"
+      },
+      {
+        "title": "인도 관광부 · 황금사원과 공동 식당",
+        "url": "https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "christmas",
+    "ko": "크리스마스",
+    "native": "বড়দিন",
+    "en": "Christmas",
+    "languageId": "bengali",
+    "date": "2027-12-25",
+    "theme": "콜카타의 성탄절",
+    "stateId": "IN-WB",
+    "place": "콜카타",
+    "placeNative": "কলকাতা",
+    "religionIds": [
+      "christian"
+    ],
+    "tradition": "앵글로인디언 공동체",
+    "summary": "예수의 탄생을 기념하는 크리스마스를 벵골어로는 ‘큰 날’이라는 뜻의 보로딘(বড়দিন)이라고 한다. 콜카타에서는 골목과 빵집도 축제의 무대가 된다.",
+    "scenes": [
+      {
+        "label": "별빛 골목",
+        "text": "붉은 벽돌집이 늘어선 보 배럭스(বো ব্যারাক)에서는 발코니마다 별을 매달고 아기 예수가 누운 구유를 꾸민다."
+      },
+      {
+        "label": "인력거 산타",
+        "text": "이 동네 산타는 두 바퀴 인력거를 타고 등장한다. 사람이 인력거를 끌고 골목을 지나면 산타가 아이들에게 선물을 나눠 준다."
+      },
+      {
+        "label": "이브의 빵집",
+        "text": "크리스마스이브면 유대계 빵집 나훔 앤드 선즈 앞에 긴 줄이 생긴다. 말린 과일이 듬뿍 든 케이크를 사려는 사람들이다."
+      }
+    ],
+    "holiday": "인도 중앙정부 행정기관 휴무",
+    "sources": [
+      {
+        "title": "인디언 익스프레스 · 콜카타의 크리스마스와 보로딘",
+        "url": "https://indianexpress.com/article/research/how-christmas-became-a-citywide-ritual-in-calcutta-10434959/"
+      },
+      {
+        "title": "인도 관광부 · 보 배럭스의 별 장식과 구유",
+        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/kolkata/bow-barracks.html"
+      },
+      {
+        "title": "타임스 오브 인디아 · 인력거를 타는 산타",
+        "url": "https://timesofindia.indiatimes.com/city/kolkata/for-them-christmas-is-bow-barracks-forever/articleshow/11237817.cms"
+      },
+      {
+        "title": "인디언 익스프레스 · 유대계 빵집의 크리스마스",
+        "url": "https://indianexpress.com/article/cities/kolkata/this-bakery-offers-a-taste-of-history-of-cakes-too/"
+      },
+      {
+        "title": "인도 중앙정부 · 2027년 델리·뉴델리 공휴일표",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
       }
     ]
   }

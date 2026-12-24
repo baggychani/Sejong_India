@@ -6,6 +6,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import ReactMarkdown from "react-markdown";
 import { readablePage } from "./readable-html.mjs";
+import { festivalTiming } from "../src/site/festivalDial.ts";
 
 // A new file/key must be classified here. Public values are checked against
 // the record's actual HTML and Markdown; technical exemptions need a reason.
@@ -23,10 +24,8 @@ const geometry = {
 const jsonContracts = {
   festivals: { targets: row => [["bharat/festivals", `festival-${row.id}`]], schema: {
     id: identity, ko: publicValue(), native: publicValue(), en: publicValue(), theme: publicValue(),
-    date: publicValue(value => {
-      const [year, month, day] = value.split("-").map(Number);
-      return `${year}년 ${month}월 ${day}일`;
-    }),
+    // Full dates include the day. Month-only entries explicitly say the schedule is pending.
+    date: publicValue(value => festivalTiming(value).when),
     languageId: technical("언어 목록에 연결하는 키다. 해당 언어명과 원어의 lang은 축제별로 검사한다."),
     stateId: technical("대표 지역을 지도에 연결하는 키다. 행정구역의 현재 이름과 링크는 축제별로 검사한다."),
     religionIds: [technical("종교 상세 페이지 또는 인구조사의 종교 분류 키다. 축제마다 이름과 상세 페이지 유무에 따른 링크를 검사한다.")],

@@ -5,7 +5,7 @@ import { parse, serializeOuter } from "parse5";
 import { readablePage } from "./readable-html.mjs";
 import { geoContains } from "d3-geo";
 import adminData from "../src/map/adminData.ts";
-import { arrangeDial, calendarDial, compactDial, layoutDial, wideDial } from "../src/site/festivalDial.ts";
+import { arrangeDial, calendarDial, compactDial, compareFestivalDates, festivalTiming, layoutDial, wideDial } from "../src/site/festivalDial.ts";
 
 const data = name => JSON.parse(readFileSync(`data/content/${name}.json`, "utf8"));
 const normalize = value => String(value).replace(/\s+/g, " ").trim();
@@ -181,7 +181,7 @@ export function verifyContentFields(outDir) {
   const festivalHtml = readFileSync(join(outDir, "bharat/festivals/index.html"), "utf8");
   assert(festivalHtml.split("</head>")[0].includes("FestivalPage-"), "festival CSS must load before hydration");
   const rendered = allNodes(parse(festivalHtml));
-  const dates = data("festivals").sort((a, b) => a.date.localeCompare(b.date));
+  const dates = data("festivals").sort(compareFestivalDates);
   assert(dates.length && new Set(dates.map(item => item.id)).size === dates.length);
   const calendar = calendarDial(dates.map(item => item.date));
   const grouped = calendar.slots.some(item => item.slot === null);
@@ -189,6 +189,14 @@ export function verifyContentFields(outDir) {
   assert.equal(leap.days, 366);
   assert.equal(leap.degrees[0], leap.degrees[1]);
   assert(leap.slots[1].slot === null && leap.degrees[2] < leap.months[2].start);
+  const pending = ["2027-03", "2027-02", "2027-03-28", "2027-03-06"].map(date => ({ date }));
+  const ordered = pending.sort(compareFestivalDates).map(item => item.date);
+  assert.deepEqual(ordered, ["2027-02", "2027-03-06", "2027-03-28", "2027-03"]);
+  const tentative = calendarDial(ordered);
+  assert.equal(tentative.slots[0].slot, tentative.months[1].middle);
+  assert.equal(tentative.slots[3].slot, null);
+  assert.equal(tentative.degrees[3], tentative.months[2].middle);
+  assert.deepEqual(festivalTiming("2027-03"), { when: "2027년 일정 미정 (예년 3월)", day: null, weekday: null });
   for (const [i, angle] of calendar.degrees.entries()) {
     const month = new Date(dates[i].date).getUTCMonth();
     assert(angle >= calendar.months[month].start && angle < (calendar.months[month + 1]?.start ?? 360));
@@ -300,10 +308,20 @@ export function verifyContentFields(outDir) {
     assert.equal(attr(button, "aria-controls"), "festival-selection");
     assert.equal(attr(button, "aria-pressed"), String(item.id === attr(current, "data-current")));
     assert(attr(button, "aria-label").includes(item.native));
-    const date = new Date(item.date);
-    assert.equal(date.toISOString().slice(0, 10), item.date);
-    assert(parts.some(node => node.tagName === "time" && attr(node, "datetime") === item.date));
-    record.expect("일월화수목금토"[date.getUTCDay()] + "요일");
+    assert.match(item.date, /^\d{4}-(0[1-9]|1[0-2])(-\d{2})?$/);
+    const time = parts.find(node => node.tagName === "time");
+    assert.equal(attr(time, "datetime"), item.date);
+    if (item.date.length === 7) {
+      const expected = `${item.date.slice(0, 4)}년 일정 미정 (예년 ${Number(item.date.slice(5))}월)`;
+      record.expect(expected);
+      assert.equal(time.childNodes.map(n => n.value).join("").trim(), expected);
+      assert(attr(button, "aria-label").includes(expected));
+      if (extra.includes(button)) assert(serializeOuter(button).includes("미정"));
+    } else {
+      const date = new Date(item.date);
+      assert.equal(date.toISOString().slice(0, 10), item.date);
+      record.expect("일월화수목금토"[date.getUTCDay()] + "요일");
+    }
     const language = languages.find(entry => entry.id === item.languageId);
     const region = admin.find(entry => entry.properties.iso_3166_2 === item.stateId);
     assert(language && region && item.native && item.ko && item.en && item.holiday && item.summary && item.theme);

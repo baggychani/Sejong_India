@@ -61,7 +61,7 @@ function Dial({ current }: { current: Festival }) {
           <path className="dial-compact" d={`M${startX} ${startY}L${endX} ${endY}`} />
           <path className="dial-wide" d={`M${startX} ${startY}L${wideX} ${wideY}`} />
         </>}
-        <circle cx={x} cy={y} r={item === current ? 4.6 : 3.2} fill="currentColor" stroke="#1c1423" />
+        {item.day !== null && <circle cx={x} cy={y} r={item === current ? 4.6 : 3.2} fill="currentColor" stroke="#1c1423" />}
       </g>;
     })}
     {months.map(({ start, middle }, i) => {
@@ -157,7 +157,10 @@ function CalendarStop({ marker, options, current, choose }: Selection & typeof s
             onClick={() => { modal.current?.close(); choose(item); }}>
             <img src={item.poster} alt="" width="64" height="64" draggable="false"/>
             <span className="festival-caption">{item.ko}<bdi lang={item.language.tag}>{item.native}</bdi></span>
-            <time dateTime={item.date}><span>{sameYear ? item.weekday : item.date.slice(0, 4) + "년"}</span>{Number(item.date.slice(8))}일</time>
+            <time dateTime={item.date}>
+              <span>{sameYear ? item.weekday ?? "일정" : item.date.slice(0, 4) + "년"}</span>
+              {item.day === null ? "미정" : item.day + "일"}
+            </time>
           </button>)}
         </div>
       </div>
@@ -170,7 +173,7 @@ function Wheel({ current, choose }: Selection) {
     <div className="festival-wheel" data-rings={doubleRing ? 2 : 1}
       style={{ "--compact-scale": compactScale, "--wide-scale": wideScale } as CSSProperties}>
       <Dial current={current} />
-      <div className="festival-needle" aria-hidden="true" style={{ transform: "rotate(" + current.degrees + "deg)" }} />
+      {current.day !== null && <div className="festival-needle" aria-hidden="true" style={{ transform: "rotate(" + current.degrees + "deg)" }} />}
       <div className="festival-sparks" key={"sparks-" + current.id} aria-hidden="true">
         {Array.from({ length: 28 }, (_, i) => {
           const [x, y] = polar(137.5 * i, 20 + (i % 5) * 2.4);
@@ -247,7 +250,7 @@ function FestivalSources({ item }: { item: Festival }) {
 function FestivalStory({ item }: { item: Festival }) {
   return <article id={"festival-" + item.id} className="festival-story">
     <header>
-      <p className="festival-date"><time dateTime={item.date}>{item.when} {item.weekday}</time>
+      <p className="festival-date"><time dateTime={item.date}>{item.when}{item.weekday && " " + item.weekday}</time>
         <span aria-hidden="true" />{item.theme}</p>
       <h1>{item.ko}</h1>
       <div className="festival-names">
@@ -300,7 +303,7 @@ export function FestivalPage() {
     </div>
     <noscript>
       <section className="festival-reference">
-        <p>원형 달력에는 1월부터 12월까지 시계 방향으로 축제를 배치했습니다. 날짜는 해당 연도의 공휴일이나 행사 일정 기준이며, 지도에는 대표 지역을 표시했습니다. 선택 휴일은 직원이 지정된 목록에서 골라 쉬는 날입니다.</p>
+        <p>원형 달력에는 1월부터 12월까지 시계 방향으로 축제를 배치했습니다. 날짜는 해당 연도의 공휴일이나 행사 일정 기준이며, 지도에는 대표 지역을 표시했습니다. 일정 미정 행사는 예년 개최 월에 배치했습니다. 선택 휴일은 직원이 지정된 목록에서 골라 쉬는 날입니다.</p>
         {festivals.filter(item => item !== current).map(item => <FestivalStory key={item.id} item={item} />)}
       </section>
     </noscript>

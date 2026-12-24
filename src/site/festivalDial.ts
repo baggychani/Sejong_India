@@ -48,6 +48,22 @@ function monthSlots(angles: number[], monthCentres: number[]) {
   return monthCentres.map((centre, i) => closest.get(centre) === i ? centre : null);
 }
 
+// YYYY-MM means the typical month is known but the event dates are pending.
+// Show those entries after the dated events within their month.
+export function compareFestivalDates(a: { date: string }, b: { date: string }) {
+  return a.date.slice(0, 7).localeCompare(b.date.slice(0, 7))
+    || b.date.length - a.date.length || a.date.localeCompare(b.date);
+}
+
+export function festivalTiming(value: string) {
+  const [year, month, day] = value.split("-").map(Number);
+  if (day === undefined) {
+    return { when: `${year}년 일정 미정 (예년 ${month}월)`, day: null, weekday: null };
+  }
+  const weekday = "일월화수목금토"[new Date(value).getUTCDay()] + "요일";
+  return { when: `${year}년 ${month}월 ${day}일`, day, weekday };
+}
+
 // Project each civil date onto the same month/day scale. A future edition
 // belongs in its actual month, with its own year and weekday in the list.
 export function calendarDial(dates: string[]) {
@@ -63,11 +79,12 @@ export function calendarDial(dates: string[]) {
     return { start, middle: (start + end) / 2 };
   });
   const monthNumbers = dates.map(date => Number(date.slice(5, 7)) - 1);
-  const degrees = dates.map((date, i) =>
-    angle(Date.UTC(year, monthNumbers[i], Number(date.slice(8))) + day / 2));
   const centres = monthNumbers.map(i => months[i].middle);
-  const slots = years.size === 1 ? layoutDial(degrees, centres)
-    : monthSlots(degrees, centres).map(slot => ({ slot, wideSlot: slot, inner: false }));
+  const degrees = dates.map((date, i) => date.length === 7 ? centres[i]
+    : angle(Date.UTC(year, monthNumbers[i], Number(date.slice(8))) + day / 2));
+  const slots = years.size === 1 && dates.every(date => date.length === 10) ? layoutDial(degrees, centres)
+    : monthSlots(degrees.map((angle, i) => dates[i].length === 7 ? Infinity : angle), centres)
+      .map(slot => ({ slot, wideSlot: slot, inner: false }));
   return { days: span / day, months, degrees, slots, monthNumbers };
 }
 
